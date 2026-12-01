@@ -2,7 +2,7 @@
   "sources": {
     "douban": {
       "status": "success",
-      "lastSuccess": "2026-11-30T03:33:49.924Z",
+      "lastSuccess": "2026-12-01T10:59:45.617Z",
       "count": 379
     },
     "games": {
@@ -13,11 +13,11 @@
     },
     "netease": {
       "status": "success",
-      "lastSuccess": "2026-11-30T03:33:48.130Z",
+      "lastSuccess": "2026-12-01T10:59:43.674Z",
       "weekCount": 100,
       "allCount": 100
     }
   },
-  "attemptedAt": "2026-11-30T03:33:49.924Z",
+  "attemptedAt": "2026-12-01T10:59:45.617Z",
   "handledRequest": "initial-6e878a24-cbc7-431b-914f-7cb1157cb059"
 }
