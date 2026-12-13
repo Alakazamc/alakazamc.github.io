@@ -1,0 +1,145 @@
+/* V23 · 樱花线 */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='164' height='164'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.9' d='M0 0h164v164H0z'/%3E%3C/svg%3E")}
+.wrap{max-width:1344px;padding:0 32px 40px}
+.sitebar{margin:0 0 32px;min-height:56px;border-bottom:1px solid var(--line)}
+.sitebar :is(.brand,.share-btn,.abtn,.quick-time,summary),.stage-btn,.sign .soc{background:none;border:0;box-shadow:none;color:var(--ink);font:14px var(--read);padding:0 8px;min-height:36px;display:inline-flex;align-items:center}
+.sitebar .brand{padding-left:0;gap:10px}
+.brand i{font:20px/26px var(--serif);text-align:center;width:26px;height:26px;color:var(--surface);background:var(--mark);border-radius:6px 3px;transform:rotate(-6deg)}
+.brand b{font:650 20px var(--serif);letter-spacing:.08em}
+.brand span{letter-spacing:.14em;font:600 12px var(--read);color:var(--ink-2)}
+.sitebar-r{gap:12px}
+.sitebar :is(button,summary):hover,.sign .soc:hover,.stage-btn:hover{color:var(--mark);background:var(--raised)}
+html[data-time=day] .quick-time .sun,html[data-time=night] .quick-time .moon,.stage-btn[aria-pressed=false] .play,.stage-btn[aria-pressed=true] .pause,.branch[hidden]{display:none}
+.quick-time:active,.actions a:active,.credit:active,.branch a:active{transform:translateY(2px)}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;margin-bottom:8px}
+.sign{grid-row:1;padding:0 12% 16px 4%}
+.sign p,.caption p{margin:0}
+.sign .folio{color:var(--ink-2);font-size:14px;letter-spacing:.06em}
+.sign h1{display:flex;align-items:center;flex-wrap:wrap;margin:20px 0 12px;font:650 clamp(46px,5.1vw,76px)/1.25 var(--serif);letter-spacing:.06em}
+.sign h1 i{font:600 13px var(--serif);color:var(--mark);border:1.5px solid;border-radius:3px;writing-mode:vertical-rl;letter-spacing:.12em;padding:4px 1px;transform:rotate(5deg)}
+.sign h1 span{align-self:flex-end;padding:0 0 10px 16px;color:var(--ink-2);font:italic 26px Georgia,serif;letter-spacing:0}
+.sign .discipline,.pt small,.credit small{color:var(--rail);font:600 12px/22px var(--read);letter-spacing:.16em}
+.sign .intro{max-width:24em;margin:20px 0;font:17px/1.95 var(--read);text-wrap:pretty}
+.open-now{color:var(--ink-2);font-size:14px;font-variant-numeric:tabular-nums}
+.open-now::before{content:'';display:inline-block;margin:0 10px 2px 4px;width:8px;height:8px;border-radius:50%;background:var(--rail);animation:beacon 3s infinite}
+[data-time=night] .open-now::before{background:var(--lamp)}
+@keyframes beacon{50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--leaf) 24%,transparent)}}
+.actions{display:flex;gap:28px;align-items:center;margin:28px 0 16px}
+.actions a{color:var(--rail);font-weight:600;text-underline-offset:6px;text-decoration-thickness:1px}
+.actions a:first-child{background:var(--plate);color:var(--on-plate);padding:12px 24px;border-radius:4px;text-decoration:none;letter-spacing:.06em}
+.actions a:hover{filter:brightness(1.15)}
+.sign .social{gap:clamp(10px,1.5vw,24px)}
+.sign .soc{padding:0;gap:6px;color:var(--ink-2)}
+.sign .soc em{font-size:14px}
+.soc .bico{width:17px;height:17px;flex-basis:17px}
+.stage{background:var(--surface);padding:8px 8px 0;border:1px solid var(--line);box-shadow:var(--lift)}
+.frame{position:relative;aspect-ratio:16/10;overflow:hidden}
+.caption,.stage-ctrl{display:flex;align-items:center;justify-content:space-between}
+.caption{height:42px;padding-left:12px;font:600 14px var(--serif);letter-spacing:.1em}
+.stage-btn{border-radius:50%}
+.stage-btn[data-stage-light][aria-pressed=true]{background:var(--raised);color:var(--mark)}
+.stage-btn[data-stage-pause]{margin-left:8px}
+.dash-head{padding-bottom:20px;border-bottom:1px solid var(--line)}
+.dash-head::before,.dash-head::after{position:absolute;top:30px;color:var(--rail);font-size:13px;font-weight:600;letter-spacing:.08em}
+.dash-head::before{content:'樱花线';left:1%}
+.dash-head::after{content:'S K　→';right:1%}
+.dash-tabs{margin:0 6%}
+.pt,.arttitle,.gal-title,.pjname,.pjcname b,.museum-zone-title{font-family:var(--serif);font-weight:650;letter-spacing:.04em}
+.pt{font-size:26px;line-height:36px}
+.pt>.ic,.pjhead>.ic,#board .pjhead{display:none}
+.pt small{align-self:end}
+#board .pt{margin-bottom:20px}
+.dash-side .pt{font-size:21px;margin-bottom:16px}
+.dash-side .panel{border-radius:6px}
+#notes p{line-height:1.9;color:var(--ink-2)}
+#notes a,.pjgo{color:var(--rail);font-size:14px;text-underline-offset:4px}
+.pjgrid{gap:24px}
+.pjcard,.pjcbox{border:0;overflow:hidden;border-radius:5px}
+.pjcard:hover .pjname,.credit:hover b{color:var(--mark)}
+.pjbody,.pjcbox{padding:20px}
+.pjgrid>.pjcard:first-child{grid-template-columns:1.2fr 1fr;align-items:center}
+.pjgrid>.pjcard:first-child .pjshot{align-self:center;width:100%;border:0}
+.pjshot{border:0}
+.pjname{font-size:23px}
+.pjrole{padding:0;color:var(--mark);background:none;font-size:13px}
+.pjhead{font:600 22px/32px var(--serif);color:var(--ink)}
+.pjfacts i{padding:4px 0}
+.pjstack i{border-radius:3px}
+.pjcbox{background:var(--raised)}
+.credit{display:grid;grid-template-columns:auto 1fr;gap:4px 20px;align-items:center;margin:24px 0 40px;padding:20px 24px;border-left:3px solid var(--rail);background:var(--surface);color:var(--ink);text-decoration:none}
+.credit small{grid-row:span 2}
+.credit b{font-size:18px}
+.credit span{color:var(--ink-2)}
+html[data-time=night] .record-disc{outline:1px solid rgb(255 226 184 / 22%);outline-offset:-1px}
+#music .music-transport{border:0;box-shadow:none;background:var(--plate);color:var(--on-plate);border-radius:50%;width:40px;height:40px}
+#music .music-seek{height:4px;border:0;position:relative}
+.music-seek::after{content:'';position:absolute;inset:-9px 0}
+#music .music-now{color:var(--ink);font-size:16px;line-height:1.6}
+#music .music-ranking summary{font-size:14px}
+.sitebottom,.sitebottom .cmtpanel{max-width:800px;margin-inline:auto}
+.platform .counts{max-width:800px;display:grid;grid-template-columns:1.4fr repeat(3,1fr);align-items:center;gap:8px;margin:32px auto;padding:16px;border:1px solid var(--line);box-shadow:var(--lift);font-size:14px}
+.platform .counts b{font:italic 24px Georgia,serif}
+.stub{color:var(--rail);text-align:center;font:600 16px var(--serif)}
+.stub small{display:block;font:12px/24px var(--pix);letter-spacing:.12em}
+.wrap>.artpage,.wrap>.museum-page{padding:32px clamp(16px,4vw,64px)}
+.arttitle,.gal-title{margin-top:0}
+.artpage>.pt,.museum-page>.pt{background:none;border:0;color:var(--rail);padding:0;font-size:15px}
+.catbar .abtn,.museum-filter,.shelf-tab{border:0;box-shadow:none;font:14px var(--read);color:var(--ink);background:transparent;border-radius:3px}
+.catbar .abtn[aria-pressed=true],.catbar .abtn:hover{color:var(--rail);box-shadow:inset 0 -2px var(--rail)}
+.tl-dot{border-radius:50%;border-width:1px}
+.tl-when b{font:italic 21px/32px Georgia,serif}
+.tl-when.repeat{visibility:hidden}
+.series{grid-column:3;margin-top:8px;position:relative;z-index:3;background:var(--raised);padding:12px 20px;margin-bottom:16px;border-left:3px solid var(--rail)}
+.series summary{color:var(--rail);font-weight:600}
+.series a{display:block;color:var(--ink);padding:8px 0;text-decoration:none}
+.series a:hover{text-decoration:underline}
+@media(max-width:1080px){
+ .sign{padding:0 16px 0 0}
+ .sign h1{margin:8px 0;font-size:42px}
+ .sign h1 span{font-size:20px;padding:0 0 6px 8px}
+ .sign .intro{margin:12px 0;font-size:15px}
+ .sign .folio,.open-now{font-size:12px;letter-spacing:0}
+ .actions{margin:16px 0 8px}
+ .sign .social{gap:12px}
+ .sign .soc em{font-size:13px}
+}
+@media(max-width:760px){
+ .wrap{padding:0 16px 24px}
+ .sitebar{min-height:48px;margin-bottom:12px}
+ .sitebar-r,.sitebar .brand{gap:6px}
+ .sitebar :is(.share-btn,summary,.quick-time,.abtn){font-size:13px;padding:0 4px}
+ .brand b{font-size:17px}.brand span{font-size:12px;letter-spacing:.03em}
+ .hero{display:block;margin:0}
+ .stage{padding:4px 4px 0}
+ .caption{height:36px;padding-left:8px;font-size:12px}
+ .sign{padding:12px 0 0}
+ .sign h1{font-size:38px;margin:4px 0}
+ .sign h1 i{font-size:12px}
+ .sign h1 span{font-size:20px}
+ .sign .discipline{display:none}
+ .sign .intro{margin:8px 0;max-width:none;line-height:1.7;font-size:14px}
+ .actions{margin:12px 0 4px;font-size:14px}
+ .actions a:first-child{padding:8px 16px}
+ .sign .social{justify-content:space-between}
+ .dash-tabs{margin:0}
+ .dash-head{padding-bottom:12px}
+ .dash-head::before,.dash-head::after{display:none}
+ .pt{font-size:21px;gap:8px;line-height:28px}
+ #board .pt{margin-bottom:12px}
+ .pt small{font-size:12px}
+ .pjgrid{gap:16px}
+ .pjbody,.pjcbox,.credit{padding:16px}
+ .credit{display:block}.credit b,.credit span{display:block}
+ .platform .counts{grid-template-columns:repeat(3,1fr);padding:12px 4px}
+ .stub{grid-column:1/-1}.stub small{display:inline;margin-left:8px}
+ .counts>a+a{border-top:0;border-left:1px dashed var(--line)}
+ .platform .counts a{flex-direction:column;align-items:center;gap:4px;padding:4px}
+ .wrap>.artpage,.wrap>.museum-page{padding:20px 12px}
+ .series{padding:8px;font-size:14px}
+ .tl-when b{font-size:15px}
+}
+@media(max-width:360px){.brand span{display:none}.sign .social{gap:4px}.soc .bico{width:14px;height:14px;flex-basis:14px}}
+
+.sign .soc:active{transform:translateY(2px);box-shadow:none}
+#music .music-transport:hover{filter:brightness(1.12)}
+.series a[hidden]{display:none}

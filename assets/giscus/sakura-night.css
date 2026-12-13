@@ -3,17 +3,19 @@
 @import url("https://giscus.app/themes/noborder_dark.css");
 main {
   color-scheme: dark;
-  --color-canvas-default: #20253A;  --color-canvas-overlay: #20253A;
+  --color-canvas-default: #202D48;  --color-canvas-overlay: #202D48;
   --color-canvas-subtle: #2A3049;
-  --color-canvas-inset: #161A2C;
+  --color-canvas-inset: #11192D;
   --color-fg-default: #EFE8DD;
   --color-fg-muted: #B8B2C4;  --color-fg-subtle: #B8B2C4;
-  --color-border-default: #6C7497;
-  --color-border-muted: #353C58;
-  --color-accent-fg: #E8A3B8;
+  --color-border-default: #77809E;
+  --color-border-muted: #394967;
+  --color-accent-fg: #FFACA2;
   --color-accent-emphasis: #F2B866;
-  --color-btn-text: #EFE8DD;  --color-btn-bg: #20253A;  --color-btn-border: #6C7497;  --color-btn-hover-bg: #2A3049;
+  --color-btn-text: #EFE8DD;  --color-btn-bg: #202D48;  --color-btn-border: #77809E;  --color-btn-hover-bg: #2A3049;
   --color-btn-primary-text: #161A2C;  --color-btn-primary-bg: #F2B866;  --color-btn-primary-hover-bg: #F2B866;
-  --color-segmented-control-bg: #2A3049;  --color-segmented-control-button-bg: #20253A;
-  --color-segmented-control-button-selected-border: #6C7497;
+  --color-segmented-control-bg: #2A3049;  --color-segmented-control-button-bg: #202D48;
+  --color-segmented-control-button-selected-border: #77809E;
 }
+.gsc-reactions-count {font-size: .8rem; color: var(--color-fg-muted); font-weight: 400}
+.gsc-comment-box {border-radius: 6px}

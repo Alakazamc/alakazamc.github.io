@@ -23,34 +23,33 @@ function startGarden(host) {
   const canvas = host.querySelector('[data-toon-canvas]');
   const stage = canvas.parentElement;
   const renderer = new THREE.WebGLRenderer({canvas, antialias:false, stencil:false, powerPreference:'low-power'});
-  renderer.setPixelRatio(1);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NoToneMapping;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFShadowMap;
   const scene = new THREE.Scene();
-  scene.fog = new THREE.Fog(0xe6ecf7, 42, 155);
-  const camera = new THREE.PerspectiveCamera(42, 1, .25, 600);
-  const cameraHome = new THREE.Vector3(10.8, 5.8, 17);
-  const target = new THREE.Vector3(.7, 2.65, -1.6);
+  scene.fog = new THREE.Fog(0xe6ecf7, 23, 85);
+  const camera = new THREE.PerspectiveCamera(36, 1, .25, 600);
+  const cameraHome = new THREE.Vector3(10.1, 4.25, 17.5);
+  const target = new THREE.Vector3(1.55, 3.1, -1.35);
   camera.position.copy(cameraHome);
   camera.lookAt(target);
 
   const hemi = new THREE.HemisphereLight(0xdcecff, 0xb6a6c6, 1.12);
   const sun = new THREE.DirectionalLight(0xfff1d8, 2.25);
-  sun.position.set(-32, 42, 34);
+  sun.position.set(-43, 26, 32);
   sun.castShadow = true;
   Object.assign(sun.shadow.camera, {left:-26,right:26,top:26,bottom:-26,near:1,far:125});
   sun.shadow.mapSize.set(2048,2048);
   sun.shadow.bias = -.0004;
   sun.shadow.normalBias = .035;
-  const fill = new THREE.DirectionalLight(0xa9bdf5, 1.08);
+  const fill = new THREE.DirectionalLight(0x849feb, 1.08);
   fill.position.set(36,22,-30);
   const bounce = new THREE.DirectionalLight(0xd8cbe8,.34);
   bounce.position.set(10,-18,40);
   scene.add(hemi,sun,sun.target,fill,bounce);
   const sky = buildSky(scene,500);
-  buildDistantHills(scene);
+  const hills = buildDistantHills(scene);
 
   // Keep a handful of shared materials and merge the fixed architecture by material.
   const C = {
@@ -94,60 +93,63 @@ function startGarden(host) {
   scene.add(ground);
   // A diagonal walk and a pale forecourt draw the eye towards the shop's door.
   box(C.stone,-1.8,.015,18.6,7.4,.08,46,-.24);
-  box(0xece2d8,3.2,.07,-.1,10,.18,8);
+  box(0xd5c6b5,3.2,.07,1.25,10,.18,10.7);
   box(C.lawn,-7,.008,1.7,9,.04,8);
 
   // Railway at the rear: one shared sleeper mesh, two rails and a modest platform.
-  box(C.ballast,0,.08,-8.6,78,.2,3.2);
-  for(let i=-39;i<40;i++) box(C.timber,i,.23,-8.6,.24,.14,2.65);
+  box(C.ballast,0,.08,-8.6,168,.2,3.2);
+  for(let i=-84;i<84;i++) box(C.timber,i,.23,-8.6,.24,.14,2.65);
   for(const z of [-9.35,-7.85]) {
-    box(C.rail,0,.33,z,78,.17,.13);
-    box(0xb8b5c0,0,.42,z,78,.025,.12);
+    box(C.rail,0,.33,z,168,.17,.13);
+    box(0xb8b5c0,0,.42,z,168,.025,.12);
   }
   box(C.curb,-6,.28,-11.2,21,.6,1.3);
   box(0xe5cf87,-6,.59,-10.65,21,.025,.2);
-  for(let x=-21;x<=21;x+=1.4) {
+  for(let x=-84;x<=84;x+=1.4) {
     box(C.cream,x,.74,-6.5,.09,1.4,.09);
   }
-  box(C.cream,0,1.12,-6.5,44,.09,.09);
-  box(C.cream,0,.62,-6.5,44,.07,.07);
+  box(C.cream,0,1.12,-6.5,168,.09,.09);
+  box(C.cream,0,.62,-6.5,168,.07,.07);
 
   // Poles and suspended cables make perspective visible without a game camera.
-  for(const x of [-13,12]) {
+  for(const x of [-38,-13,12,37]) {
     pole(C.timber,[x,0,-6.7],[x,8.2,-6.7],.105);
     pole(C.timber,[x-1.05,7.7,-6.7],[x+1.05,7.7,-6.7],.065);
     for(const dx of [-.8,.8]) {
       pole(0xddd5cf,[x+dx,7.62,-6.7],[x+dx,8,-6.7],.075);
     }
   }
-  for(const y of [7.78,8.03]) {
-    part(C.rail,new THREE.TubeGeometry(sagCurve(new THREE.Vector3(-13,y,-6.7),new THREE.Vector3(12,y,-6.7),1.05,24),40,.014,4,false),new THREE.Matrix4());
+  for(const x of [-38,-13,12]) for(const y of [7.78,8.03]) {
+    part(C.rail,new THREE.TubeGeometry(sagCurve(new THREE.Vector3(x,y,-6.7),new THREE.Vector3(x+25,y,-6.7),1.05,24),40,.02,4,false),new THREE.Matrix4());
   }
 
   const bookshop = makeBookshop();
   bookshop.group.position.set(3.8,0,-2);
   scene.add(bookshop.group);
-  for(const [x,z,wall,roof] of [[-10,-19,1,0],[1,-23,4,2],[13,-21,2,1]]) {
+  const windows=[];
+  for(const [x,z,wall,roof] of [[-32,-30,2,1],[-23,-25,4,0],[-12,-23,1,0],[1,-23,4,2],[13,-21,2,1]]) {
     const home = makeHouse({x,y:0,z,w:5.5,d:5.4,floors:2,face:'z+',seed:Math.abs(x*11)+5,wall,roof,roofKind:'gable'});
+    home.traverse(m=>{if(m.name==='home-window') windows.push(m.material);});
     scene.add(home);
   }
 
   // Seeded blossom clusters and coloured shadows are the upstream art method.
-  const trees = buildSakura({add:obj=>scene.add(obj)},[
-    {x:-7.2,z:2.3,y:0,scale:1.55,seed:123,collide:false},
-    {x:10.3,z:-4.8,y:0,scale:1.25,seed:97,collide:false},
+  buildSakura({add:obj=>scene.add(obj)},[
+    {x:-5.85,z:1.55,y:0,scale:1.16,seed:123,collide:false},
+    {x:9.45,z:-4.8,y:0,scale:1.14,seed:97,collide:false},
     {x:-15,z:-12,y:0,scale:1.15,seed:32,collide:false},
     {x:2,z:-16,y:0,scale:1.1,seed:54,collide:false},
     {x:16,z:-16,y:0,scale:1.2,seed:61,collide:false},
   ]);
   buildGrove({add:obj=>scene.add(obj)},[
+    ...Array.from({length:23},(_,i)=>({x:i*4-61,z:-34-(i%4)*2,y:0,scale:.84+Math.sin(i*5)*.14,seed:i+1,collide:false})),
     {x:-20,z:-19,y:0,scale:1.45,seed:87,collide:false},
     {x:22,z:-23,y:0,scale:1.5,seed:56,collide:false},
   ]);
   buildShrubs({add:obj=>scene.add(obj)},[
     {x:-9,z:3,r:.65,spread:5,count:18,seed:21},
     {x:-7,z:6,r:.55,spread:3,count:10,seed:25},
-    {x:9,z:1.2,r:.55,spread:2,count:8,seed:31},
+    {x:9,z:1.2,r:.38,spread:2,count:26,seed:31},
     {x:-4,z:-5.4,r:.55,spread:4,count:14,seed:74},
     {x:9,z:-15,r:1.15,spread:16,count:34,seed:41},
   ]);
@@ -174,20 +176,29 @@ function startGarden(host) {
       part(i%2 ? 0xf1c9cd:0xf3e0ab,new THREE.IcosahedronGeometry(.11,0),trs(fx,fy,fz));
     }
   }
+  // Stagger the stone joints and collect windfall along the garden edge.
+  for(let row=0;row<6;row++) for(let col=0;col<7;col++){
+    const x=-1.10+col*1.32+(row%2)*.53;
+    box([0xe6d6c6,0xefdfcc,0xe3d6cf][Math.floor(rng.next()*3)],x,.164,1.8+row*.84,1.304,.018,.828);
+  }
+  for(let i=0;i<160;i++){
+    const x=rng.range(-6,5), z=rng.range(2.3,6);
+    part(i%3?0xf6bdd0:0xffe1da,new THREE.SphereGeometry(.048,5,3),trs(x,.174,z,0,rng.range(0,6),0,1,.14,1.65));
+  }
   flush();
 
   const train = makeTrain();
-  train.position.set(-14,.46,-8.6);
+  train.position.set(-13,.46,-8.6);
   scene.add(train);
   const petals = makePetals();
   scene.add(petals.mesh);
   const shopLamp = new THREE.PointLight(0xffc686,0,7,2);
-  shopLamp.position.set(3.8,2.5,1.15);
+  shopLamp.position.set(4,2.15,1.48);
   scene.add(shopLamp);
-  const pipeline = new Pipeline(renderer,scene,camera,{pixelBudget:1200000});
+  const pipeline = new Pipeline(renderer,scene,camera,{pixelBudget:1650000});
   pipeline.grade.mat.uniforms.uVignette.value = .08;
   pipeline.ink.mat.uniforms.uSens.value=.009;
-  pipeline.ink.mat.uniforms.uConcave.value=.035;
+  pipeline.ink.mat.uniforms.uConcave.value=.052;
 
   // V20「一束光」：光照只跟随 <html data-time>，暂停只跟随舞台的 data-paused（按钮在 gen.js／skin-scenes.js 里）。
   const root = document.documentElement;
@@ -201,19 +212,27 @@ function startGarden(host) {
     lightMode=mode;
     host.dataset.light=mode;
     const night=mode==='night';
-    sun.color.set(night ? 0xa9c5ef:0xfff1d8);
-    sun.intensity=night ? .62:2.25;
-    fill.intensity=night ? .4:1.08;
-    hemi.intensity=night ? .68:1.12;
-    bounce.intensity=night ? .18:.34;
-    hemi.color.set(night ? 0x8598c6:0xdcecff);
-    scene.fog.color.set(night ? 0x647598:0xe6ecf7);
+    sun.color.set(night ? 0xa9c5ef:0xffe6bf);
+    sun.intensity=night ? .38:2.8;
+    fill.intensity=night ? .32:.62;
+    hemi.intensity=night ? .48:.78;
+    bounce.intensity=night ? .13:.22;
+    hemi.color.set(night ? 0x748ed2:0x9fb9fd);
+    scene.fog.color.set(night ? 0x405580:0xe0e3ef);
     const su=sky.dome.material.uniforms;
-    su.uTop.value.set(night ? 0x263e69:0x8fbdea);
-    su.uMid.value.set(night ? 0x7087b0:0xd4e8fa);
-    su.uHaze.value.set(night ? 0xc0a9bc:0xfbe7e9);
-    shopLamp.intensity=night ? 7:0;
-    bookshop.lanterns.forEach(m=>{m.emissiveIntensity=night ? 1.8:.25;});
+    su.uTop.value.set(night ? 0x12204a:0x538ecc);
+    su.uMid.value.set(night ? 0x394e88:0x88c4ed);
+    su.uHaze.value.set(night ? 0xda8e99:0xffe2c3);
+    hills.children.forEach((m,i)=>m.material.color.set(i<2?(night?0x645986:0xb0bad9):(night?0x454c78:0x859dbd)));
+    sky.clouds.traverse(m=>{if(m.material)m.material.color.set(night?0x9285ad:0xfff7eb);});
+    windows.forEach((m,i)=>m.color.set(night && i%3!==0 ? 0xffcf86:0x56738b));
+    train.userData.glass.color.set(night ? 0xffdc96:0x506e85);
+    bookshop.glass.color.set(night ? 0xffb34d:0xffdc9b);
+    bookshop.glass.opacity=night ? .34 : .12;
+    shopLamp.intensity=night ? 18:5;
+    pipeline.grade.mat.uniforms.uWarmth.value=night?0:.03;
+    bookshop.lanterns.forEach(m=>{m.emissiveIntensity=night ? .74:.16;});
+    bookshop.glow.intensity=night ? .58:0;
     draw();
   }
   function draw() {
@@ -229,7 +248,7 @@ function startGarden(host) {
     camera.aspect=width/height;
     camera.position.copy(cameraHome);
     // Keep the complete composition at narrower aspect ratios rather than crop the shop.
-    camera.fov=width/height < 1.4 ? 51:42;
+    camera.fov=width/height < 1.4 ? 43:36;
     camera.updateProjectionMatrix();
     pipeline.setSize(width,height);
     setOutlineResolution(pipeline.size.x,pipeline.size.y);
@@ -243,7 +262,7 @@ function startGarden(host) {
     camera.position.copy(cameraHome);
     camera.position.x+=driftX*.65;camera.position.y+=driftY*.28;
     camera.lookAt(target);
-    train.position.x=((elapsed*.95+17)%66)-31;
+    train.position.x=((elapsed*2.25+41)%86)-54;
     petals.update(elapsed);
     sky.clouds.rotation.y=elapsed*.0018;
     draw();
@@ -297,6 +316,7 @@ function startGarden(host) {
     const g=new THREE.Group();
     const body=cel({color:0xf1e4d3,bands:3}), stripe=cel({color:0x5f938c,bands:3});
     const glass=flat({color:0x526f84}), roof=cel({color:0x8d8a9a,bands:3});
+    g.userData.glass=glass;
     function cube(material,x,y,z,w,h,d) {
       const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
       m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;g.add(m);return m;
@@ -309,7 +329,7 @@ function startGarden(host) {
         cube(stripe,cx,.76,side*.912,6.2,.35,.035);
         for(let win=0;win<6;win++) cube(glass,cx-2.4+win*.94,1.69,side*.917,.7,.72,.035);
       }
-      cube(glass,cx-3.115,1.7,0,.035,.7,1.35);
+      for(const sign of [-1,1]) cube(glass,cx+sign*3.115,1.7,0,.035,.7,1.35);
       for(const wheel of [-2,2])cube(roof,cx+wheel,.19,0,.7,.45,1.6);
     }
     return g;

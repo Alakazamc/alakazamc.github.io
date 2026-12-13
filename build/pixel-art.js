@@ -1,95 +1,55 @@
-// Shared visual treatment: the homepage stage, sign, line map and walker, plus pixel-material details.
-// Existing farm artwork and the current content model stay in use.
-
-// 首屏舞台 + 招牌（V20 第 6.2、6.3 节）：.hero 是同一格叠放的两层，DOM 顺序舞台在前、招牌在后，
-// Tab 与读屏顺序也就是「舞台控件 → 招牌」。舞台是整站唯一的「世界」。
-// 主标题用**本名**（柯西 2026-09-26：「学他，在首页写上自己的名字 陈柯羲」）；网名与签名在下一行保留。
-// 地名牌四个地名都在标记里，由 html[data-skin] 只显示当前那个（不靠脚本，首帧就对）。
+// Thin line controls on the frame, pixel sprites on the railway.
+function glyph(name) {
+  const paths = {
+    sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0',
+    moon:'M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z',
+    pause:'M9 6v12m6-12v12',play:'M7 5v14l11-7Z'
+  };
+  return `<svg aria-hidden="true" class="glyph ${name}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="${paths[name]}"/></svg>`;
+}
 function stage(scene, social) {
   return `<div class="hero">
   <section class="stage" data-stage data-paused="false" aria-label="风景">
-    ${scene}
-    <p class="stage-plate"><span class="plate-sakura">樱花书屋</span><span class="plate-coast">海边夏日</span><span class="plate-observatory">星夜观测站</span><span class="plate-farm">原野农场</span></p>
-    <div class="stage-ctrl" role="group" aria-label="风景光线">
-      <button type="button" class="stage-btn" data-stage-light="day" aria-pressed="true">午后</button>
-      <button type="button" class="stage-btn" data-stage-light="night" aria-pressed="false">入夜</button>
-      <button type="button" class="stage-btn" data-stage-pause aria-pressed="false">暂停风景</button>
+    <div class="frame">${scene}</div>
+    <div class="caption">
+      <p class="stage-plate"><span class="plate-sakura">No. 01　樱花书屋</span><span class="plate-coast">No. 02　海边夏日</span><span class="plate-observatory">No. 03　星夜观测站</span><span class="plate-farm">No. 04　原野农场</span></p>
+      <div class="stage-ctrl" role="group" aria-label="风景控制">
+        <button class="stage-btn" data-stage-light="day" aria-label="午后" aria-pressed="true">${glyph('sun')}</button>
+        <button class="stage-btn" data-stage-light="night" aria-label="入夜" aria-pressed="false">${glyph('moon')}</button>
+        <button class="stage-btn" data-stage-pause aria-label="暂停风景" aria-pressed="false">${glyph('pause')}${glyph('play')}</button>
+      </div>
     </div>
   </section>
   <div class="sign">
-    <h1>陈柯羲</h1>
-    <p class="motto">柯西 Alakazam · fake it til u make it</p>
-    <p class="intro">这里记录我的项目、文章，还有书影音与游戏收藏。</p>
+    <p class="folio">深圳　/　深圳大学智能科学与技术硕士在读</p>
+    <h1>陈柯羲<i>柯西</i> <span>Alakazam</span></h1>
+    <p class="discipline">AI　/　AGENT　/　RAG</p>
+    <p class="intro">我做 AI Agent 和检索系统。也喜欢做游戏、听音乐、写长文，把古怪的想法做成能逛的小世界。</p>
+    <p class="open-now">书屋营业中　·　深圳 <time id="dash-clock"></time>　·　<span id="dash-meta"></span></p>
+    <div class="actions"><a href="#projects">看代表作品　↓</a><a href="posts/index.html">技术文章 ↗</a></div>
     ${social}
   </div>
 </div>`;
 }
-
 const css = `
-/* Pixel art system: square steps and solid materials, no smooth bevels.
-   ⚠️ 颜色只在 build/palette.js 定义（V20）：这里不再写 :root／夜间色板，组件只引用角色变量。 */
-/* 容器（V20 第 5.2 节）：1440 屏内容宽 1272，1920 屏封顶 1560 —— 舞台要放大，9／3 分栏也要约 1232 的内容宽。
-   ⚠️ 写成 min/max 表达式而不是加 @media —— 断点档位有棘轮预算，能不新增就不新增。 */
-.wrap{max-width:min(1560px,max(1200px,100% - 120px));padding:0 24px 40px}
-/* ===== 舞台与招牌（V20 第 6.2、6.3 节；V21 改海报排法）=====
-   .hero 网格里同一格叠两层：舞台在下、招牌在上。用网格叠层而不用绝对定位，
-   舞台变矮（WebGL 出错、矮视口）时容器按招牌撑高，招牌不会探出舞台顶部。
-   V21：招牌不再是一张白纸卡 —— 白卡压在三维画面上像贴上去的 UI。
-   名字与简介直接落在画面左下，底部一层深色渐变（--code-bg 是本站唯一稳定的深底角色，
-   --on-code 是它上面稳定的浅字）保证 11 套色板、昼夜两态都读得清；
-   ≤1080 退回「场景 + 说明条」上下排列，说明条用一条墨线起头，不再套卡。 */
-.hero{position:relative;display:block}
-.stage{position:relative;width:100%;aspect-ratio:21/9;max-height:max(300px,calc(100vh - 220px));overflow:hidden;
-  background:var(--raised);border:1px solid var(--line);box-shadow:var(--lift)}
-/* 地名牌与控件组：半透明深底 + 细亮边，压在画面上不抢主体（旧版是实心纸卡，像两块贴纸）。 */
-.stage-plate{position:absolute;top:var(--s4);left:var(--s4);z-index:2;margin:0;padding:0 8px;letter-spacing:1px;
-  background:color-mix(in srgb,var(--code-bg) 55%,transparent);color:var(--on-code);
-  border:1px solid color-mix(in srgb,var(--on-code) 30%,transparent);font-size:12px;line-height:24px}
 .stage-plate span{display:none}
 html[data-skin="sakura"] .plate-sakura,html[data-skin="coast"] .plate-coast,
 html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-farm{display:inline}
-.stage-ctrl{position:absolute;top:var(--s4);right:var(--s4);z-index:2;display:flex;gap:var(--s1);padding:var(--s1);
-  background:color-mix(in srgb,var(--code-bg) 38%,transparent);
-  border:1px solid color-mix(in srgb,var(--on-code) 26%,transparent);backdrop-filter:blur(6px)}
-.stage-btn{min-height:32px;padding:0 8px;border:1px solid color-mix(in srgb,var(--on-code) 42%,transparent);
-  background:transparent;color:var(--on-code);box-shadow:none;font:inherit;font-size:12px;line-height:24px}
-.stage-btn:hover{background:color-mix(in srgb,var(--on-code) 16%,transparent)}
-.stage-btn[aria-pressed="true"]{background:var(--on-code);color:var(--code-bg);border-color:var(--on-code)}
-/* 招牌：像美术馆墙签一样接在画面下方，一条墨线起头。
-   左栏姓名与签名，右栏一句说明与四枚联系徽章；不叠在画面上，就没有对比度和遮挡问题。 */
-.sign{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--s6);align-items:start;
-  margin:var(--s6) 0 0;padding:var(--s6) 0 0;border-top:2px solid var(--ink);
-  background:none;box-shadow:none;color:var(--ink)}
-.sign h1{grid-column:1/span 6;grid-row:1;margin:0;font:normal 48px/60px var(--pix);color:var(--ink)}
-.sign .motto{grid-column:1/span 6;grid-row:2;margin:var(--s1) 0 0;font-size:12px;line-height:24px;color:var(--ink-2)}
-.sign .intro{grid-column:8/span 5;grid-row:1;max-width:44ch;margin:0 0 var(--s3);font-family:var(--read);font-size:16px;line-height:26px;color:var(--ink);text-wrap:balance}
-.sign .social{grid-column:8/span 5;grid-row:2;justify-content:flex-start;margin:0}
-.sign .soc:hover{background:var(--raised)}
-/* ===== 12 栏网格（V20 第 5.2 节）=====
-   线路图跨满 12 栏；主栏 8／站台 4（≥1400 为 9／3）。主栏 .dash-body 是首页唯一一层卡，拉满这一行；
-   站台 sticky，比视口高时 dash.js 写负的 --side-top，侧栏任何部分都滚得到（第 6.6 节）。 */
-.dash{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--s6);margin-top:var(--s8)}
-.dash-head{grid-column:1/-1;position:relative;min-width:0;margin-bottom:var(--s6);scroll-margin-top:var(--s4)}
-.dash-body{grid-column:span 8;align-self:stretch;min-width:0;padding:var(--s6);border:1px solid var(--line);background:var(--surface);box-shadow:var(--lift)}
-.dash-side{grid-column:span 4;min-width:0;position:sticky;top:var(--side-top,16px);align-self:start}
-/* ===== 线路图（V20 第 6.4 节）=====
-   每个标签是一个车站：线段 ::before、站点 ::after 都是伪元素，不加标记。快车站大方块 + 实线，普通站小方块 + 虚线。
-   每格高 92：0–40 女孩行走带，线段中心 52，快车站点 42–62、普通站点 46–58，站名 68–92。
-   当前站同时靠「站点填满 + 站名变站牌」两种形状变化区分，不只靠颜色。 */
-.dash-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
-.dash-tab{position:relative;display:block;height:92px;color:var(--ink);font-size:12px;line-height:24px;text-decoration:none}
-.dash-tab::before{content:'';position:absolute;left:0;right:0;top:51px;height:2px;background:var(--rail)}
-.dash-tab.is-local::before{background:repeating-linear-gradient(90deg,var(--rail) 0 6px,transparent 6px 12px)}
+.dash{display:grid;grid-template-columns:minmax(0,1fr) 306px;gap:var(--s8) var(--s9)}
+.dash-head{grid-column:1/-1;position:relative;min-width:0;scroll-margin-top:16px}
+.dash-side{min-width:0;position:sticky;top:var(--side-top,16px);align-self:start}
+.dash-body{min-width:0}
+.dash-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.dash-tab{position:relative;height:80px;color:var(--ink);font-size:17px;text-decoration:none;letter-spacing:.1em}
+.dash-tab::before{content:'';position:absolute;left:0;right:0;top:43px;height:3px;background:var(--rail)}
 .dash-tab:first-child::before{left:50%}.dash-tab:last-child::before{right:50%}
-.dash-tab::after{content:'';position:absolute;z-index:1;left:calc(50% - 9px);top:43px;width:18px;height:18px;background:var(--surface);border:3px solid var(--rail)}
-.dash-tab.is-local::after{left:calc(50% - 5px);top:47px;width:10px;height:10px;border-width:2px}
-.dash-tab .stn{position:absolute;left:50%;top:68px;transform:translateX(-50%);padding:0 8px;white-space:nowrap;letter-spacing:.5px}
-.dash-tab.is-local .stn{color:var(--ink-2)}
-.dash-tab[aria-selected="true"]::after{background:var(--plate);border-color:var(--plate)}
-.dash-tab[aria-selected="true"] .stn{background:var(--plate);color:var(--on-plate)}
-.dash-tab:not([aria-selected="true"]):hover::after{background:var(--raised)}
-.dash-tab:hover .stn{text-decoration:underline 2px;text-underline-offset:4px}
-/* 女孩画在整条线路图上的叠层里（不再另占一条 48px 的带），点击穿透到站格。 */
+.dash-tab::after{content:'';position:absolute;left:50%;transform:translateX(-50%);top:37px;width:11px;height:11px;background:var(--surface);border:2px solid var(--rail);border-radius:50%}
+.dash-tab .stn{position:absolute;left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap}
+.dash-tab[aria-selected="true"]::after{background:var(--mark);border-color:var(--paper);outline:2px solid var(--mark)}
+.dash-tab[aria-selected="true"] .stn,.dash-tab:hover{color:var(--mark);font-weight:600}
+.branch{display:flex;justify-content:center;gap:var(--s5);margin-top:var(--s4)}
+.branch a{color:var(--ink-2);text-decoration:none;padding:4px 0}
+.branch a[aria-current]{color:var(--rail);border-bottom:2px solid}
 .dash-track{position:absolute;inset:0;pointer-events:none}
 .dash-walk{position:absolute;left:0;top:0;width:40px;height:40px;pointer-events:none;transform:translate(var(--x,0),var(--y,0));image-rendering:pixelated}
 .dash-walk .art{display:block;width:40px;height:40px;transform-origin:center bottom;animation:hop 280ms steps(2) infinite;animation-play-state:paused}
@@ -97,50 +57,27 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
 .tabpane:not(.on){display:none}
 .tabpane.on{animation:px-pane-in .22s cubic-bezier(.22,1,.36,1) backwards}
 .tabpane>.panel{border:0;box-shadow:none;margin-bottom:0;padding:0;background:none}
-/* ===== 站台侧栏（V20 第 6.6 节）=====
-   状态与唱片机各是一张纸卡（内边距 24，≤760 为 16）。时钟像素 36、问候阅读 14、日期·季节·昼夜像素 12；
-   写作台是整宽 40px 的站牌主按钮（check-dashboard.js 认 .side-acts a[href="write/index.html"]）。 */
-.clock{font-size:36px;line-height:48px;color:var(--ink);font-variant-numeric:tabular-nums}
-.clock b{font-weight:normal;color:var(--ink-2)}
-.greet{min-height:22px;margin:var(--s1) 0 0;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink)}
-#dash-meta{min-height:24px;margin:0;font-family:var(--pix);font-size:12px;line-height:24px;color:var(--ink-2)}
-.side-acts{display:flex;margin-top:var(--s4)}
-.side-acts .abtn{flex:1;justify-content:center;gap:8px;min-height:40px;margin:0;padding:0 12px;
-  background:var(--plate);color:var(--on-plate);border-color:var(--plate)}
-.side-acts .abtn:hover span{text-decoration:underline;text-underline-offset:4px}
 .dash-side .panel{margin-bottom:var(--s6)}.dash-side .panel:last-child{margin-bottom:0}
 @keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
 @keyframes px-pane-in{from{opacity:.35;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media(min-width:1400px){.dash-body{grid-column:span 9}.dash-side{grid-column:span 3}}
-/* ≤1080：招牌接在舞台下沿、宽度跟舞台一致；舞台 2:1；站台落到主栏下方、两块面板并排，不再 sticky。
-   V21：这一段没有画面可以压字，招牌改回「说明条」——纸墨色、两像素墨线起头、不加卡边。 */
 @media(max-width:1080px){
-  .sign{display:block;margin:0;padding:var(--s6) 0 0;border-top:2px solid var(--ink)}
-  .sign h1{font-size:36px;line-height:48px}
-  .sign .motto{margin:var(--s1) 0 var(--s3)}
-  .sign .intro{max-width:none;margin:0 0 var(--s4)}
-  .sign .social{margin:0}
-  .stage{aspect-ratio:2/1}
-  .dash-body,.dash-side{grid-column:1/-1}  .dash-side{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6);margin-top:var(--s6)}
-  .dash-side .panel{margin-bottom:0}
+  .dash{grid-template-columns:minmax(0,1fr)}
+  .dash-side{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6)}
   .wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-/* 首屏的双栏容器（.layout）已换成仪表盘 **.dash**（规则见上方 "首屏仪表盘" 一节）：
-   主栏 1fr + 状态栏 288px。下滑区（留言板、页脚站台）仍是整行，不走两栏。 */
-/* 面板材质（纸卡）与面板头只写在 gen.js 的 .panel、.pt 一处（V20 第 3.5、6.11 节）；四角饰件与作物架随 V20 删了。 */
 .museum-more{line-height:24px}.museum-more a,.more a{color:var(--ink);text-underline-offset:5px}
 /* 「查看全部仓库」与仓库汇总行同一行、靠右 */
 #projects .museum-more{justify-content:flex-end;margin-top:-24px}
 /* ---------- 精选项目与开源贡献（工坊顶部，柯西 2026-10-03；V20 第 6.9 节）----------
-   精选是**显式两列**、第三张跨满两列左图右文（auto-fit 在宽主栏会变 3 列，第三张的跨列放不进第一行剩下的 1 列）；
+   精选是**显式两列**、第一张跨满两列左图右文（auto-fit 在宽主栏会变 3 列，第三张的跨列放不进第一行剩下的 1 列）；
    ≤760 回到单列上图下文。不给卡片加类名：check-workshop.js 按 class="pjcard" 精确计数。
    封面统一 16:10（assets/projects/*.jpg，由 build/_make-covers.py 生成），object-fit:cover 只是兜底。
    卡片是海报材质（纸卡）；文字只用 projects.js 里 10-03 确认过的内容（B03）。 */
 .pjblock{margin:0 0 var(--s6)}
-.pjhead{display:flex;align-items:center;gap:8px;margin:0 0 var(--s3);color:var(--rail);font-size:12px;line-height:24px}
-.pjgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
-.pjgrid>.pjcard:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
-.pjgrid>.pjcard:nth-child(3) .pjshot{align-self:start;border-bottom:0;border-right:1px solid var(--line)}
+.pjhead{display:flex;align-items:center;gap:8px;margin:0 0 var(--s3)}
+.pjgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pjgrid>.pjcard:first-child{grid-column:1/-1;display:grid}
+
 .pjcard{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);box-shadow:var(--lift);
   color:var(--ink);text-decoration:none;transition:background .12s}
 .pjcard:hover{background:var(--raised)}
@@ -148,21 +85,21 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
 .pjshot img{display:block;width:100%;height:100%;object-fit:cover}
 .pjbody{display:flex;flex:1;flex-direction:column;gap:var(--s2);padding:var(--s4)}
 .pjh{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);flex-wrap:wrap}
-.pjname{font-size:24px;line-height:32px;font-weight:normal;overflow-wrap:anywhere}
-.pjrole{font-size:12px;line-height:24px;font-style:normal;padding:0 8px;background:var(--plate);color:var(--on-plate);white-space:nowrap}
+.pjname{line-height:32px;overflow-wrap:anywhere}
+.pjrole{line-height:24px;font-style:normal;white-space:nowrap}
 .pjevent{margin:0;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink-2)}
 .pjtag{margin:0;font-family:var(--read);font-size:16px;line-height:26px;color:var(--ink)}
 .pjstack{display:flex;flex-wrap:wrap;gap:4px}
 .pjstack i{font-size:12px;line-height:24px;font-style:normal;padding:0 8px;background:var(--raised);color:var(--tx-tag)}
-/* 事实列表：每条一行、条间 1px 细线，不加项目符号 */
+/* 事实列表 */
 .pjfacts{display:flex;flex-direction:column;margin:0}
-.pjfacts i{display:block;padding:var(--s2) 0;font-family:var(--read);font-style:normal;font-size:14px;line-height:22px;color:var(--ink-2)}
-.pjfacts i+i{border-top:1px solid var(--line)}
+.pjfacts i{display:block;font-family:var(--read);font-style:normal;font-size:14px;line-height:22px;color:var(--ink-2)}
+
 .pjgo{display:flex;align-items:center;gap:var(--s2);width:fit-content;margin-top:auto;padding-top:var(--s3);font-size:12px;line-height:24px;
   color:var(--ink);text-decoration:underline;text-underline-offset:5px}
 /* 开源贡献：无封面、1px 虚线控件边（虚线表示「参与别人的项目」），视觉上比精选弱一档 —— 作者和贡献者不能长得一样 */
 .pjcontrib{margin-top:var(--s6)}
-.pjcbox{padding:var(--s4);border:1px dashed var(--edge);background:var(--surface)}
+
 .pjcname{display:flex;align-items:baseline;gap:var(--s2);flex-wrap:wrap;margin:0 0 var(--s2)}
 .pjcname b{font-size:24px;line-height:32px;font-weight:normal;color:var(--ink)}
 .pjcname i{font-style:normal;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink-2)}
@@ -179,24 +116,16 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
    .is-article .artpage 高一级（多个 .has-toc），否则同特异性下还是 860 赢。 */
 .is-article .artpage.has-toc{max-width:1000px}
 .is-article .artcover img{border:0;box-shadow:none}
-@media(max-width:760px){.wrap{padding:0 16px 32px}.stage{aspect-ratio:4/3}
-/* 线路图两行、不滚动：60 列网格，快车站 5 × 12 排满第一行，普通站 4 × 15 排满第二行；相馆或友链缺席时按 data-* 改跨度。
-   每格 84：0–32 女孩带，站点 34–54，站名 60–84 —— 与桌面同一套留白（女孩脚下 2px、站点到站名 6px），第一行站名不贴站点。 */
-.dash-tabs{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(60,minmax(0,1fr))}
-.dash-tab{height:84px;grid-column:span 12}.dash-tab.is-local{grid-column:span 15}
-.dash-tabs[data-express="4"] .is-express{grid-column:span 15}.dash-tabs[data-local="3"] .is-local{grid-column:span 20}
-.dash-tab::before{top:42px}.dash-tab::after{top:34px}.dash-tab.is-local::after{top:38px}.dash-tab .stn{top:60px}
-.dash-tab.is-turn-end::before{right:50%}.dash-tab.is-turn-start::before{left:50%}
+@media(max-width:760px){
+.dash{gap:var(--s5)}
 .dash-walk,.dash-walk .art{width:32px;height:32px}
+.dash-tab{height:70px;font-size:15px}
+.dash-tab::before{top:35px}.dash-tab::after{top:29px}
 .dash-side{grid-template-columns:minmax(0,1fr)}
-/* 窄屏联系徽章排成 2×2：自然宽度会在 390 屏上留下「微信」单独一行。 */
-.sign .social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2)}
-/* 面板内边距 16（站台纸卡、子页面板）；主栏工坊仓库与精选海报单列，第三张海报回到上图下文。
-   时刻表的窄屏规则与基础规则同在 gen.js（第 1 层），不在这里写。 */
-.dash-body{padding:var(--s4)}.panel{padding:var(--s4);margin-bottom:var(--s7)}
+.panel{padding:var(--s4);margin-bottom:var(--s7)}
 .rgrid,.wgrid{grid-template-columns:minmax(0,1fr)}.rfoot{display:none}#projects .museum-more{margin-top:20px;justify-content:center}
-.pjgrid{grid-template-columns:minmax(0,1fr)}.pjgrid>.pjcard:nth-child(3){display:flex;flex-direction:column}
-.pjgrid>.pjcard:nth-child(3) .pjshot{border-right:0;border-bottom:1px solid var(--line)}
+.pjgrid{grid-template-columns:minmax(0,1fr)}.pjgrid>.pjcard:first-child{display:flex;flex-direction:column}
+
 .gstrip img{height:96px}.museum-zone-title{flex-wrap:wrap}.douban-mark-link{margin-left:0}}
 /* ===== 窄屏横向溢出的源头（2026-09-20 量出来的，别再当"环境问题"） =====
    ⚠️ 这条**必须留在本文件**：本文件是样式表里最后一份，写进 gen.js 会被上面的
@@ -215,14 +144,6 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
   .shelf-tab i{padding:0 2px}
   /* 书架固定 3 列（第 6.8 节）；海报名「szuDesktop · 荔枝庭院」像素 24 要 264px，320 屏卡内只有约 220（第 6.9 节） */
   .shelf{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .pjname{font-size:12px;line-height:24px}
-  /* 概览的精选取自长项目名（szuDesktop · 荔枝庭院）在 320 屏占掉一半，说明列收窄。 */
-  .ovpj b{width:120px}
-}
-@media(max-width:360px){
-  /* 320 屏地名牌与右上控件组放不进同一行；≤1080 招牌已接在舞台下沿，舞台左下是空的（第 6.2 节，v5） */
-  .stage-plate{top:auto;bottom:var(--s4)}
-  .sign .soc{flex:1 1 calc(50% - 4px)}
 }
 /* ===== 按压反馈（2026-09-22，对标 jonbrown66/pixel-portfolio 的 .pixel-button）=====
    像素按钮的三态手感：hover 上浮 ▸ active 下沉 + 落影收缩，"按得下去"。
@@ -260,4 +181,4 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
 .rcard,.pjcard,.tl-card,.gstrip .gp,.exc,.gal-item,.museum-item,.wcard{animation:px-card-in .28s cubic-bezier(.22,1,.36,1) backwards;animation-delay:min(calc(var(--i,0)*35ms),175ms)}
 `;
 
-module.exports = {stage, css};
+module.exports = {glyph, stage, css};

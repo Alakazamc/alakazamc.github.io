@@ -41,7 +41,7 @@ export function buildSky(scene, radius = 500) {
         float q = floor( t * uBands ) / uBands;
         t = mix( t, q, 0.35 );
 
-        vec3 col = mix( uHaze, uMid, smoothstep( 0.0, 0.30, t ) );
+        vec3 col = mix( uHaze, uMid, smoothstep( 0.0, 0.21, t ) );
         col = mix( col, uTop, smoothstep( 0.26, 0.92, t ) );
 
         // a touch of warmth low in the sky, opposite the sun
@@ -98,8 +98,8 @@ export function buildDistantHills(scene) {
   const rng = rngKit(4242);
 
   const layers = [
-    { z: -330, h: 46, color: PAL.hillFar, width: 900, bumps: 9, y: -6 },
-    { z: -250, h: 34, color: PAL.hill, width: 760, bumps: 7, y: -4 },
+    { z: -155, h: 29, color: PAL.hillFar, width: 520, bumps: 12, y: 12.5 },
+    { z: -106, h: 16, color: PAL.hill, width: 380, bumps: 10, y: 6.5 },
   ];
 
   for (const L of layers) {

@@ -183,7 +183,7 @@ const script = `(function(){
   var stage=document.querySelector('[data-stage]'),visible=new Set();
   function pause(){scenes.forEach(function(scene){scene.dataset.scenePaused=String(document.hidden||!visible.has(scene)||stage.dataset.paused==='true');});}
   var button=stage.querySelector('[data-stage-pause]'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  var setPaused=function(value){stage.dataset.paused=String(value);button.setAttribute('aria-pressed',String(value));button.textContent=value?'继续风景':'暂停风景';pause();};
+  var setPaused=function(value){stage.dataset.paused=String(value);button.setAttribute('aria-pressed',String(value));button.setAttribute('aria-label',value?'继续风景':'暂停风景');pause();};
   setPaused(reduced.matches);
   button.addEventListener('click',function(){setPaused(stage.dataset.paused!=='true');});
   reduced.addEventListener('change',function(event){setPaused(event.matches);});

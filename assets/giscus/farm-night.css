@@ -17,3 +17,5 @@ main {
   --color-segmented-control-bg: #343F31;  --color-segmented-control-button-bg: #283126;
   --color-segmented-control-button-selected-border: #7A8A6E;
 }
+.gsc-reactions-count {font-size: .8rem; color: var(--color-fg-muted); font-weight: 400}
+.gsc-comment-box {border-radius: 6px}

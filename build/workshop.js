@@ -97,8 +97,8 @@ ${sprite(['chest', 'gem', 'crystal', 'coin', 'key', 'star', 'gear',
 <div class="wrap museum-wrap">
   ${sitebar({ prefix: '../', back: '#projects' })}
   <section class="panel museum-page">
-    <h2 class="pt">${ic('chest', 'sm')}工坊</h2>
-    <h1 class="arttitle">仓库 ${repos.length} 个</h1>
+    <h1 class="arttitle">工坊</h1>
+    <p class="artmeta">仓库 ${repos.length} 个</p>
     <p class="artmeta">${metaLine([{ html: ic('gear', 'xs') + '主语言 ' + langs.length + ' 种' }, (tot.languages || '—') + ' 种语言构成',
       '@' + (src.user || 'Alakazamc'), updated && '最近同步 ' + updated])}</p>
     ${featuredHtml('../')}

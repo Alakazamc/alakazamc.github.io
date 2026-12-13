@@ -1,10 +1,7 @@
-// 生成极繁主义星露谷风格主页 v2
-// 参考：theperiperi/portfolio-website（高饱和游戏原色 + box-shadow 像素画 + 视差云）
-//       LidioMonkey/MyWebPage（星露谷主题：自定义光标 + 跟随鼠标的宠物 + 星星动画）
+// V23 · 樱花线书屋
 const fs = require('fs');
 const path = require('path');
 const { validate, buildSprite, ICONS } = require('./icons.js');
-const { toCursorSvg, encode } = require('./cursor.js');
 const { brandIcon } = require('./brands.js');
 // V20 角色色板（第 3 节）：内联样式的第一段，所有组件只引用这里定义的角色变量。
 const PALETTE = require('./palette.js');
@@ -48,21 +45,6 @@ try {
 } catch (e) {
   console.warn('⚠️  读取文章失败，时间线退回占位：' + e.message);
 }
-
-// 光标 = 像素箭头（2026-09-17 柯西要求：去掉宠物系统，改成像素风光标）。
-//
-// 历史：这里以前是荔宝（他家那只猫），光标和页面上跟着跑的跟班共用一份数据。
-// 柯西 2026-09-17 明确要求「不要现在的宠物系统了」→ 跟班整块移除，
-// 光标换成经典像素箭头。荔宝的图标数据（icons.js 的 libao / libao_b / libao_c）
-// **保留不删** —— 站内别处还在用作装饰，而且随时可能要还原。
-//
-// 热点是 (0,0)，所以这里必须传 pad=0（见 cursor.js 的 CURSORS 注释）。
-// 普通态 = 米白填充；可点态 = 金黄填充（arrow_hot，icons.js 里有说明）。
-// ⚠️ 这两支**必须是不同的图**：2026-09-20 柯西反馈"鼠标有点问题"，
-//    以前这里两支都指向 arrow，等于可点处毫无反馈 —— cursor:url() 加载成功时
-//    pointer 兜底关键字不参与渲染，"靠兜底关键字提示可点"这个说法是错的。
-const CUR_A = encode(toCursorSvg('arrow', 0));     // 普通态
-const CUR_B = encode(toCursorSvg('arrow_hot', 0)); // 可点态（金黄）
 
 const errs = validate();
 if (errs.length) { console.error('图标数据有误:\n' + errs.join('\n')); process.exit(1); }
@@ -202,7 +184,7 @@ const timeline = () => {
   // 有时间线内容就渲染真的 —— 本站文章和豆瓣影评在这里是**同一种东西**
   // （都是他写的东西），只用一枚小标签标出来源。
   // 没有内容（数据抓不到 / 还没写过）才退回骨架占位。
-  const list = ARTICLES.slice(0, TL_SHOW);
+  const list = ARTICLES.filter(a=>!/^utopia-\d\d-/.test(a.slug)).slice(0, TL_SHOW);
   const card = (a, i) => TT.row(a, i, { href: 'posts/' + a.slug + '.html', lead: i === 0, ic });
 
   const skeleton = [
@@ -632,45 +614,27 @@ const museum = () => {
 const bottom = () => require('./subpage.js').bottomBlock(
   require('./posts.js').commentsBlock(null, {
     id: 'comments-home',
-    title: '留言板',
+    title: '车站留言簿',
     mapping: 'specific',
     term: 'home'
-  }), '', { current: 1, extras: { left: FARM.planter(), right: FARM.pet() } }
+  }), '', { current: 1, ticket: ticket(), extras: { left: FARM.planter(), right: FARM.pet() } }
 );
 
-// 站台第一块：实时时钟 + 问候 + 日期/季节/昼夜 + 写作台入口。
-// 时钟跑数、深链与女孩行走都由 dash.js 的 dashScript 负责，这里只出结构
-// （样式走 pixel-art.js 的 .clock / .greet / .side-acts）。
-// V20：分享移到页头（每页只有一枚），邮箱只在招牌的联系徽章里 —— 这也修掉了旧状态栏里「邮箱」按钮的溢出。
-// 时钟像素 36、问候阅读 14（直接写整句，不打字）、日期·季节·昼夜像素 12；写作台是整宽的站牌主按钮（第 6.6 节）。
-const statusPanel = () =>
-  panel('状态', 'lantern',
-    '<div class="clock" id="dash-clock">--<b>:</b>--<b>:</b>--</div>' +
-    '<p class="greet" id="dash-greet"></p>' +
-    '<p class="greet" id="dash-meta"></p>' +
-    '<div class="side-acts">' +
-    `<a class="abtn" href="write/index.html">${ic('book')}<span>写作台</span></a>` +
-    '</div>', 'status');
-
-// 概览（V20 第 6.10 节）：第一个元素必须是 <section id="board"> —— dash.js 的 anchorOf() 取 html 里第一个 id，
-// 旧深链 #board 由此继续指向概览。计数是**一张**三段车票（不是三张并列的卡），图标、数字与链接沿用旧招牌。
-// 「最近写下」是两行时刻表（不加 .lead）；没有文章时整块不渲染。这条线不在 #timeline 里，
-// check-timeline.js 因此只量 #timeline .tl-line。
-const overview = () => {
-  const recent = ARTICLES.slice(0, 3);
-  return `<section class="panel" id="board">
-  <h2 class="pt">${ic('star')}概览</h2>
-  <nav class="ticket counts" aria-label="内容概览">
-    <a href="posts/index.html">${ic('book', 'sm')}<b>${ARTICLES.length}</b><span>篇文章</span></a>
-    <a href="museum/index.html">${ic('star', 'sm')}<b>${(DOUBAN.items || []).length + (GAMES.games || []).length + ALBUMS.items.length}</b><span>件馆藏</span></a>
-    <a href="gallery/index.html">${ic('flower', 'sm')}<b>${GALLERY.count || 0}</b><span>张图像</span></a>
-  </nav>
-  ${FEATURED.length ? `<h3 class="ov-h">${ic('crafting')}精选项目</h3>
-  <ul class="ovpj">${FEATURED.map((p) => `<li><a href="workshop/index.html"><b>${p.name}</b><span>${p.role} · ${p.event}</span></a></li>`).join('')}</ul>` : ''}
-  ${recent.length ? `<h3 class="ov-h">${ic('wateringcan')}最近写下</h3>
-  <div class="tlwrap tl-mini"><span class="tl-line"></span><ul class="tl">${recent.map((a, i) => TT.row(a, i, { href: 'posts/' + a.slug + '.html', ic })).join('')}</ul></div>` : ''}
+const recentPosts = () => ARTICLES.filter(a => !/^utopia-\d\d-/.test(a.slug)).slice(0,4);
+const ticket = () => `<nav class="ticket counts" aria-label="内容概览">
+  <span class="stub">樱花线 · 纪念乘车券 <small>№ 0023</small></span>
+  <a href="posts/index.html"><b>${ARTICLES.length}</b> 篇文章</a>
+  <a href="museum/index.html"><b>${(DOUBAN.items || []).length + (GAMES.games || []).length + ALBUMS.items.length}</b> 件馆藏</a>
+  <a href="gallery/index.html"><b>${GALLERY.count || 0}</b> 张图像</a>
+</nav>`;
+const overview = () => `<section class="panel" id="board">
+  <h2 class="pt">代表作品 <small>SELECTED WORKS</small></h2>
+  ${featuredHtml('', true)}
+  ${contribHtml(true)}
+  <h2 class="pt">近期写作 <small>JOURNAL</small></h2>
+  <div class="tlwrap tl-mini"><span class="tl-line"></span><ul class="tl">${recentPosts().map((a,i)=>TT.row(a,i,{href:'posts/'+a.slug+'.html',ic})).join('')}</ul></div>
+  <div class="more"><a href="posts/index.html">阅读全部文章 ↗</a></div>
 </section>`;
-};
 
 const HTML = `<!DOCTYPE html>
 <html lang="zh-CN" data-season="spring" data-time="day">
@@ -692,9 +656,9 @@ ${PALETTE.css()}
    ⚠️ 颜色不在这里定义：全部角色变量与旧名映射由上一段 PALETTE.css() 生成（build/palette.js）。
       这一块只留非颜色令牌 —— check-spacing.js 读源码里第一个行首的 :root 块，它必须还在。 */
 :root{
-  --pix:'FusionPixel','Zpix','Silkscreen',"Courier New",ui-monospace,monospace;
-  /* 阅读字（V20 第 4 节）：会折行或被截断的描述、文章正文用它；像素字只写一行以内的招牌类信息。 */
-  --read:"PingFang SC","HarmonyOS Sans SC","MiSans","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
+  --pix:'FusionPixel',monospace;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",SimSun,serif;
+  --read:"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei UI",sans-serif;
   /* ===== 间距刻度（2026-09-21 立）=====
      这站最细的网格是 2px（2px 边框 / 2px 像素阴影 / steps(2) 步进 / 16px 图标），
      所以规矩分两层：
@@ -710,31 +674,9 @@ ${PALETTE.css()}
    夜里会露出 color-scheme:dark 的黑画布、白天露出白画布。 */
 html{scroll-behavior:smooth;background:var(--paper)}
 body{
-  margin:0; font-family:var(--pix); color:var(--ink);
-  /* ⚠️ font-size 必须显式写在 body 上。以前这里是裸的，所有没单独设字号的
-     元素全部落到浏览器默认 16px —— 而这只字体的设计尺寸是 12px，
-     16px = 把 12px 字形放大 1.333 倍（非整数倍），实测颜色种数从 5 飙到 18，
-     边缘全是半透明过渡，像素感糊掉。这就是「字体不是很好」的根源。
-     12 的整数倍（12/24/36…）才是干净的：24px 实测只有 3 种颜色，
-     每个设计像素正好占 2 屏幕像素，零插值。
-     探针实测：补上这一行，主页非 12 倍数的元素从 41 种降到 1 种。 */
-  font-size:12px;
-  /* V20：纸色实底，删掉渐变天空与 0.8 秒配色过渡 —— 昼夜切换时过渡会让深字压深底（第 3.6 节） */
-  background:var(--paper); min-height:100vh; overflow-x:hidden;
-  cursor:url("${CUR_A}") 0 0, auto;
+  margin:0;font:15px/1.7 var(--read);color:var(--ink);background:var(--paper);min-height:100vh;
 }
-/* 可点处用另一支箭头（CUR_B = 箭头 + 高亮描边，见文件顶部）。
-   ⚠️ 历史教训：这里曾经让普通态和可点态**共用同一张图**，理由是
-   "真正提示可点的是 pointer 兜底关键字"—— 那句话是错的。url() 一旦
-   加载成功，兜底关键字 pointer 根本不参与渲染，用户看到的两地完全一样，
-   划上去毫无反馈。柯西 2026-09-20 反馈"鼠标有点问题"就是指这个。
-   ⚠️ 热点必须跟上面那条一样是 0 0（箭头尖），否则划过可点区域时
-   指针会突然"跳"一下。
-   ⚠️ 选择器要列全：.soc / summary / .copy-code 这些**必须在这里出现**，
-   否则它们各自规则里的 cursor:pointer（特异性更高）会把像素光标顶掉，
-   那几处就又变回系统箭头了 —— 本站踩过这个坑。 */
-button,a,.tag,.tool,.cbtn,.soc,summary,.copy-code,.tl-card,.rcard,.gal-card,
-.sbtn,.share-btn,.music-seek{cursor:url("${CUR_B}") 0 0, pointer}
+button,a,summary,.music-seek{cursor:pointer}
 
 /* ===== 图标 ===== */
 svg.ic{width:16px;height:16px;display:block;image-rendering:pixelated;flex:none}
@@ -748,12 +690,12 @@ svg.ic.sm{width:12px;height:12px} svg.ic.xs{width:9px;height:9px} svg.ic.lg{widt
 .slot.meta {--sb:#F5DC9A;--sl:#FAECCE;--sbd:#A87A2C}
 .slot.body {--sb:#D8CFC0;--sl:#EAE3D8;--sbd:#7C6E58}
 
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px 40px;position:relative;z-index:2}
+.wrap{margin:0 auto;position:relative;z-index:2}
 
 /* 搪瓷徽章（V20 第 3.5 节）：2px 控件边 + 面色 + 2px 实色落影；悬停浮起色，按下见 pixel-art.js 合并的 :active，
    选中（.on）用站牌色。.cbtn 现在只剩热力图翻页键（外观设置里的季节／昼夜键随 V20 删了），材质只写在这一处。 */
 .cbtn{display:flex;flex-direction:column;align-items:center;gap:2px;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;
   padding:5px 8px;font-family:inherit;color:var(--ink);
   /* ⚠️ 必须显式给 .cbtn 写 font-size：<button> 的 UA 默认样式是 13.3333px，
      只给里面的 em 写 12px 管不住按钮本身。13.3333 实测是全场最糊的一档
@@ -771,10 +713,10 @@ svg.ic.sm{width:12px;height:12px} svg.ic.xs{width:9px;height:9px} svg.ic.lg{widt
 /* 联系徽章是搪瓷徽章（V20 第 3.5 节）：40px 高；悬停浮起色（pixel-art.js），按下见那里合并的 :active。
    ⚠️ 焦点框不再单写：全局 :focus-visible 的墨色框对所有底色都 ≥4.5:1（原来的 --gold 框映射后几乎看不见）。 */
 .soc{display:flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 12px;text-decoration:none;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;color:var(--ink);
   transition:transform .1s steps(2),background .15s}
 .soc em{font-style:normal;font-size:12px;line-height:24px;white-space:nowrap}
-.soc .bico{width:20px;height:20px;flex:0 0 20px;display:block}
+.soc .bico{display:block;flex-shrink:0}
 /* 可复制的（邮箱 / 微信）：本质是 <button>，得把浏览器默认样式全部抹掉，
    否则会出现系统灰底和默认字体，跟旁边两枚徽章不是一套皮。 */
 button.soc{font:inherit}
@@ -785,13 +727,13 @@ button.soc .soc-in{display:flex;align-items:center;gap:8px}
    固定贴在地图上方居中，不参与布局（避免把招牌顶高，触发布局检查）。 */
 .contact-tip{position:fixed;left:50%;bottom:66px;transform:translateX(-50%) translateY(8px);
   z-index:400;display:flex;align-items:center;gap:8px;
-  background:var(--surface);color:var(--ink);border:2px solid var(--edge);
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
   box-shadow:var(--lift);padding:9px 12px;
   font-size:12px;letter-spacing:.4px;white-space:nowrap;
   opacity:0;pointer-events:none;transition:opacity .14s,transform .14s}
 .contact-tip.on{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
 .contact-tip b{font-size:12px;font-weight:700;letter-spacing:.6px;
-  background:var(--raised);border:2px solid var(--edge);padding:3px 7px;user-select:all}
+  background:var(--raised);border:1px solid var(--line);padding:3px 7px;user-select:all}
 .contact-tip span{color:var(--ink-2)}
 
 /* 键盘焦点：全局兜底（2026-09-21）。
@@ -825,14 +767,14 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .layout > main,.layout > aside{min-width:0}
 /* 纸卡（V20 第 3.5 节）：面色 + 1px 细线 + --lift（浅色板 2px 硬投影，深色板灯笼色内高光）。
    只有一层边：旧的 4px 墨框、内框、外投影、奶油横纹、挂钉都删了。面板材质只写在这一处。 */
-.panel{position:relative;background:var(--surface);border:1px solid var(--line);box-shadow:var(--lift);
+.panel{position:relative;background:var(--surface);box-shadow:var(--lift);
   padding:var(--s6);margin-bottom:var(--s8)}
 /* 面板头（V20 第 6.11 节）：墨色像素 24／32 的招牌字，前面一枚 16px 图标；不加木牌底、不加粗（像素字假粗体会糊）。
    ⚠️ 这里千万不能写 font:inherit 简写（注意别在注释里打反引号，
    这段 CSS 活在一个 JS 模板字符串里，一个反引号就能把整段字符串提前收掉）——
    font 简写会连 font-size 一起重置。只能单点写 font-family。 */
 .pt{display:flex;align-items:center;gap:var(--s3);width:100%;max-width:100%;margin:0 0 var(--s6);padding:0;
-  color:var(--ink);font-family:inherit;font-size:24px;line-height:32px;font-weight:normal}
+  color:var(--ink);font-family:inherit;font-weight:normal}
 /* V21：面板头后面拉一条细线，把标题从「浮动文字」变成版面的起点。
    只加在面板头这一处，子页面板吃同一条；线用 --line，深浅皮肤都跟着走。 */
 .pt::after{content:'';flex:1;height:1px;margin-left:var(--s2);background:var(--line)}
@@ -846,7 +788,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
    z-index：竖线压在悬停行的浮起底色之上，站点又压在竖线之上，整行的透明点击层在最上面。 */
 .tlwrap{position:relative;--tl-date:72px}
 .tl{list-style:none;margin:0;padding:0}
-.tl-line{position:absolute;z-index:1;left:calc(var(--tl-date) + 26px);top:var(--s4);bottom:var(--s4);width:4px;background:var(--rail)}
+.tl-line{position:absolute;z-index:1;left:calc(var(--tl-date) + 27px);top:var(--s4);bottom:var(--s4);width:2px;background:var(--line)}
 .tl-item{position:relative;display:grid;grid-template-columns:var(--tl-date) 24px minmax(0,1fr);column-gap:var(--s4);align-items:start}
 .tl-item+.tl-item{border-top:1px solid var(--line)}
 .tl-item:hover,.tl-item:focus-within{background:var(--raised)}
@@ -890,7 +832,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .hotbar{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,64px);gap:var(--s2);justify-content:center}
 /* 快捷栏格：物品栏格子（面色底、2px 控件边、下沿一道浮起色），名称常显；当前页那格用站牌色 */
 .hb{display:flex;flex-direction:column;align-items:center;justify-content:center;height:64px;min-width:0;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:inset 0 -4px 0 var(--raised);
+  background:var(--surface);border:1px solid var(--line);box-shadow:inset 0 -4px 0 var(--raised);
   color:var(--ink);text-decoration:none;font-size:12px;line-height:24px;white-space:nowrap}
 .hb:hover{background:var(--raised)}
 .hb[aria-current="page"]{background:var(--plate);color:var(--on-plate);border-color:var(--plate);box-shadow:none}
@@ -964,10 +906,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .cbar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:12px 0 6px;font-size:12px}
 /* 翻页键的材质（搪瓷徽章）写在上面外观设置那条 .cbtn 里，这里只管几何。 */
 .cbtn{display:flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;padding:0}
-  /* ⚠️ 这里以前写着 cursor:pointer —— 它是「.cbtn」（0,1,0），比文件前面那条
-     可点态像素光标规则「button,…,.cbtn」（同为 0,1,0）**出现得更晚**，于是赢下级联，
-     季节/昼夜/翻页这几个按钮悄悄变回系统箭头。base 的 button 规则已经给了像素光标，
-     这里必须留空。守门：build/check-cursor.js 第 3 条（不许有裸 cursor:pointer）。 */
+
 .cbtn:not(.on):hover:not(:disabled){background:var(--raised)}
 .cbtn:focus-visible{outline:2px solid var(--rail);outline-offset:1px}
 .cbtn:disabled{opacity:.35;cursor:default;box-shadow:none}
@@ -990,7 +929,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .ccell:focus-visible{box-shadow:0 0 0 2px var(--rail)}
 /* 悬停提示是票据材质（V20 第 3.5 节）：浮在任意内容上，不挖缺口。 */
 .ctip{position:absolute;z-index:5;left:0;top:0;padding:3px 6px;font-size:12px;white-space:nowrap;pointer-events:none;
-  color:var(--ink);background:var(--surface);border:2px solid var(--edge);box-shadow:var(--lift)}
+  color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:var(--lift)}
 .ctip:not(.on){display:none}
 .cnote{margin:var(--s2) 0 0;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink-2)}
 
@@ -1018,7 +957,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 /* ===== 车票（V20 第 3.5 节）：面色 + 2px 控件边，左右各一个 6×8 方形缺口 =====
    缺口用伪元素画两块与底色相同的小方块盖住边框，不用 clip-path —— clip-path 会连同车票里
    链接的焦点框一起裁掉。--notch 是车票所在的底色（首页主栏卡里是面色）。 */
-.ticket{position:relative;--notch:var(--surface);background:var(--surface);border:2px solid var(--edge)}
+.ticket{position:relative;--notch:var(--surface);background:var(--surface);border:1px solid var(--line)}
 .ticket::before,.ticket::after{content:'';position:absolute;top:50%;width:6px;height:8px;margin-top:-4px;background:var(--notch)}
 .ticket::before{left:-2px}.ticket::after{right:-2px}
 /* 概览计数（第 6.10 节）：一张车票三段，撕线分隔；z-index 让段落的焦点框画在缺口之上。 */
@@ -1034,7 +973,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
   .tlwrap{--tl-date:48px}
   .tl-when b{font-size:12px;line-height:24px}
   .tl-item{grid-template-columns:var(--tl-date) 16px minmax(0,1fr);column-gap:var(--s2)}
-  .tl-line{left:calc(var(--tl-date) + 14px)}
+  .tl-line{left:calc(var(--tl-date) + 15px)}
   .tl-dot{width:16px;height:16px}
   .tl-card{grid-template-columns:minmax(0,1fr);padding:var(--s2) var(--s3)}
   /* 带上 .tl-card 前缀：svg.ic{display:block}（0,1,1）比单个类名高，单写 .tl-go 藏不掉箭头 */
@@ -1053,7 +992,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 /* 分类键是搪瓷徽章，计数 <i> 是芯片（V20 第 6.15 节）。选中用线路色而不是站牌色：
    夜间色板的站牌色就是灯笼黄，博物馆里不许出现黄色框框（硬约束，覆盖第 6.8 节「按下态用站牌色」）。 */
 .shelf-tab{display:flex;align-items:center;gap:4px;font:inherit;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:4px 8px;color:var(--ink)}
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:4px 8px;color:var(--ink)}
 .shelf-tab em{font-style:normal;font-size:12px}
 .shelf-tab i{font-style:normal;font-size:12px;background:var(--raised);color:var(--tx-tag);
   padding:0 4px}
@@ -1095,7 +1034,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .museum-page{max-width:none;margin:0 auto 32px}
 .museum-filters{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
 .museum-filter{display:flex;align-items:center;gap:5px;font:inherit;font-size:12px;color:var(--ink);
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:5px 9px}
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:5px 9px}
 .museum-filter i{font-style:normal;background:var(--raised);color:var(--tx-tag);padding:0 4px}
 .museum-filter:hover{background:var(--raised)}
 .museum-filter.on{background:var(--rail);color:var(--surface);border-color:var(--rail)}
@@ -1125,7 +1064,7 @@ body.is-museum-page{--plate:var(--rail);--on-plate:var(--surface)}
 a.museum-item-link:hover .museum-item-title{text-decoration:underline;text-underline-offset:4px}
 .museum-pager{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px 0 14px}
 .museum-page-btn{font:inherit;font-size:12px;color:var(--ink);background:var(--surface);
-  border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:6px 12px}
+  border:1px solid var(--line);box-shadow:none;padding:6px 12px}
 .museum-page-btn:hover:not(:disabled){background:var(--raised)}
 .museum-page-btn:disabled{opacity:.35}
 .museum-page-info{font-size:12px;min-width:72px;text-align:center}
@@ -1172,12 +1111,11 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
    子页共用：页头 .sitebar（第 6.1 节，样式在 skins.js 的 controlsCss）→ 面板（标题 .pt 是站牌，下面像素 36 的 h1）→ 页脚站台。 */
 /* 搪瓷徽章（V20 第 3.5、6.15 节）：高 40、左右内边距 12。材质只写在这一处：悬停浮起色，按下见 pixel-art.js 合并的 :active。 */
 .abtn{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;font-size:12px;line-height:24px;
-  text-decoration:none;color:var(--ink);background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge)}
+  text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:none}
 .abtn:hover{background:var(--raised)}
 /* 子页标题是站牌（第 7.2 节）：像素 12、站牌底，前面一枚 12px 图标；它下面才是像素 36 的页面标题。
    留言板、评论区这类子页里的普通面板仍用 .pt 的面板头（24／32）。 */
-.artpage>.pt,.museum-page>.pt{gap:var(--s2);margin:0 0 var(--s3);padding:0 var(--s2);font-size:12px;line-height:24px;
-  background:var(--plate);color:var(--on-plate)}
+.artpage>.pt,.museum-page>.pt{gap:var(--s2);margin:0 0 var(--s3);line-height:24px}
 .artpage{margin:0 auto var(--s8)}
 /* 页面主标题像素 36（第 4 节「招牌·大」）；长标题照常折行，text-wrap:balance 让两三行折得均匀。≤760 改 24／36（在 ≤760 块里）。 */
 .arttitle,.gal-title{font-size:36px;line-height:48px;font-weight:normal;margin:var(--s2) 0 var(--s4);word-break:break-word;text-wrap:balance}
@@ -1194,9 +1132,9 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
    和三条复制降级写在那边，这里只管样式。
    ⚠️ 按钮上别写副标题，一个图标 + 「分享」两个字就够。 */
 .share-btn{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;min-height:40px;
-  background:var(--surface);border:2px solid var(--edge);padding:0 12px;
-  font:12px var(--pix);line-height:24px;color:var(--ink);
-  box-shadow:0 2px 0 var(--edge)}
+  background:var(--surface);border:1px solid var(--line);padding:0 12px;
+  font:12px var(--read);line-height:24px;color:var(--ink);
+  box-shadow:none}
 .share-btn:hover{background:var(--raised)}
 .share-btn:active{transform:translateY(2px);box-shadow:none}
 /* 分享结果的小纸条（票据材质，第 6.15 节）：复制成功/失败都要有回执 —— 不然点了没反应，
@@ -1205,7 +1143,7 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
    iOS 的 webview 里不显式开文本选择，长按是选不中的。兜底网址在单独的 <span> 里，阅读字整行。 */
 .share-toast{position:fixed;left:0;right:0;bottom:var(--s6);margin:0 auto;width:fit-content;max-width:min(calc(100vw - 32px),540px);
   transform:translateY(8px);z-index:70;padding:var(--s2) var(--s3);font-size:12px;line-height:24px;
-  background:var(--surface);color:var(--ink);border:2px solid var(--edge);box-shadow:var(--lift);
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:var(--lift);
   opacity:0;visibility:hidden;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text;
   transition:opacity .16s,transform .16s,visibility .16s}
 .share-toast.on{opacity:1;visibility:visible;transform:none}
@@ -1216,7 +1154,7 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
 .artbody{font-family:var(--read);
   font-size:18px;line-height:1.9;max-width:42rem;margin-inline:auto;overflow-wrap:break-word;
   font-kerning:normal}
-.artbody h2,.artbody h3,.artbody h4{font-family:var(--pix);line-height:1.6}
+.artbody h2,.artbody h3,.artbody h4{font-family:var(--read);line-height:1.6}
 .artbody p{margin:0 0 1.25em}
 .artbody h2{font-size:24px;margin:32px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--cream-3)}
 .artbody h3{font-size:24px;font-weight:700;margin:20px 0 8px}
@@ -1241,7 +1179,7 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
 .artbody pre code{background:none;border:0;padding:0;color:inherit}
 /* TOC styles adapted from PaperMod post-single.css (MIT; assets/vendor/papermod-LICENSE.txt). */
 details.toc{max-width:42rem;margin:0 auto 24px;background:var(--cream-2);border:1px solid var(--wood-c)}
-details.toc summary{padding:8px 16px;cursor:url("${CUR_B}") 0 0, pointer;font-size:12px}
+details.toc summary{padding:8px 16px;cursor:pointer;font-size:12px}
 /* 目录条目是会折行的一列标题，用阅读字（V20 第 4 节，v5）；summary「文章目录」仍是像素 12。 */
 .toc .inner{padding:0 16px 12px;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink)}
 .toc ul{list-style:none;margin:0;padding:0}
@@ -1268,7 +1206,7 @@ details.toc summary{padding:8px 16px;cursor:url("${CUR_B}") 0 0, pointer;font-si
 }
 .artbody h2,.artbody h3,.artbody h4{scroll-margin-top:24px}
 .artbody pre{position:relative;padding-top:44px}
-.copy-code{position:absolute;top:6px;right:8px;padding:4px 8px;background:var(--cream-2);color:var(--ink);border:1px solid var(--wood-c);font:12px var(--pix)}
+.copy-code{position:absolute;top:6px;right:8px;padding:4px 8px;background:var(--cream-2);color:var(--ink);border:1px solid var(--wood-c);font:12px var(--read)}
 .copy-code:hover{background:var(--gold)}
 .artbody img{max-width:100%;height:auto;image-rendering:auto;border:3px solid var(--ink);display:block;margin:0 auto}
 .artbody hr{border:0;height:6px;margin:20px 0;
@@ -1292,7 +1230,7 @@ details.toc summary{padding:8px 16px;cursor:url("${CUR_B}") 0 0, pointer;font-si
    截断裁的是 b 自己，不碰 <a> 的焦点框。与文章面板同宽 860。 */
 .apager{display:flex;gap:var(--s4);max-width:860px;margin:0 auto var(--s8)}
 .apg{flex:1;display:flex;flex-direction:column;gap:var(--s1);min-height:40px;padding:var(--s2) var(--s3);
-  background:var(--surface);border:2px solid var(--edge);text-decoration:none;color:var(--ink)}
+  background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .apg:hover{background:var(--raised)}
 .apg.empty{visibility:hidden}
 .apg i{font-style:normal;font-size:12px;line-height:24px;color:var(--ink-2)}
@@ -1310,8 +1248,8 @@ details.toc summary{padding:8px 16px;cursor:url("${CUR_B}") 0 0, pointer;font-si
 
 /* 外观设置（页头右侧）的样式在 skins.js 的 controlsCss（第 6 层），这里不再写。 */
 .toolbar{margin:20px 0 8px;gap:12px}
-.tool{flex-direction:row;min-height:44px;padding:8px 12px;gap:8px;border:2px solid var(--frame);box-shadow:0 3px 0 var(--frame)}
-.tool:hover,.tool:focus-visible{box-shadow:0 3px 0 var(--frame);transform:translateY(-1px)}
+.tool{flex-direction:row;min-height:44px;padding:8px 12px;gap:8px;border:2px solid var(--frame);box-shadow:var(--lift)}
+.tool:hover,.tool:focus-visible{box-shadow:var(--lift);transform:translateY(-1px)}
 .museum-more{margin-top:16px;line-height:24px}
 .artbody{max-width:64ch;margin-inline:auto;line-height:2}
 .artbody h2{font-size:24px;line-height:36px}
@@ -1332,6 +1270,7 @@ ${FARM.css}
 ${PIXEL.css}
 ${MUSIC.css}
 ${SKINS.css}
+${fs.readFileSync(path.join(__dirname,'edition.css'),'utf8')}
 </style>
 </head>
 <body>
@@ -1346,14 +1285,14 @@ ${SKINS.css}
     { label: '工坊',   kind: 'express', html: repos() },
     { label: '文章',   kind: 'express', html: timeline() },
     { label: '博物馆', kind: 'express', html: museum() },
-    { label: '相馆',   kind: 'express', html: galleryPanel() },
+    { label: '相馆',   kind: 'local', html: galleryPanel() },
     { label: '专精',   kind: 'local',   html: techStack() },
     { label: '友链',   kind: 'local',   html: friendsPanel() },
     { label: '日历',   kind: 'local',   html: seasonPanel() },
     { label: '农场',   kind: 'local',   html: farmPanel() }
   ].filter(function(p){ return p.html; }), [
-    statusPanel(),
-    panel('唱片机', 'note', MUSIC.render(), 'music')
+    panel('唱片机', 'note', MUSIC.render(), 'music'),
+    panel('书屋手记', 'book', '<p>最近在读 AI Agent 的运行环境，也在整理关于本体、检索和证据的笔记。</p><a href="posts/utopia-ontology-study-notes.html">翻开本体学习笔记 ↗</a>', 'notes')
   ])}
 
   ${bottom()}
@@ -1410,15 +1349,19 @@ ${cblockScript()}
     document.getElementById('calendar-mode').textContent=(manual||manualTime?'手动外观':'自动外观')+' · '+{spring:'春',summer:'夏',autumn:'秋',winter:'冬'}[root.dataset.season]+'季 · '+(root.dataset.time==='night'?'夜间':'白天');
     document.querySelector('[data-auto-season]').disabled=!manual&&!manualTime;
   }
-  // 舞台右上的「午后／入夜」只是临时覆盖（仅本次访问，刷新或日历「恢复自动」回到时钟），按下态跟着光源走。
+  // 展窗底注里的「午后／入夜」只是临时覆盖（仅本次访问，刷新或日历「恢复自动」回到时钟），按下态跟着光源走。
   var lightButtons = document.querySelectorAll('[data-stage-light]');
   function applyTime(value){
-    root.dataset.time=value;
+    if(root.dataset.time!==value)root.dataset.time=value;
+    document.querySelector('[data-quick-time]').setAttribute('aria-pressed',String(value==='night'));
     lightButtons.forEach(function(b){ b.setAttribute('aria-pressed',String(b.dataset.stageLight===value)); });
   }
   lightButtons.forEach(function(b){
     b.addEventListener('click',function(){ manualTime=true; applyTime(b.dataset.stageLight); updateCalendar(); });
   });
+  document.querySelector('[data-quick-time]').onclick=function(){
+    manualTime=true;applyTime(root.dataset.time==='day'?'night':'day');updateCalendar();
+  };
   function autoSeason(){
     var now=new Date(),season=seasonOf(now.getMonth()+1);
     if(!manual&&root.dataset.season!==season)applySeason(season);

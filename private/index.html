@@ -14,7 +14,7 @@
   root.dataset.time = hour < 6 || hour >= 18 ? 'night' : 'day';
 })();</script>
 <link rel="stylesheet" href="../font.css">
-<link rel="stylesheet" href="../assets/theme.css?v=3feda9745a">
+<link rel="stylesheet" href="../assets/theme.css?v=a789d24093">
 <style>
 .lockbox{max-width:520px;margin:0 0 var(--s6)}
 .lockrow{display:flex;gap:var(--s2);align-items:stretch;flex-wrap:wrap}
@@ -71,6 +71,12 @@
 })();
 </script><script>(function runtime(cfg) {
   var root = document.documentElement;
+  var quick=document.querySelector('[data-quick-time]');
+  if(quick&&!document.querySelector('[data-stage]')){
+    quick.onclick=function(){
+      root.dataset.time=root.dataset.time==='night'?'day':'night';
+    };
+  }
   var buttons = document.querySelectorAll('[data-set-skin]');
   function apply(value) {
     // Swap both text and surfaces together; the old seasonal background tween
@@ -89,7 +95,8 @@
     });
   });
   apply(root.dataset.skin);
-  function commentsTheme() {
+  function syncAppearance() {
+    if(quick)quick.setAttribute('aria-pressed',String(root.dataset.time==='night'));
     // 评论区主题跟皮肤与昼夜（第 6.12 节）：cfg 是 palette.js giscusThemes() 的 8 个地址
     var theme = cfg[root.dataset.skin + '-' + (root.dataset.time === 'night' ? 'night' : 'day')];
     var client = document.querySelector('script[src="https://giscus.app/client.js"]');
@@ -97,23 +104,23 @@
     var frame = document.querySelector('iframe.giscus-frame');
     if (frame) frame.contentWindow.postMessage({giscus: {setConfig: {theme: theme}}}, 'https://giscus.app');
   }
-  commentsTheme();
-  new MutationObserver(commentsTheme).observe(root, {attributes:true, attributeFilter:['data-skin','data-time']});
+  syncAppearance();
+  new MutationObserver(syncAppearance).observe(root, {attributes:true, attributeFilter:['data-skin','data-time']});
   // 评论区是懒加载 iframe：它还没启动完时发出的 setConfig 会丢（线上实测换皮肤后评论区停在旧主题）。
   // giscus 第一次回消息（resizeHeight）时它的监听已经挂好，这时补发一次当前主题；之后的切换直接生效。
   var commentsReady = false;
   addEventListener('message', function (event) {
     if (event.origin !== 'https://giscus.app' || commentsReady) return;
     commentsReady = true;
-    commentsTheme();
+    syncAppearance();
   });
-})({"sakura-day":"https://alakazamc.github.io/assets/giscus/sakura-day.css?v=79d0088f3b","sakura-night":"https://alakazamc.github.io/assets/giscus/sakura-night.css?v=79d0088f3b","coast-day":"https://alakazamc.github.io/assets/giscus/coast-day.css?v=79d0088f3b","coast-night":"https://alakazamc.github.io/assets/giscus/coast-night.css?v=79d0088f3b","observatory-day":"https://alakazamc.github.io/assets/giscus/observatory-day.css?v=79d0088f3b","observatory-night":"https://alakazamc.github.io/assets/giscus/observatory-night.css?v=79d0088f3b","farm-day":"https://alakazamc.github.io/assets/giscus/farm-day.css?v=79d0088f3b","farm-night":"https://alakazamc.github.io/assets/giscus/farm-night.css?v=79d0088f3b"});(function(){
+})({"sakura-day":"https://alakazamc.github.io/assets/giscus/sakura-day.css?v=8f9f5616b0","sakura-night":"https://alakazamc.github.io/assets/giscus/sakura-night.css?v=8f9f5616b0","coast-day":"https://alakazamc.github.io/assets/giscus/coast-day.css?v=8f9f5616b0","coast-night":"https://alakazamc.github.io/assets/giscus/coast-night.css?v=8f9f5616b0","observatory-day":"https://alakazamc.github.io/assets/giscus/observatory-day.css?v=8f9f5616b0","observatory-night":"https://alakazamc.github.io/assets/giscus/observatory-night.css?v=8f9f5616b0","farm-day":"https://alakazamc.github.io/assets/giscus/farm-day.css?v=8f9f5616b0","farm-night":"https://alakazamc.github.io/assets/giscus/farm-night.css?v=8f9f5616b0"});(function(){
   var scenes=Array.from(document.querySelectorAll('.skin-diorama'));
   if(!scenes.length)return;
   var stage=document.querySelector('[data-stage]'),visible=new Set();
   function pause(){scenes.forEach(function(scene){scene.dataset.scenePaused=String(document.hidden||!visible.has(scene)||stage.dataset.paused==='true');});}
   var button=stage.querySelector('[data-stage-pause]'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  var setPaused=function(value){stage.dataset.paused=String(value);button.setAttribute('aria-pressed',String(value));button.textContent=value?'继续风景':'暂停风景';pause();};
+  var setPaused=function(value){stage.dataset.paused=String(value);button.setAttribute('aria-pressed',String(value));button.setAttribute('aria-label',value?'继续风景':'暂停风景');pause();};
   setPaused(reduced.matches);
   button.addEventListener('click',function(){setPaused(stage.dataset.paused!=='true');});
   reduced.addEventListener('change',function(event){setPaused(event.matches);});

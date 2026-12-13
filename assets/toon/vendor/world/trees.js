@@ -106,7 +106,8 @@ export function buildSakura(ctx, spots) {
      * reads as painted blossom.  Tone is biased by height so the top of
      * the canopy catches the light and the underside stays deeper. */
     // Alakazam's closer, fixed garden camera needs a continuous blossom mass.
-    const count = 68 + Math.floor(rng.next() * 14);
+    const count = 148 + Math.floor(rng.next() * 14);
+    const flecks = rngKit(spot.seed+113);
     let yMin = Infinity, yMax = -Infinity;
     for (const c of canopyCenters) {
       yMin = Math.min(yMin, c.y);
@@ -114,9 +115,9 @@ export function buildSakura(ctx, spots) {
     }
     for (let i = 0; i < count; i++) {
       const c = canopyCenters[Math.floor(rng.next() * canopyCenters.length)];
-      const r = 0.56 * S * rng.range(0.68, 1.3);
+      const r = (i%3 ? .36 : .65) * S * rng.range(.54, 1.22);
       const px = c.x + rng.range(-1.15, 1.15) * S;
-      const py = c.y + rng.range(-0.55, 0.95) * S;
+      const py = c.y + rng.range(-0.42, 0.79) * S;
       const pz = c.z + rng.range(-1.15, 1.15) * S;
       let tone;
       if (spot.tone !== undefined) tone = spot.tone;
@@ -126,8 +127,15 @@ export function buildSakura(ctx, spots) {
         if (rng.next() < 0.22) tone = (tone + 1) % 3;
       }
       blobs[tone].push(trs(px, py, pz,
-        rng.range(0, 3), rng.range(0, 3), rng.range(0, 3),
-        r, r * rng.range(0.68, 0.88), r));
+        rng.range(-.3,.3), rng.range(0,3), rng.range(-.3,.3),
+        r*1.3, r * rng.range(.52,.82), r));
+      // A broken silhouette of small, horizontal flower sprays.
+      for(let j=0;j<4;j++){
+        const a=flecks.range(0,Math.PI*2), h=flecks.range(-.5,.75);
+        const span=r*Math.sqrt(1-h*h), size=flecks.range(.13,.34)*r;
+        blobs[h>.45?0:tone].push(trs(px+Math.cos(a)*span*1.25,py+h*r*.8,pz+Math.sin(a)*span,
+          0,a,h*.5,size*1.45,size*.66,size));
+      }
     }
 
     // a small cluster crowning the silhouette
@@ -156,7 +164,15 @@ export function buildSakura(ctx, spots) {
   wood.name = 'sakuraWood';
   ctx.add(wood);
 
-  const blobGeo = new THREE.IcosahedronGeometry(1, 1);
+  const blobGeo = new THREE.SphereGeometry(1, 12, 6);
+  // Bias the normals skyward so adjacent blossoms share broad bands of light.
+  const normals=blobGeo.attributes.normal;
+  for(let i=0;i<normals.count;i++){
+    const v=new THREE.Vector3().fromBufferAttribute(normals,i);
+    v.y+=1.35;
+    v.normalize();
+    normals.setXYZ(i,v.x,v.y,v.z);
+  }
   const canopies = [];
   // Blossom keeps a pink cast even in shade: a violet tint turns it grey, and
   // a normal ramp makes the away-facing side of the canopy read as mauve rock,
@@ -166,7 +182,7 @@ export function buildSakura(ctx, spots) {
     if (!list.length) return;
     const inst = new THREE.InstancedMesh(
       blobGeo,
-      cel({ color: BLOB_TONES[i], bands: 'soft', tint: BLOB_TINT[i] }),
+      cel({ color: BLOB_TONES[i], flat:false, bands: 'soft3', tint: BLOB_TINT[i] }),
       list.length
     );
     list.forEach((m, k) => inst.setMatrixAt(k, m));
@@ -707,7 +723,7 @@ export function buildShrubs(ctx, spots) {
   }
   lists.forEach((list, i) => {
     if (!list.length) return;
-    const inst = new THREE.InstancedMesh(geo, cel({ color: tones[i], bands: 3, tint: 0x5b6f8c }), list.length);
+    const inst = new THREE.InstancedMesh(geo, cel({ color: tones[i], flat:false, bands: "soft", tint: 0x5b6f8c }), list.length);
     list.forEach((m, k) => inst.setMatrixAt(k, m));
     inst.castShadow = true;
     inst.receiveShadow = true;

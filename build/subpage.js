@@ -1,4 +1,4 @@
-﻿// 子页面（文章页 / 博物馆 / 工坊 / 博客）共用的几件事：
+// 子页面（文章页 / 博物馆 / 工坊 / 博客）共用的几件事：
 //   1. 季节与昼夜自动判定 —— 主页面 gen.js 里那套逻辑的等价实现
 //   2. 底部区块 —— 评论区 + 页脚站台（快捷栏、访客车票）
 //   3. 分享键 + 分享脚本 —— 全站每一页都挂一枚（2026-09-21 补齐覆盖）
@@ -85,8 +85,9 @@ const shareBtn = (iconCls, btnCls) =>
 // 样式在 skins.js 的 controlsCss（第 6 层）。
 // 站牌箭头用 play 水平翻转成 ◀（arrow 是鼠标光标那张像素画，翻过来像一枚卡住的指针；第 ③ 批同理）。
 const sitebar = ({ prefix = '', back, extra = '', settings = '', share = true }) => `<header class="sitebar">
-  <div class="sitebar-l">${back == null ? '' : `<a class="brand" href="${homeHref(prefix)}${back}" aria-label="回到主页"><b>柯西</b><span>${ic('play', 'sm')}回到主页</span></a>`}${extra}</div>
-  <div class="sitebar-r">${share ? shareBtn('sm') : ''}<details class="appearance-settings"><summary>外观设置</summary><div class="controls">${SKINS.chooser()}${settings}</div></details></div>
+  <div class="sitebar-l"><a class="brand" href="${back==null?'./':homeHref(prefix)+back}" aria-label="回到主页"><i aria-hidden="true">✿</i><b>柯西</b><span>${back==null?'· ALAKAZAM':'/ '+({'#timeline':'文章','#projects':'工坊','#museum':'博物馆','#gallery':'相馆','#farm':'农场'}[back]||'主页')}</span></a>${extra}</div>
+  <div class="sitebar-r"><button type="button" class="quick-time" aria-label="夜间模式" aria-pressed="false" data-quick-time>${require('./pixel-art.js').glyph('moon')}${require('./pixel-art.js').glyph('sun')}</button>
+  <details class="appearance-settings"><summary>外观设置</summary><div class="controls">${SKINS.chooser()}${settings}</div></details>${share ? shareBtn('sm') : ''}</div>
 </header>`;
 
 const shareScript = () => `<script>
@@ -190,6 +191,7 @@ function bottomBlock(inner, prefix = '', opts = {}) {
   const { left = '', right = '' } = opts.extras || {};
   return `${inner ? `<div class="sitebottom">${inner}</div>` : ''}
 <footer class="platform">
+${opts.ticket || ''}
   <div class="platform-rail" aria-hidden="true"></div>
   <div class="platform-row platform-bar">${left}${hotbar(prefix, current)}${right}</div>
   <div class="platform-row platform-meta">

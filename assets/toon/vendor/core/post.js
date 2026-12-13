@@ -26,14 +26,14 @@ const INK_SHADER = {
     uTexel: { value: new THREE.Vector2() },
     uNear: { value: 0.25 },
     uFar: { value: 600 },
-    uInk: { value: new THREE.Color(PAL.ink) },
+    uInk: { value: new THREE.Color(0x393449) },
     uThickness: { value: 1.35 },
     uSens: { value: 0.0042 },
     uConcave: { value: 0.026 },
-    uConcaveAmount: { value: 0.42 },
-    uFadeStart: { value: 40.0 },
-    uFadeEnd: { value: 98.0 },
-    uStrength: { value: 1.0 },
+    uConcaveAmount: { value: 0.18 },
+    uFadeStart: { value: 18.0 },
+    uFadeEnd: { value: 43.0 },
+    uStrength: { value: .68 },
     uSkyDepth: { value: 420.0 },
   },
   vertexShader: /* glsl */ `
@@ -251,8 +251,8 @@ export class Pipeline {
     const rh = Math.max(2, Math.floor(h * scale));
     this.size.set(rw, rh);
 
-    this.renderer.setPixelRatio(1);
-    this.renderer.setSize(w, h, true);
+    this.renderer.setPixelRatio(Math.min(dpr, 2, scale));
+    this.renderer.setSize(w, h, false);
 
     this.rtScene.setSize(rw, rh);
     this.rtA.setSize(rw, rh);
@@ -264,7 +264,7 @@ export class Pipeline {
     this.ink.mat.uniforms.uNear.value = this.camera.near;
     this.ink.mat.uniforms.uFar.value = this.camera.far;
     // scale ink weight with resolution so lines stay ~2 device px
-    this.ink.mat.uniforms.uThickness.value = 1.05 + 0.55 * scale;
+    this.ink.mat.uniforms.uThickness.value = 0.55 + 0.48 * scale;
   }
 
   render() {

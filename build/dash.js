@@ -6,20 +6,19 @@ function anchorOf(html) {
   return /id="([A-Za-z0-9_-]+)"/.exec(html)[1];
 }
 
-// 线路图（V20 第 6.4 节）：每个面板是一站，kind 为 'express'（快车站）或 'local'（普通站）。
-// 最后一个快车站加 is-turn-end、第一个普通站加 is-turn-start：手机上两行在这里换行，各是一段完整线路。
-// 相馆或友链为空时面板连同车站一起不渲染，<nav> 上的 data-express／data-local 告诉 CSS 每行几站。
+// Four destinations and one transfer station. The branch links keep their original hashes.
 function dash(panes, side) {
-  const kinds = panes.map((p) => p.kind);
-  const lastExpress = kinds.lastIndexOf('express'), firstLocal = kinds.indexOf('local');
-  const tabs = panes.map((p, i) =>
-    `<a class="dash-tab is-${p.kind}${i === lastExpress ? ' is-turn-end' : ''}${i === firstLocal ? ' is-turn-start' : ''}" role="tab" id="dtab-${i}" href="#${anchorOf(p.html)}" aria-controls="dpane-${i}" ` +
-    `aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" data-i="${i}"><span class="stn">${p.label}</span></a>`).join('');
+  const main = panes.filter(p=>p.kind==='express');
+  const local = panes.slice(main.length);
+  const tabs = [...main,{label:'拾光',html:local[0].html}].map((p,i)=>
+    `<a class="dash-tab" role="tab" id="dtab-${i}" href="#${anchorOf(p.html)}" aria-controls="dpane-${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}"><span class="stn">${p.label}</span></a>`).join('');
+  const branch = local.map((p,i)=>`<a id="branch-${i+4}" href="#${anchorOf(p.html)}">${p.label}</a>`).join('');
   const body = panes.map((p, i) =>
-    `<div class="tabpane${i === 0 ? ' on' : ''}" id="dpane-${i}" role="tabpanel" aria-labelledby="dtab-${i}">${p.html}</div>`).join('');
+    `<div class="tabpane${i === 0 ? ' on' : ''}" id="dpane-${i}" role="tabpanel" aria-labelledby="${i<4?'dtab-':'branch-'}${i}">${p.html}</div>`).join('');
   return `<div class="dash">
   <div class="dash-head">
-    <nav class="dash-tabs" role="tablist" aria-label="首页分区" data-express="${kinds.filter((k) => k === 'express').length}" data-local="${kinds.filter((k) => k === 'local').length}">${tabs}</nav>
+    <nav class="dash-tabs" role="tablist" aria-label="樱花线">${tabs}</nav>
+    <nav class="branch" aria-label="拾光支线" hidden>${branch}</nav>
     <div class="dash-track" aria-hidden="true">
       <svg class="dash-walk" viewBox="0 0 16 16"><use class="art" href="#px-girl"></use></svg>
     </div>
@@ -34,19 +33,20 @@ function dashScript() {
 (function(){
   var frames = ${JSON.stringify(FRAMES)};
   var tabs = Array.from(document.querySelectorAll('.dash-tab'));
+  var branch=document.querySelector('.branch'), links=Array.from(branch.children);
   var panes = Array.from(document.querySelectorAll('.tabpane'));
   var bar = document.querySelector('.dash-tabs'), track = document.querySelector('.dash-track');
   var walker = document.querySelector('.dash-walk'), art = walker.querySelector('use');
   var motion = matchMedia('(prefers-reduced-motion: reduce)');
   var current = 0, position = {x: 0, y: 0}, travel = 0;
-  var map = {};
+  var map = Object.create(null);
   panes.forEach(function(p, i){ map[p.querySelector('[id]').id] = i; });
   map.ledger = map.farm;
 
   // 目标坐标相对整条线路图的叠层：x 是站格中心减女孩半宽，y 是站格所在行的顶边（桌面一行恒为 0）。
   // 女孩宽度读 DOM：桌面 40，≤760 时 CSS 改成 32。
   function destination(i){
-    var a = track.getBoundingClientRect(), b = tabs[i].getBoundingClientRect();
+    var a = track.getBoundingClientRect(), b = tabs[Math.min(i,4)].getBoundingClientRect();
     var w = walker.getBoundingClientRect().width;
     return {x: Math.round(b.left + b.width / 2 - w / 2 - a.left), y: Math.round(b.top - a.top)};
   }
@@ -80,30 +80,41 @@ function dashScript() {
     travel = requestAnimationFrame(step);
   }
   function go(i, animate){
-    tabs.forEach(function(t, k){
-      t.setAttribute('aria-selected', String(k === i));
-      t.tabIndex = k === i ? 0 : -1;
-      panes[k].classList.toggle('on', k === i);
+    var station=Math.min(i,4);
+    branch.hidden=i<4;
+    links.forEach(function(a,k){
+      if(k+4===i)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
     });
+    tabs[4].setAttribute('aria-controls','dpane-'+Math.max(i,4));
+    tabs.forEach(function(t,k){
+      t.setAttribute('aria-selected',String(k===station));
+      t.tabIndex=k===station?0:-1;
+    });
+    panes.forEach(function(p,k){p.classList.toggle('on',k===i);});
     current = i;
     place(i, animate);
   }
   function select(i){
-    if (i === current) return;
-    history.pushState(null, '', tabs[i].getAttribute('href'));
-    go(i, true);
+    if(i!==current)history.pushState(null,'',i<4?tabs[i].hash:links[i-4].hash);
+    go(i,true);
+    reveal();
   }
-  tabs.forEach(function(t, i){
+  tabs.concat(links).forEach(function(t,index){
+    var i=index<5?index:index-1;
     t.addEventListener('click', function(e){
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
       e.preventDefault();
       select(i);
     });
   });
+  document.querySelector('.actions a').onclick=function(e){
+    if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+    e.preventDefault();select(1);head.scrollIntoView({behavior:motion.matches?'auto':'smooth'});
+  };
   bar.addEventListener('keydown', function(e){
     var next;
-    if (e.key === 'ArrowRight') next = (current + 1) % tabs.length;
-    else if (e.key === 'ArrowLeft') next = (current + tabs.length - 1) % tabs.length;
+    if (e.key === 'ArrowRight') next = (Math.min(current,4) + 1) % tabs.length;
+    else if (e.key === 'ArrowLeft') next = (Math.min(current,4) + tabs.length - 1) % tabs.length;
     else if (e.key === 'Home') next = 0;
     else if (e.key === 'End') next = tabs.length - 1;
     else return;
@@ -122,7 +133,7 @@ function dashScript() {
   var head = document.querySelector('.dash-head');
   function reveal(){
     var r = head.getBoundingClientRect();
-    if (r.top < 0 || r.bottom > innerHeight) head.scrollIntoView({block: 'start', behavior: motion.matches ? 'auto' : 'smooth'});
+    if (r.top < 0 || r.bottom + 150 > innerHeight) head.scrollIntoView({block: 'start', behavior: motion.matches ? 'auto' : 'smooth'});
   }
   window.addEventListener('popstate', fromHash);
   window.addEventListener('hashchange', function(){ if (fromHash()) reveal(); });
@@ -142,20 +153,16 @@ function dashScript() {
 
   var root = document.documentElement;
   var clock = document.getElementById('dash-clock');
-  var greet = document.getElementById('dash-greet'), meta = document.getElementById('dash-meta');
+  var meta=document.getElementById('dash-meta');
+  var shenzhen=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit'});
   function updateStatus(){
-    var now = new Date(), hour = now.getHours();
-    var pad = function(n){ return String(n).padStart(2, '0'); };
-    clock.innerHTML = pad(hour) + '<b>:</b>' + pad(now.getMinutes()) + '<b>:</b>' + pad(now.getSeconds());
-    var hello = hour < 6 ? '夜深了' : hour < 11 ? '早上好' : hour < 14 ? '中午好' : hour < 18 ? '下午好' : '晚上好';
-    greet.textContent = hello + '，欢迎来坐坐';
-    var season = {spring:'春', summer:'夏', autumn:'秋', winter:'冬'}[root.dataset.season];
-    meta.textContent = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()) +
-      ' · ' + season + ' · ' + (root.dataset.time === 'night' ? '夜间' : '白天');
+    clock.textContent=shenzhen.format(new Date());
+    var season={spring:'春',summer:'夏',autumn:'秋',winter:'冬'}[root.dataset.season];
+    meta.textContent=season+(root.dataset.time==='night'?'夜':'日午后');
   }
   // 读同一份主题状态，也能接住脚本随后进行的自动季节初始化。
   new MutationObserver(updateStatus).observe(root, {attributes:true, attributeFilter:['data-season','data-time']});
-  (function tick(){ updateStatus(); setTimeout(tick, 1000 - Date.now() % 1000); })();
+  (function tick(){ updateStatus(); setTimeout(tick, 60000 - Date.now() % 60000); })();
   document.addEventListener('visibilitychange', function(){ if (!document.hidden) updateStatus(); });
   fromHash();
 })();

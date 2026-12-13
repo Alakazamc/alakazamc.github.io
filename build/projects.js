@@ -19,23 +19,6 @@
  */
 const FEATURED = [
   {
-    id: 'musicspace',
-    name: 'Music Space',
-    role: '主导开发',
-    tagline: '演唱会散场后，同场观众交换彼此没有的视角',
-    event: '腾讯音乐高校 AI Hackathon',
-    stack: ['Three.js', 'Node 24 · SQLite', 'TinyCLIP 端侧模型'],
-    facts: [
-      '三维 Livehouse：全景、人物、照片墙是同一个空间里的镜头切换',
-      '照片私藏 / 本场分享 / 定向交换分别授权，越权读取一律 404',
-      '招呼 → 本人接受 → 双向好友，含谢绝、撤回与屏蔽',
-      '701 项测试 · 32 步多身份浏览器旅程'
-    ],
-    url: 'https://github.com/musicMapTeam/musicSpace',
-    urlLabel: '查看仓库',
-    shot: { src: 'assets/projects/musicspace.jpg', alt: 'Music Space 三维场馆里，两位观众的小人站在舞台与鼓组前' }
-  },
-  {
     id: 'musicmap',
     name: 'Music Map',
     role: '主导开发',
@@ -52,6 +35,23 @@ const FEATURED = [
     urlLabel: '打开演示',
     repoUrl: 'https://github.com/musicMapTeam/musicMap',
     shot: { src: 'assets/projects/musicmap.jpg', alt: 'Music Map 首页：樱树下的夜场唱片店插画，左边是选歌手开始的地方' }
+  },
+  {
+    id: 'musicspace',
+    name: 'Music Space',
+    role: '主导开发',
+    tagline: '演唱会散场后，同场观众交换彼此没有的视角',
+    event: '腾讯音乐高校 AI Hackathon',
+    stack: ['Three.js', 'Node 24 · SQLite', 'TinyCLIP 端侧模型'],
+    facts: [
+      '三维 Livehouse：全景、人物、照片墙是同一个空间里的镜头切换',
+      '照片私藏 / 本场分享 / 定向交换分别授权，越权读取一律 404',
+      '招呼 → 本人接受 → 双向好友，含谢绝、撤回与屏蔽',
+      '701 项测试 · 32 步多身份浏览器旅程'
+    ],
+    url: 'https://github.com/musicMapTeam/musicSpace',
+    urlLabel: '查看仓库',
+    shot: { src: 'assets/projects/musicspace.jpg', alt: 'Music Space 三维场馆里，两位观众的小人站在舞台与鼓组前' }
   },
   {
     id: 'szudesktop',
@@ -100,7 +100,7 @@ const icon = (n, cls) => `<svg class="ic${cls ? ' ' + cls : ''}" viewBox="0 0 16
 /* prefix：所在目录相对站根的补丁 —— 首页传 ''，工坊详情页传 '../'。
    ⚠️ 只补在图片上（链接一律站外绝对地址）；漏传会让工坊页的封面全 404，
    而 404 的 img 在 CSS 里不占位 → 卡片顶上直接少一块，静默。 */
-function featuredHtml(prefix = '') {
+function featuredHtml(prefix = '', compact = false) {
   const cards = FEATURED.map((f, i) => `
       <a class="pjcard" style="--i:${i}" href="${esc(f.url)}" target="_blank" rel="noopener">
         <span class="pjshot"><img src="${esc(prefix + f.shot.src)}" alt="${esc(f.shot.alt)}" width="800" height="500" loading="lazy"></span>
@@ -109,18 +109,22 @@ function featuredHtml(prefix = '') {
           <span class="pjevent">${esc(f.event)}</span>
           <span class="pjtag">${esc(f.tagline)}</span>
           <span class="pjstack">${f.stack.map((s) => `<i>${esc(s)}</i>`).join('')}</span>
-          <span class="pjfacts">${f.facts.map((s) => `<i>${esc(s)}</i>`).join('')}</span>
+          <span class="pjfacts">${(compact ? f.facts.slice(0,1) : f.facts).map((s) => `<i>${esc(s)}</i>`).join('')}</span>
           <span class="pjgo">${esc(f.urlLabel)}${icon('play', 'sm')}</span>
         </span>
       </a>`).join('');
 
-  return `<div class="pjblock" id="featured-projects">
+  return `<div class="pjblock" id="${compact ? 'selected-works' : 'featured-projects'}">
     <p class="pjhead">${icon('chest', 'sm')}<span>精选项目</span>${icon('crystal', 'sm')}</p>
     <div class="pjgrid">${cards}</div>
   </div>`;
 }
 
-function contribHtml() {
+function contribHtml(compact=false) {
+  if(compact) return CONTRIB.map(c=>`<a class="credit" href="${esc(c.url)}" target="_blank" rel="noopener">
+    <small>开源贡献</small><b>${esc(c.name)} · 桌面端 AI Agent ↗</b>
+    <span>修复自动化任务的排队状态与重启补派发问题，相关改动已合并。</span></a>`).join('');
+
   const box = CONTRIB.map((c) => `
       <div class="pjcbox">
         <p class="pjcname"><b>${esc(c.name)}</b><i>${esc(c.what)} · ${esc(c.by)}</i></p>

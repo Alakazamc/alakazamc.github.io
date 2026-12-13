@@ -216,16 +216,26 @@ function blogPage(list) {
   /* 时刻表行：与首页「最新文章」面板同一个渲染函数（timetable.js），check-timeline.js 两个页面都会量。
      链接是同级的 <slug>.html（本页自己在 posts/ 里）。 */
   // 分类标记挂在 li 上，筛选脚本只按它隐藏行；默认全部显示，时间线守门量到的仍是完整列表。
-  const card = (a, i) => row(a, i, { href: a.slug + '.html', lead: i === 0, ic })
-    .replace(/(<li class="tl-item[^"]*")/, '$1 data-cat="' + categoryOf(a) + '"');
+  const chapters=list.filter(a=>/^utopia-\d\d-/.test(a.slug)).sort((a,b)=>a.slug.localeCompare(b.slug));
+  const overview='utopia-ontology-study-notes';
+  const entries=list.some(a=>a.slug===overview)?list.filter(a=>!chapters.includes(a)):list;
+  const card = (a,i) => {
+    let html=row(a,i,{href:a.slug+'.html',lead:i===0,ic,repeat:i>0&&entries[i-1].date===a.date})
+      .replace(/(<li class="tl-item[^"]*")/, '$1 data-cat="' + categoryOf(a) + '" data-date="'+a.date+'"');
+    if(a.slug===overview && chapters.length){
+      const links=chapters.map(c=>`<a href="${esc(c.slug)}.html" data-chapter="${categoryOf(c)}">${esc(c.title)}</a>`).join('');
+      html=html.replace('</li>',`<details class="series"><summary>本体学习笔记　·　展开 ${chapters.length} 篇分章</summary>${links}</details></li>`);
+    }
+    return html;
+  };
 
   const catCount = {};
   list.forEach((a) => { const c = categoryOf(a); catCount[c] = (catCount[c] || 0) + 1; });
   /* 分类栏只用行内样式 + 现成的 .abtn 类：CSS 预算是精确棘轮（841 条），
      往 gen.js 的 <style> 里加规则会直接把 check-css-budget 顶红。 */
   const catbar = `<nav class="catbar" aria-label="文章分类" style="display:flex;flex-wrap:wrap;gap:var(--s2);margin:0 0 var(--s6);padding:0 0 var(--s4);border-bottom:1px solid var(--line)">
-    ${CATEGORIES.map((c) => `<button class="abtn" type="button" data-cat="${c.id}" aria-pressed="${c.id === 'all'}" style="min-height:32px;padding:0 var(--s3);font-size:12px">${c.label} ${c.id === 'all' ? list.length : (catCount[c.id] || 0)}</button>`).join('')}
-    <a class="abtn" href="../private/index.html" style="min-height:32px;padding:0 var(--s3);font-size:12px">🔒 私密 1</a>
+    ${CATEGORIES.map((c) => `<button class="abtn" type="button" data-cat="${c.id}" aria-pressed="${c.id === 'all'}">${c.label} ${c.id === 'all' ? list.length : (catCount[c.id] || 0)}</button>`).join('')}
+    <a class="abtn" href="../private/index.html">🔒 私密 1</a>
   </nav>`;
   const catScript = `<script>
 (function(){
@@ -237,12 +247,20 @@ function blogPage(list) {
     for(var i=0;i<btns.length;i++){
       var on=btns[i]===b;
       btns[i].setAttribute('aria-pressed',on?'true':'false');
-      btns[i].style.background=on?'var(--plate)':'';
-      btns[i].style.color=on?'var(--on-plate)':'';
     }
     var items=document.querySelectorAll('#timeline .tl-item');
+    var prev='';
     for(var j=0;j<items.length;j++){
-      items[j].style.display=(cat==='all'||items[j].getAttribute('data-cat')===cat)?'':'none';
+      var item=items[j], show=cat==='all'||item.dataset.cat===cat;
+      item.querySelectorAll('[data-chapter]').forEach(function(link){
+        link.hidden=cat!=='all'&&link.dataset.chapter!==cat;
+        if(!link.hidden)show=true;
+      });
+      item.style.display=show?'':'none';
+      if(show){
+        item.querySelector('.tl-when').classList.toggle('repeat',item.dataset.date===prev);
+        prev=item.dataset.date;
+      }
     }
   });
 })();
@@ -252,7 +270,7 @@ function blogPage(list) {
   // 一篇都没有时不画时间线，留一句指向写作台的话（不留空面板）。
   const timeline = list.length
     ? `<div class="tlwrap" id="timeline"><span class="tl-line"></span>
-    <ul class="tl">${list.map(card).join('')}</ul>
+    <ul class="tl">${entries.map(card).join('')}</ul>
   </div>`
     : '<p class="blog-note">还没有文章。去 <a href="../write/index.html">写作台</a> 写第一篇。</p>';
 
@@ -274,8 +292,8 @@ ${spriteFor(['mailbox', 'basket', 'book', 'play']
 <div class="wrap">
   ${sitebar({ prefix: '../', back: '#timeline' })}
   <section class="panel artpage">
-    <h2 class="pt">${ic('basket', 'sm')}博客</h2>
-    <h1 class="arttitle">一共 ${list.length} 篇</h1>
+    <h1 class="arttitle">文章</h1>
+    <p class="artmeta">一共 ${list.length} 篇</p>
     <p class="artmeta">${metaLine(['本站手写 ' + siteCount + ' 篇', '豆瓣影评 ' + doubanCount + ' 篇', '按时间倒序'])}</p>
     ${catbar}
     ${timeline}

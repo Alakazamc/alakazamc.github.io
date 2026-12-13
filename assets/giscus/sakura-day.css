@@ -3,17 +3,19 @@
 @import url("https://giscus.app/themes/noborder_light.css");
 main {
   color-scheme: light;
-  --color-canvas-default: #FFFBF5;  --color-canvas-overlay: #FFFBF5;
+  --color-canvas-default: #FCF9F3;  --color-canvas-overlay: #FCF9F3;
   --color-canvas-subtle: #F2E7DA;
-  --color-canvas-inset: #F7F1E8;
-  --color-fg-default: #2A2731;
+  --color-canvas-inset: #F2EBE0;
+  --color-fg-default: #222B3D;
   --color-fg-muted: #5B5566;  --color-fg-subtle: #5B5566;
   --color-border-default: #8E8174;
   --color-border-muted: #E4D9CC;
-  --color-accent-fg: #A34560;
-  --color-accent-emphasis: #2E5E6E;
-  --color-btn-text: #2A2731;  --color-btn-bg: #FFFBF5;  --color-btn-border: #8E8174;  --color-btn-hover-bg: #F2E7DA;
-  --color-btn-primary-text: #FFFBF5;  --color-btn-primary-bg: #2E5E6E;  --color-btn-primary-hover-bg: #2E5E6E;
-  --color-segmented-control-bg: #F2E7DA;  --color-segmented-control-button-bg: #FFFBF5;
+  --color-accent-fg: #A33842;
+  --color-accent-emphasis: #205D58;
+  --color-btn-text: #222B3D;  --color-btn-bg: #FCF9F3;  --color-btn-border: #8E8174;  --color-btn-hover-bg: #F2E7DA;
+  --color-btn-primary-text: #FCF9F3;  --color-btn-primary-bg: #205D58;  --color-btn-primary-hover-bg: #205D58;
+  --color-segmented-control-bg: #F2E7DA;  --color-segmented-control-button-bg: #FCF9F3;
   --color-segmented-control-button-selected-border: #8E8174;
 }
+.gsc-reactions-count {font-size: .8rem; color: var(--color-fg-muted); font-weight: 400}
+.gsc-comment-box {border-radius: 6px}

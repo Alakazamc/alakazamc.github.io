@@ -15,29 +15,29 @@ const TEXT = ['tx-3', 'tx-link', 'tx-em', 'tx-tag', 'tx-quote', 'tx-code', 'tx-n
 const KEYS = ROLES.concat(TEXT, ['color-scheme']);
 
 // 材质阴影按色板深浅定：浅色板硬投影，深色板灯笼色内高光（第 3.1、3.5 节）。
-const HARD = '2px 2px 0 var(--shadow)';
-const INSET = 'inset 0 2px 0 var(--glow)';
+const PAPER_LIFT = '0 6px 22px color-mix(in srgb,var(--shadow) 35%,transparent)';
+const INSET = 'inset 0 1px 0 var(--glow)';
 
 // 语义文字色默认由角色派生：--tx-3 = 次墨，--tx-link／--tx-em／--tx-num = 强调，--tx-tag = 线路色。
 // 色板里写了的以色板为准（农场按季另取、夜间数字取灯笼色）。
 const full = (p) => {
   const out = Object.assign({ 'tx-3': p['ink-2'], 'tx-link': p.mark, 'tx-em': p.mark, 'tx-tag': p.rail, 'tx-num': p.mark }, p);
-  out.lift = out['color-scheme'] === 'light' ? HARD : INSET;
+  out.lift = out['color-scheme'] === 'light' ? PAPER_LIFT : INSET;
   return out;
 };
 
 // Sakura colours draw on Kenton Wang's Sakura Crossing (MIT; see bundled attribution).
-// 樱花书屋（默认皮肤，第 3.2 节）：深樱加深到 #A34560（纸上 5.23:1）。
+// 樱花书屋（默认皮肤，第 3.2 节）：深樱加深到 #A33842（纸上 5.23:1）。
 const SAKURA_DAY = full({
-  paper: '#F7F1E8', surface: '#FFFBF5', raised: '#F2E7DA', ink: '#2A2731', 'ink-2': '#5B5566',
-  line: '#E4D9CC', edge: '#8E8174', mark: '#A34560', rail: '#2E5E6E', plate: '#2E5E6E', 'on-plate': '#FFFBF5',
-  lamp: '#F0B45C', 'on-lamp': '#2A2731', sakura: '#E79BB0', leaf: '#7FA58C', wood: '#A8734A',
-  shadow: '#D6C7B5', glow: 'transparent', 'code-bg': '#2A2731', 'on-code': '#F7F1E8',
-  'tx-quote': '#6A4E6E', 'tx-code': '#8A5A33', 'tx-num': '#A34560', 'tx-link-line': '#CA93AD', 'color-scheme': 'light'
+  paper: '#F2EBE0', surface: '#FCF9F3', raised: '#F2E7DA', ink: '#222B3D', 'ink-2': '#5B5566',
+  line: '#E4D9CC', edge: '#8E8174', mark: '#A33842', rail: '#205D58', plate: '#205D58', 'on-plate': '#FCF9F3',
+  lamp: '#F0B45C', 'on-lamp': '#222B3D', sakura: '#E79BB0', leaf: '#7FA58C', wood: '#A8734A',
+  shadow: '#D6C7B5', glow: 'transparent', 'code-bg': '#222B3D', 'on-code': '#F2EBE0',
+  'tx-quote': '#6A4E6E', 'tx-code': '#8A5A33', 'tx-num': '#A33842', 'tx-link-line': '#CA93AD', 'color-scheme': 'light'
 });
 const SAKURA_NIGHT = full({
-  paper: '#161A2C', surface: '#20253A', raised: '#2A3049', ink: '#EFE8DD', 'ink-2': '#B8B2C4',
-  line: '#353C58', edge: '#6C7497', mark: '#E8A3B8', rail: '#6FB3C0', plate: '#F2B866', 'on-plate': '#161A2C',
+  paper: '#11192D', surface: '#202D48', raised: '#2A3049', ink: '#EFE8DD', 'ink-2': '#B8B2C4',
+  line: '#394967', edge: '#77809E', mark: '#FFACA2', rail: '#6FB3C0', plate: '#F2B866', 'on-plate': '#161A2C',
   lamp: '#F2B866', 'on-lamp': '#161A2C', sakura: '#E8A3B8', leaf: '#7FA58C', wood: '#C9956A',
   shadow: '#0C0F1C', glow: '#F2B86647', 'code-bg': '#10131F', 'on-code': '#EFE8DD',
   'tx-quote': '#C9BDE0', 'tx-code': '#F2C48A', 'tx-num': '#F2B866', 'tx-link-line': '#8F6886', 'color-scheme': 'dark'
@@ -195,6 +195,8 @@ main {
   --color-segmented-control-bg: ${p.raised};  --color-segmented-control-button-bg: ${p.surface};
   --color-segmented-control-button-selected-border: ${p.edge};
 }
+.gsc-reactions-count {font-size: .8rem; color: var(--color-fg-muted); font-weight: 400}
+.gsc-comment-box {border-radius: 6px}
 `;
 }
 

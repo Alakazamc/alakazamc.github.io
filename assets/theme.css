@@ -2,17 +2,17 @@
    手工改了下次构建会被覆盖，build/check.js 也会报两份不一致。 */
 
 /* ===== V20 色板（build/palette.js 生成，勿在此改；Sakura colours draw on Sakura Crossing, MIT） ===== */
-:root,html[data-skin="sakura"]{--paper:#F7F1E8;--surface:#FFFBF5;--raised:#F2E7DA;--ink:#2A2731;--ink-2:#5B5566;--line:#E4D9CC;--edge:#8E8174;--mark:#A34560;--rail:#2E5E6E;--plate:#2E5E6E;--on-plate:#FFFBF5;--lamp:#F0B45C;--on-lamp:#2A2731;--sakura:#E79BB0;--leaf:#7FA58C;--wood:#A8734A;--shadow:#D6C7B5;--glow:transparent;--lift:2px 2px 0 var(--shadow);--code-bg:#2A2731;--on-code:#F7F1E8;--tx-3:#5B5566;--tx-link:#A34560;--tx-em:#A34560;--tx-tag:#2E5E6E;--tx-quote:#6A4E6E;--tx-code:#8A5A33;--tx-num:#A34560;--tx-link-line:#CA93AD;color-scheme:light}
-html[data-time="night"][data-skin="sakura"]{--paper:#161A2C;--surface:#20253A;--raised:#2A3049;--ink:#EFE8DD;--ink-2:#B8B2C4;--line:#353C58;--edge:#6C7497;--mark:#E8A3B8;--rail:#6FB3C0;--plate:#F2B866;--on-plate:#161A2C;--lamp:#F2B866;--on-lamp:#161A2C;--sakura:#E8A3B8;--leaf:#7FA58C;--wood:#C9956A;--shadow:#0C0F1C;--glow:#F2B86647;--lift:inset 0 2px 0 var(--glow);--code-bg:#10131F;--on-code:#EFE8DD;--tx-3:#B8B2C4;--tx-link:#E8A3B8;--tx-em:#E8A3B8;--tx-tag:#6FB3C0;--tx-quote:#C9BDE0;--tx-code:#F2C48A;--tx-num:#F2B866;--tx-link-line:#8F6886;color-scheme:dark}
-html[data-skin="coast"]{--paper:#EEF4F2;--surface:#FFFDF7;--raised:#E2EDEC;--ink:#253F4B;--ink-2:#4E6770;--line:#D3E4E5;--edge:#6F8E98;--mark:#1F6585;--rail:#286E69;--plate:#216788;--on-plate:#FFFDF7;--lamp:#E2C38C;--on-lamp:#253F4B;--sakura:#D88C7A;--leaf:#8FB5A6;--wood:#B89268;--shadow:#C6D6D6;--glow:transparent;--lift:2px 2px 0 var(--shadow);--code-bg:#203D4C;--on-code:#E6F6F7;--tx-3:#4E6770;--tx-link:#1F6585;--tx-em:#1F6585;--tx-tag:#286E69;--tx-quote:#4F6A89;--tx-code:#7F5326;--tx-num:#1F6585;--tx-link-line:#82B6CA;color-scheme:light}
-html[data-time="night"][data-skin="coast"]{--paper:#18262F;--surface:#223642;--raised:#2C4350;--ink:#E9F3F2;--ink-2:#B4C8CC;--line:#34495A;--edge:#6A8A99;--mark:#A4D9F0;--rail:#A4D1C4;--plate:#E7CA92;--on-plate:#18262F;--lamp:#E7CA92;--on-lamp:#18262F;--sakura:#D88C7A;--leaf:#8FB5A6;--wood:#B89268;--shadow:#0E1820;--glow:#E7CA9240;--lift:inset 0 2px 0 var(--glow);--code-bg:#142630;--on-code:#E7F6F5;--tx-3:#B4C8CC;--tx-link:#A4D9F0;--tx-em:#A4D9F0;--tx-tag:#A4D1C4;--tx-quote:#BDCFED;--tx-code:#F5C19C;--tx-num:#E7CA92;--tx-link-line:#628DA2;color-scheme:dark}
-html[data-skin="observatory"]{--paper:#172235;--surface:#202F48;--raised:#2B3B57;--ink:#EEEEF2;--ink-2:#C4C9D7;--line:#35445E;--edge:#7A87A3;--mark:#B8D9F4;--rail:#B2D0C6;--plate:#E4BF87;--on-plate:#172235;--lamp:#E4BF87;--on-lamp:#172235;--sakura:#D0C2E8;--leaf:#B2D0C6;--wood:#C6A16C;--shadow:#0F1828;--glow:#E4BF8733;--lift:inset 0 2px 0 var(--glow);--code-bg:#121B2E;--on-code:#E7EDF7;--tx-3:#C4C9D7;--tx-link:#B8D9F4;--tx-em:#B8D9F4;--tx-tag:#B2D0C6;--tx-quote:#D0C2E8;--tx-code:#F0B7A1;--tx-num:#E4BF87;--tx-link-line:#738CA9;color-scheme:dark}
-html[data-time="night"][data-skin="observatory"]{--paper:#101A2C;--surface:#19263D;--raised:#243450;--ink:#E9EAF0;--ink-2:#BDC4D4;--line:#2E3C55;--edge:#62708C;--mark:#AED1F2;--rail:#AFCBC2;--plate:#DDBD8C;--on-plate:#101A2C;--lamp:#DDBD8C;--on-lamp:#101A2C;--sakura:#D0C2E8;--leaf:#B2D0C6;--wood:#C6A16C;--shadow:#080E1A;--glow:#DDBD8C33;--lift:inset 0 2px 0 var(--glow);--code-bg:#0C1424;--on-code:#E5EBF6;--tx-3:#BDC4D4;--tx-link:#AED1F2;--tx-em:#AED1F2;--tx-tag:#AFCBC2;--tx-quote:#CBBCE8;--tx-code:#ECB69F;--tx-num:#DDBD8C;--tx-link-line:#617E9F;color-scheme:dark}
-html[data-skin="farm"]{--paper:#EEF1DC;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#276B43;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:2px 2px 0 var(--shadow);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#65523C;--tx-link:#276B43;--tx-em:#A8346A;--tx-tag:#276B43;--tx-quote:#6E5297;--tx-code:#8F4A1B;--tx-num:#276B43;--tx-link-line:#8FCB6B;color-scheme:light}
-html[data-skin="farm"][data-season="summer"]{--paper:#E6F0EC;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#155E96;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:2px 2px 0 var(--shadow);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#65523C;--tx-link:#155E96;--tx-em:#A2440C;--tx-tag:#35703C;--tx-quote:#415E7E;--tx-code:#8F4A1B;--tx-num:#155E96;--tx-link-line:#7EC8F0;color-scheme:light}
-html[data-skin="farm"][data-season="autumn"]{--paper:#F5E8D2;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#9A4E2A;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:2px 2px 0 var(--shadow);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#65523C;--tx-link:#9A4E2A;--tx-em:#8C3B12;--tx-tag:#7A5E10;--tx-quote:#6B4A6B;--tx-code:#7F3E12;--tx-num:#9A4E2A;--tx-link-line:#E8A33D;color-scheme:light}
-html[data-skin="farm"][data-season="winter"]{--paper:#ECF0F1;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#335F7C;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:2px 2px 0 var(--shadow);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#5F5F67;--tx-link:#335F7C;--tx-em:#4A5A68;--tx-tag:#45667A;--tx-quote:#4C5C7E;--tx-code:#55667A;--tx-num:#335F7C;--tx-link-line:#9DBECB;color-scheme:light}
-html[data-time="night"][data-skin="farm"]{--paper:#1C251F;--surface:#283126;--raised:#343F31;--ink:#F3E8CE;--ink-2:#C6BEA5;--line:#45503D;--edge:#7A8A6E;--mark:#9FD9F5;--rail:#A0B575;--plate:#DDBC70;--on-plate:#1C251F;--lamp:#DDBC70;--on-lamp:#1C251F;--sakura:#FF9EC4;--leaf:#9FD98F;--wood:#C98A4B;--shadow:#0F1511;--glow:#DDBC7033;--lift:inset 0 2px 0 var(--glow);--code-bg:#141B16;--on-code:#F3E8CE;--tx-3:#C6BEA5;--tx-link:#9FD9F5;--tx-em:#FFD54A;--tx-tag:#9FD98F;--tx-quote:#C9B3E8;--tx-code:#F0A890;--tx-num:#FFD54A;--tx-link-line:#5B8DD9;color-scheme:dark}
+:root,html[data-skin="sakura"]{--paper:#F2EBE0;--surface:#FCF9F3;--raised:#F2E7DA;--ink:#222B3D;--ink-2:#5B5566;--line:#E4D9CC;--edge:#8E8174;--mark:#A33842;--rail:#205D58;--plate:#205D58;--on-plate:#FCF9F3;--lamp:#F0B45C;--on-lamp:#222B3D;--sakura:#E79BB0;--leaf:#7FA58C;--wood:#A8734A;--shadow:#D6C7B5;--glow:transparent;--lift:0 6px 22px color-mix(in srgb,var(--shadow) 35%,transparent);--code-bg:#222B3D;--on-code:#F2EBE0;--tx-3:#5B5566;--tx-link:#A33842;--tx-em:#A33842;--tx-tag:#205D58;--tx-quote:#6A4E6E;--tx-code:#8A5A33;--tx-num:#A33842;--tx-link-line:#CA93AD;color-scheme:light}
+html[data-time="night"][data-skin="sakura"]{--paper:#11192D;--surface:#202D48;--raised:#2A3049;--ink:#EFE8DD;--ink-2:#B8B2C4;--line:#394967;--edge:#77809E;--mark:#FFACA2;--rail:#6FB3C0;--plate:#F2B866;--on-plate:#161A2C;--lamp:#F2B866;--on-lamp:#161A2C;--sakura:#E8A3B8;--leaf:#7FA58C;--wood:#C9956A;--shadow:#0C0F1C;--glow:#F2B86647;--lift:inset 0 1px 0 var(--glow);--code-bg:#10131F;--on-code:#EFE8DD;--tx-3:#B8B2C4;--tx-link:#FFACA2;--tx-em:#FFACA2;--tx-tag:#6FB3C0;--tx-quote:#C9BDE0;--tx-code:#F2C48A;--tx-num:#F2B866;--tx-link-line:#8F6886;color-scheme:dark}
+html[data-skin="coast"]{--paper:#EEF4F2;--surface:#FFFDF7;--raised:#E2EDEC;--ink:#253F4B;--ink-2:#4E6770;--line:#D3E4E5;--edge:#6F8E98;--mark:#1F6585;--rail:#286E69;--plate:#216788;--on-plate:#FFFDF7;--lamp:#E2C38C;--on-lamp:#253F4B;--sakura:#D88C7A;--leaf:#8FB5A6;--wood:#B89268;--shadow:#C6D6D6;--glow:transparent;--lift:0 6px 22px color-mix(in srgb,var(--shadow) 35%,transparent);--code-bg:#203D4C;--on-code:#E6F6F7;--tx-3:#4E6770;--tx-link:#1F6585;--tx-em:#1F6585;--tx-tag:#286E69;--tx-quote:#4F6A89;--tx-code:#7F5326;--tx-num:#1F6585;--tx-link-line:#82B6CA;color-scheme:light}
+html[data-time="night"][data-skin="coast"]{--paper:#18262F;--surface:#223642;--raised:#2C4350;--ink:#E9F3F2;--ink-2:#B4C8CC;--line:#34495A;--edge:#6A8A99;--mark:#A4D9F0;--rail:#A4D1C4;--plate:#E7CA92;--on-plate:#18262F;--lamp:#E7CA92;--on-lamp:#18262F;--sakura:#D88C7A;--leaf:#8FB5A6;--wood:#B89268;--shadow:#0E1820;--glow:#E7CA9240;--lift:inset 0 1px 0 var(--glow);--code-bg:#142630;--on-code:#E7F6F5;--tx-3:#B4C8CC;--tx-link:#A4D9F0;--tx-em:#A4D9F0;--tx-tag:#A4D1C4;--tx-quote:#BDCFED;--tx-code:#F5C19C;--tx-num:#E7CA92;--tx-link-line:#628DA2;color-scheme:dark}
+html[data-skin="observatory"]{--paper:#172235;--surface:#202F48;--raised:#2B3B57;--ink:#EEEEF2;--ink-2:#C4C9D7;--line:#35445E;--edge:#7A87A3;--mark:#B8D9F4;--rail:#B2D0C6;--plate:#E4BF87;--on-plate:#172235;--lamp:#E4BF87;--on-lamp:#172235;--sakura:#D0C2E8;--leaf:#B2D0C6;--wood:#C6A16C;--shadow:#0F1828;--glow:#E4BF8733;--lift:inset 0 1px 0 var(--glow);--code-bg:#121B2E;--on-code:#E7EDF7;--tx-3:#C4C9D7;--tx-link:#B8D9F4;--tx-em:#B8D9F4;--tx-tag:#B2D0C6;--tx-quote:#D0C2E8;--tx-code:#F0B7A1;--tx-num:#E4BF87;--tx-link-line:#738CA9;color-scheme:dark}
+html[data-time="night"][data-skin="observatory"]{--paper:#101A2C;--surface:#19263D;--raised:#243450;--ink:#E9EAF0;--ink-2:#BDC4D4;--line:#2E3C55;--edge:#62708C;--mark:#AED1F2;--rail:#AFCBC2;--plate:#DDBD8C;--on-plate:#101A2C;--lamp:#DDBD8C;--on-lamp:#101A2C;--sakura:#D0C2E8;--leaf:#B2D0C6;--wood:#C6A16C;--shadow:#080E1A;--glow:#DDBD8C33;--lift:inset 0 1px 0 var(--glow);--code-bg:#0C1424;--on-code:#E5EBF6;--tx-3:#BDC4D4;--tx-link:#AED1F2;--tx-em:#AED1F2;--tx-tag:#AFCBC2;--tx-quote:#CBBCE8;--tx-code:#ECB69F;--tx-num:#DDBD8C;--tx-link-line:#617E9F;color-scheme:dark}
+html[data-skin="farm"]{--paper:#EEF1DC;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#276B43;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:0 6px 22px color-mix(in srgb,var(--shadow) 35%,transparent);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#65523C;--tx-link:#276B43;--tx-em:#A8346A;--tx-tag:#276B43;--tx-quote:#6E5297;--tx-code:#8F4A1B;--tx-num:#276B43;--tx-link-line:#8FCB6B;color-scheme:light}
+html[data-skin="farm"][data-season="summer"]{--paper:#E6F0EC;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#155E96;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:0 6px 22px color-mix(in srgb,var(--shadow) 35%,transparent);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#65523C;--tx-link:#155E96;--tx-em:#A2440C;--tx-tag:#35703C;--tx-quote:#415E7E;--tx-code:#8F4A1B;--tx-num:#155E96;--tx-link-line:#7EC8F0;color-scheme:light}
+html[data-skin="farm"][data-season="autumn"]{--paper:#F5E8D2;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#9A4E2A;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:0 6px 22px color-mix(in srgb,var(--shadow) 35%,transparent);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#65523C;--tx-link:#9A4E2A;--tx-em:#8C3B12;--tx-tag:#7A5E10;--tx-quote:#6B4A6B;--tx-code:#7F3E12;--tx-num:#9A4E2A;--tx-link-line:#E8A33D;color-scheme:light}
+html[data-skin="farm"][data-season="winter"]{--paper:#ECF0F1;--surface:#FFF8E6;--raised:#F1E3BD;--ink:#3E3124;--ink-2:#65523C;--line:#DECCA0;--edge:#8D6B45;--mark:#335F7C;--rail:#4F6A3A;--plate:#644832;--on-plate:#FFF8E6;--lamp:#FFD23F;--on-lamp:#3E3124;--sakura:#FF9EC4;--leaf:#5AAE46;--wood:#A9682F;--shadow:#C9B68E;--glow:transparent;--lift:0 6px 22px color-mix(in srgb,var(--shadow) 35%,transparent);--code-bg:#2B1D0E;--on-code:#FFF8E6;--tx-3:#5F5F67;--tx-link:#335F7C;--tx-em:#4A5A68;--tx-tag:#45667A;--tx-quote:#4C5C7E;--tx-code:#55667A;--tx-num:#335F7C;--tx-link-line:#9DBECB;color-scheme:light}
+html[data-time="night"][data-skin="farm"]{--paper:#1C251F;--surface:#283126;--raised:#343F31;--ink:#F3E8CE;--ink-2:#C6BEA5;--line:#45503D;--edge:#7A8A6E;--mark:#9FD9F5;--rail:#A0B575;--plate:#DDBC70;--on-plate:#1C251F;--lamp:#DDBC70;--on-lamp:#1C251F;--sakura:#FF9EC4;--leaf:#9FD98F;--wood:#C98A4B;--shadow:#0F1511;--glow:#DDBC7033;--lift:inset 0 1px 0 var(--glow);--code-bg:#141B16;--on-code:#F3E8CE;--tx-3:#C6BEA5;--tx-link:#9FD9F5;--tx-em:#FFD54A;--tx-tag:#9FD98F;--tx-quote:#C9B3E8;--tx-code:#F0A890;--tx-num:#FFD54A;--tx-link-line:#5B8DD9;color-scheme:dark}
 :root{--cream:var(--surface);--cream-2:var(--raised);--cream-3:var(--line);--timber:var(--edge);--timber-light:var(--line);--timber-top:var(--raised);--moss:var(--rail);--pixel-shadow:var(--shadow);--gold:var(--raised);--gold-2:var(--mark);--gold-3:var(--lamp);--wood-a:var(--raised);--wood-b:var(--edge);--wood-c:var(--edge);--frame:var(--edge);--reading-surface:var(--surface);--reading-muted:var(--raised);--accent:var(--raised);--accent-2:var(--mark);--tx:var(--ink);--tx-2:var(--ink-2);--link-accent:var(--tx-link-line);--sky-b:var(--paper);--focus:var(--ink)}
 
 /* ===== 字体（说明位，真正的接入在根目录 font.css） =====
@@ -21,9 +21,9 @@ html[data-time="night"][data-skin="farm"]{--paper:#1C251F;--surface:#283126;--ra
    ⚠️ 颜色不在这里定义：全部角色变量与旧名映射由上一段 PALETTE.css() 生成（build/palette.js）。
       这一块只留非颜色令牌 —— check-spacing.js 读源码里第一个行首的 :root 块，它必须还在。 */
 :root{
-  --pix:'FusionPixel','Zpix','Silkscreen',"Courier New",ui-monospace,monospace;
-  /* 阅读字（V20 第 4 节）：会折行或被截断的描述、文章正文用它；像素字只写一行以内的招牌类信息。 */
-  --read:"PingFang SC","HarmonyOS Sans SC","MiSans","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
+  --pix:'FusionPixel',monospace;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",SimSun,serif;
+  --read:"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei UI",sans-serif;
   /* ===== 间距刻度（2026-09-21 立）=====
      这站最细的网格是 2px（2px 边框 / 2px 像素阴影 / steps(2) 步进 / 16px 图标），
      所以规矩分两层：
@@ -39,31 +39,9 @@ html[data-time="night"][data-skin="farm"]{--paper:#1C251F;--surface:#283126;--ra
    夜里会露出 color-scheme:dark 的黑画布、白天露出白画布。 */
 html{scroll-behavior:smooth;background:var(--paper)}
 body{
-  margin:0; font-family:var(--pix); color:var(--ink);
-  /* ⚠️ font-size 必须显式写在 body 上。以前这里是裸的，所有没单独设字号的
-     元素全部落到浏览器默认 16px —— 而这只字体的设计尺寸是 12px，
-     16px = 把 12px 字形放大 1.333 倍（非整数倍），实测颜色种数从 5 飙到 18，
-     边缘全是半透明过渡，像素感糊掉。这就是「字体不是很好」的根源。
-     12 的整数倍（12/24/36…）才是干净的：24px 实测只有 3 种颜色，
-     每个设计像素正好占 2 屏幕像素，零插值。
-     探针实测：补上这一行，主页非 12 倍数的元素从 41 种降到 1 种。 */
-  font-size:12px;
-  /* V20：纸色实底，删掉渐变天空与 0.8 秒配色过渡 —— 昼夜切换时过渡会让深字压深底（第 3.6 节） */
-  background:var(--paper); min-height:100vh; overflow-x:hidden;
-  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='1' width='2' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='2' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='2' width='1' height='1' fill='%23FDF6E3'/%3E%3Crect x='2' y='2' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='3' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='3' width='2' height='1' fill='%23FDF6E3'/%3E%3Crect x='3' y='3' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='4' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='4' width='3' height='1' fill='%23FDF6E3'/%3E%3Crect x='4' y='4' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='5' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='5' width='4' height='1' fill='%23FDF6E3'/%3E%3Crect x='5' y='5' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='6' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='6' width='5' height='1' fill='%23FDF6E3'/%3E%3Crect x='6' y='6' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='7' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='7' width='6' height='1' fill='%23FDF6E3'/%3E%3Crect x='7' y='7' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='8' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='8' width='7' height='1' fill='%23FDF6E3'/%3E%3Crect x='8' y='8' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='9' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='9' width='8' height='1' fill='%23FDF6E3'/%3E%3Crect x='9' y='9' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='10' width='6' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='10' width='2' height='1' fill='%23FDF6E3'/%3E%3Crect x='8' y='10' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='11' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='11' width='2' height='1' fill='%23FDF6E3'/%3E%3Crect x='8' y='11' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='12' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='12' width='2' height='1' fill='%23FDF6E3'/%3E%3Crect x='8' y='12' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='13' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='13' width='2' height='1' fill='%23FDF6E3'/%3E%3Crect x='8' y='13' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='14' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='14' width='2' height='1' fill='%23FDF6E3'/%3E%3Crect x='8' y='14' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='15' width='2' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3C/g%3E%3C/svg%3E") 0 0, auto;
+  margin:0;font:15px/1.7 var(--read);color:var(--ink);background:var(--paper);min-height:100vh;
 }
-/* 可点处用另一支箭头（CUR_B = 箭头 + 高亮描边，见文件顶部）。
-   ⚠️ 历史教训：这里曾经让普通态和可点态**共用同一张图**，理由是
-   "真正提示可点的是 pointer 兜底关键字"—— 那句话是错的。url() 一旦
-   加载成功，兜底关键字 pointer 根本不参与渲染，用户看到的两地完全一样，
-   划上去毫无反馈。柯西 2026-09-20 反馈"鼠标有点问题"就是指这个。
-   ⚠️ 热点必须跟上面那条一样是 0 0（箭头尖），否则划过可点区域时
-   指针会突然"跳"一下。
-   ⚠️ 选择器要列全：.soc / summary / .copy-code 这些**必须在这里出现**，
-   否则它们各自规则里的 cursor:pointer（特异性更高）会把像素光标顶掉，
-   那几处就又变回系统箭头了 —— 本站踩过这个坑。 */
-button,a,.tag,.tool,.cbtn,.soc,summary,.copy-code,.tl-card,.rcard,.gal-card,
-.sbtn,.share-btn,.music-seek{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='1' width='2' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='2' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='2' width='1' height='1' fill='%23F5D259'/%3E%3Crect x='2' y='2' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='3' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='3' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='3' y='3' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='4' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='4' width='3' height='1' fill='%23F5D259'/%3E%3Crect x='4' y='4' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='5' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='5' width='4' height='1' fill='%23F5D259'/%3E%3Crect x='5' y='5' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='6' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='6' width='5' height='1' fill='%23F5D259'/%3E%3Crect x='6' y='6' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='7' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='7' width='6' height='1' fill='%23F5D259'/%3E%3Crect x='7' y='7' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='8' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='8' width='7' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='8' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='9' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='9' width='8' height='1' fill='%23F5D259'/%3E%3Crect x='9' y='9' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='10' width='6' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='10' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='10' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='11' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='11' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='11' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='12' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='12' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='12' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='13' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='13' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='13' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='14' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='14' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='14' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='15' width='2' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3C/g%3E%3C/svg%3E") 0 0, pointer}
+button,a,summary,.music-seek{cursor:pointer}
 
 /* ===== 图标 ===== */
 svg.ic{width:16px;height:16px;display:block;image-rendering:pixelated;flex:none}
@@ -77,12 +55,12 @@ svg.ic.sm{width:12px;height:12px} svg.ic.xs{width:9px;height:9px} svg.ic.lg{widt
 .slot.meta {--sb:#F5DC9A;--sl:#FAECCE;--sbd:#A87A2C}
 .slot.body {--sb:#D8CFC0;--sl:#EAE3D8;--sbd:#7C6E58}
 
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px 40px;position:relative;z-index:2}
+.wrap{margin:0 auto;position:relative;z-index:2}
 
 /* 搪瓷徽章（V20 第 3.5 节）：2px 控件边 + 面色 + 2px 实色落影；悬停浮起色，按下见 pixel-art.js 合并的 :active，
    选中（.on）用站牌色。.cbtn 现在只剩热力图翻页键（外观设置里的季节／昼夜键随 V20 删了），材质只写在这一处。 */
 .cbtn{display:flex;flex-direction:column;align-items:center;gap:2px;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;
   padding:5px 8px;font-family:inherit;color:var(--ink);
   /* ⚠️ 必须显式给 .cbtn 写 font-size：<button> 的 UA 默认样式是 13.3333px，
      只给里面的 em 写 12px 管不住按钮本身。13.3333 实测是全场最糊的一档
@@ -100,10 +78,10 @@ svg.ic.sm{width:12px;height:12px} svg.ic.xs{width:9px;height:9px} svg.ic.lg{widt
 /* 联系徽章是搪瓷徽章（V20 第 3.5 节）：40px 高；悬停浮起色（pixel-art.js），按下见那里合并的 :active。
    ⚠️ 焦点框不再单写：全局 :focus-visible 的墨色框对所有底色都 ≥4.5:1（原来的 --gold 框映射后几乎看不见）。 */
 .soc{display:flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 12px;text-decoration:none;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;color:var(--ink);
   transition:transform .1s steps(2),background .15s}
 .soc em{font-style:normal;font-size:12px;line-height:24px;white-space:nowrap}
-.soc .bico{width:20px;height:20px;flex:0 0 20px;display:block}
+.soc .bico{display:block;flex-shrink:0}
 /* 可复制的（邮箱 / 微信）：本质是 <button>，得把浏览器默认样式全部抹掉，
    否则会出现系统灰底和默认字体，跟旁边两枚徽章不是一套皮。 */
 button.soc{font:inherit}
@@ -114,13 +92,13 @@ button.soc .soc-in{display:flex;align-items:center;gap:8px}
    固定贴在地图上方居中，不参与布局（避免把招牌顶高，触发布局检查）。 */
 .contact-tip{position:fixed;left:50%;bottom:66px;transform:translateX(-50%) translateY(8px);
   z-index:400;display:flex;align-items:center;gap:8px;
-  background:var(--surface);color:var(--ink);border:2px solid var(--edge);
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
   box-shadow:var(--lift);padding:9px 12px;
   font-size:12px;letter-spacing:.4px;white-space:nowrap;
   opacity:0;pointer-events:none;transition:opacity .14s,transform .14s}
 .contact-tip.on{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
 .contact-tip b{font-size:12px;font-weight:700;letter-spacing:.6px;
-  background:var(--raised);border:2px solid var(--edge);padding:3px 7px;user-select:all}
+  background:var(--raised);border:1px solid var(--line);padding:3px 7px;user-select:all}
 .contact-tip span{color:var(--ink-2)}
 
 /* 键盘焦点：全局兜底（2026-09-21）。
@@ -154,14 +132,14 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .layout > main,.layout > aside{min-width:0}
 /* 纸卡（V20 第 3.5 节）：面色 + 1px 细线 + --lift（浅色板 2px 硬投影，深色板灯笼色内高光）。
    只有一层边：旧的 4px 墨框、内框、外投影、奶油横纹、挂钉都删了。面板材质只写在这一处。 */
-.panel{position:relative;background:var(--surface);border:1px solid var(--line);box-shadow:var(--lift);
+.panel{position:relative;background:var(--surface);box-shadow:var(--lift);
   padding:var(--s6);margin-bottom:var(--s8)}
 /* 面板头（V20 第 6.11 节）：墨色像素 24／32 的招牌字，前面一枚 16px 图标；不加木牌底、不加粗（像素字假粗体会糊）。
    ⚠️ 这里千万不能写 font:inherit 简写（注意别在注释里打反引号，
    这段 CSS 活在一个 JS 模板字符串里，一个反引号就能把整段字符串提前收掉）——
    font 简写会连 font-size 一起重置。只能单点写 font-family。 */
 .pt{display:flex;align-items:center;gap:var(--s3);width:100%;max-width:100%;margin:0 0 var(--s6);padding:0;
-  color:var(--ink);font-family:inherit;font-size:24px;line-height:32px;font-weight:normal}
+  color:var(--ink);font-family:inherit;font-weight:normal}
 /* V21：面板头后面拉一条细线，把标题从「浮动文字」变成版面的起点。
    只加在面板头这一处，子页面板吃同一条；线用 --line，深浅皮肤都跟着走。 */
 .pt::after{content:'';flex:1;height:1px;margin-left:var(--s2);background:var(--line)}
@@ -175,7 +153,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
    z-index：竖线压在悬停行的浮起底色之上，站点又压在竖线之上，整行的透明点击层在最上面。 */
 .tlwrap{position:relative;--tl-date:72px}
 .tl{list-style:none;margin:0;padding:0}
-.tl-line{position:absolute;z-index:1;left:calc(var(--tl-date) + 26px);top:var(--s4);bottom:var(--s4);width:4px;background:var(--rail)}
+.tl-line{position:absolute;z-index:1;left:calc(var(--tl-date) + 27px);top:var(--s4);bottom:var(--s4);width:2px;background:var(--line)}
 .tl-item{position:relative;display:grid;grid-template-columns:var(--tl-date) 24px minmax(0,1fr);column-gap:var(--s4);align-items:start}
 .tl-item+.tl-item{border-top:1px solid var(--line)}
 .tl-item:hover,.tl-item:focus-within{background:var(--raised)}
@@ -219,7 +197,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .hotbar{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,64px);gap:var(--s2);justify-content:center}
 /* 快捷栏格：物品栏格子（面色底、2px 控件边、下沿一道浮起色），名称常显；当前页那格用站牌色 */
 .hb{display:flex;flex-direction:column;align-items:center;justify-content:center;height:64px;min-width:0;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:inset 0 -4px 0 var(--raised);
+  background:var(--surface);border:1px solid var(--line);box-shadow:inset 0 -4px 0 var(--raised);
   color:var(--ink);text-decoration:none;font-size:12px;line-height:24px;white-space:nowrap}
 .hb:hover{background:var(--raised)}
 .hb[aria-current="page"]{background:var(--plate);color:var(--on-plate);border-color:var(--plate);box-shadow:none}
@@ -293,10 +271,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .cbar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:12px 0 6px;font-size:12px}
 /* 翻页键的材质（搪瓷徽章）写在上面外观设置那条 .cbtn 里，这里只管几何。 */
 .cbtn{display:flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;padding:0}
-  /* ⚠️ 这里以前写着 cursor:pointer —— 它是「.cbtn」（0,1,0），比文件前面那条
-     可点态像素光标规则「button,…,.cbtn」（同为 0,1,0）**出现得更晚**，于是赢下级联，
-     季节/昼夜/翻页这几个按钮悄悄变回系统箭头。base 的 button 规则已经给了像素光标，
-     这里必须留空。守门：build/check-cursor.js 第 3 条（不许有裸 cursor:pointer）。 */
+
 .cbtn:not(.on):hover:not(:disabled){background:var(--raised)}
 .cbtn:focus-visible{outline:2px solid var(--rail);outline-offset:1px}
 .cbtn:disabled{opacity:.35;cursor:default;box-shadow:none}
@@ -319,7 +294,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .ccell:focus-visible{box-shadow:0 0 0 2px var(--rail)}
 /* 悬停提示是票据材质（V20 第 3.5 节）：浮在任意内容上，不挖缺口。 */
 .ctip{position:absolute;z-index:5;left:0;top:0;padding:3px 6px;font-size:12px;white-space:nowrap;pointer-events:none;
-  color:var(--ink);background:var(--surface);border:2px solid var(--edge);box-shadow:var(--lift)}
+  color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:var(--lift)}
 .ctip:not(.on){display:none}
 .cnote{margin:var(--s2) 0 0;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink-2)}
 
@@ -347,7 +322,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 /* ===== 车票（V20 第 3.5 节）：面色 + 2px 控件边，左右各一个 6×8 方形缺口 =====
    缺口用伪元素画两块与底色相同的小方块盖住边框，不用 clip-path —— clip-path 会连同车票里
    链接的焦点框一起裁掉。--notch 是车票所在的底色（首页主栏卡里是面色）。 */
-.ticket{position:relative;--notch:var(--surface);background:var(--surface);border:2px solid var(--edge)}
+.ticket{position:relative;--notch:var(--surface);background:var(--surface);border:1px solid var(--line)}
 .ticket::before,.ticket::after{content:'';position:absolute;top:50%;width:6px;height:8px;margin-top:-4px;background:var(--notch)}
 .ticket::before{left:-2px}.ticket::after{right:-2px}
 /* 概览计数（第 6.10 节）：一张车票三段，撕线分隔；z-index 让段落的焦点框画在缺口之上。 */
@@ -363,7 +338,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
   .tlwrap{--tl-date:48px}
   .tl-when b{font-size:12px;line-height:24px}
   .tl-item{grid-template-columns:var(--tl-date) 16px minmax(0,1fr);column-gap:var(--s2)}
-  .tl-line{left:calc(var(--tl-date) + 14px)}
+  .tl-line{left:calc(var(--tl-date) + 15px)}
   .tl-dot{width:16px;height:16px}
   .tl-card{grid-template-columns:minmax(0,1fr);padding:var(--s2) var(--s3)}
   /* 带上 .tl-card 前缀：svg.ic{display:block}（0,1,1）比单个类名高，单写 .tl-go 藏不掉箭头 */
@@ -382,7 +357,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 /* 分类键是搪瓷徽章，计数 <i> 是芯片（V20 第 6.15 节）。选中用线路色而不是站牌色：
    夜间色板的站牌色就是灯笼黄，博物馆里不许出现黄色框框（硬约束，覆盖第 6.8 节「按下态用站牌色」）。 */
 .shelf-tab{display:flex;align-items:center;gap:4px;font:inherit;
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:4px 8px;color:var(--ink)}
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:4px 8px;color:var(--ink)}
 .shelf-tab em{font-style:normal;font-size:12px}
 .shelf-tab i{font-style:normal;font-size:12px;background:var(--raised);color:var(--tx-tag);
   padding:0 4px}
@@ -424,7 +399,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--wood-b) v
 .museum-page{max-width:none;margin:0 auto 32px}
 .museum-filters{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
 .museum-filter{display:flex;align-items:center;gap:5px;font:inherit;font-size:12px;color:var(--ink);
-  background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:5px 9px}
+  background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:5px 9px}
 .museum-filter i{font-style:normal;background:var(--raised);color:var(--tx-tag);padding:0 4px}
 .museum-filter:hover{background:var(--raised)}
 .museum-filter.on{background:var(--rail);color:var(--surface);border-color:var(--rail)}
@@ -454,7 +429,7 @@ body.is-museum-page{--plate:var(--rail);--on-plate:var(--surface)}
 a.museum-item-link:hover .museum-item-title{text-decoration:underline;text-underline-offset:4px}
 .museum-pager{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px 0 14px}
 .museum-page-btn{font:inherit;font-size:12px;color:var(--ink);background:var(--surface);
-  border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:6px 12px}
+  border:1px solid var(--line);box-shadow:none;padding:6px 12px}
 .museum-page-btn:hover:not(:disabled){background:var(--raised)}
 .museum-page-btn:disabled{opacity:.35}
 .museum-page-info{font-size:12px;min-width:72px;text-align:center}
@@ -501,12 +476,11 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
    子页共用：页头 .sitebar（第 6.1 节，样式在 skins.js 的 controlsCss）→ 面板（标题 .pt 是站牌，下面像素 36 的 h1）→ 页脚站台。 */
 /* 搪瓷徽章（V20 第 3.5、6.15 节）：高 40、左右内边距 12。材质只写在这一处：悬停浮起色，按下见 pixel-art.js 合并的 :active。 */
 .abtn{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;font-size:12px;line-height:24px;
-  text-decoration:none;color:var(--ink);background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge)}
+  text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:none}
 .abtn:hover{background:var(--raised)}
 /* 子页标题是站牌（第 7.2 节）：像素 12、站牌底，前面一枚 12px 图标；它下面才是像素 36 的页面标题。
    留言板、评论区这类子页里的普通面板仍用 .pt 的面板头（24／32）。 */
-.artpage>.pt,.museum-page>.pt{gap:var(--s2);margin:0 0 var(--s3);padding:0 var(--s2);font-size:12px;line-height:24px;
-  background:var(--plate);color:var(--on-plate)}
+.artpage>.pt,.museum-page>.pt{gap:var(--s2);margin:0 0 var(--s3);line-height:24px}
 .artpage{margin:0 auto var(--s8)}
 /* 页面主标题像素 36（第 4 节「招牌·大」）；长标题照常折行，text-wrap:balance 让两三行折得均匀。≤760 改 24／36（在 ≤760 块里）。 */
 .arttitle,.gal-title{font-size:36px;line-height:48px;font-weight:normal;margin:var(--s2) 0 var(--s4);word-break:break-word;text-wrap:balance}
@@ -523,9 +497,9 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
    和三条复制降级写在那边，这里只管样式。
    ⚠️ 按钮上别写副标题，一个图标 + 「分享」两个字就够。 */
 .share-btn{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;min-height:40px;
-  background:var(--surface);border:2px solid var(--edge);padding:0 12px;
-  font:12px var(--pix);line-height:24px;color:var(--ink);
-  box-shadow:0 2px 0 var(--edge)}
+  background:var(--surface);border:1px solid var(--line);padding:0 12px;
+  font:12px var(--read);line-height:24px;color:var(--ink);
+  box-shadow:none}
 .share-btn:hover{background:var(--raised)}
 .share-btn:active{transform:translateY(2px);box-shadow:none}
 /* 分享结果的小纸条（票据材质，第 6.15 节）：复制成功/失败都要有回执 —— 不然点了没反应，
@@ -534,7 +508,7 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
    iOS 的 webview 里不显式开文本选择，长按是选不中的。兜底网址在单独的 <span> 里，阅读字整行。 */
 .share-toast{position:fixed;left:0;right:0;bottom:var(--s6);margin:0 auto;width:fit-content;max-width:min(calc(100vw - 32px),540px);
   transform:translateY(8px);z-index:70;padding:var(--s2) var(--s3);font-size:12px;line-height:24px;
-  background:var(--surface);color:var(--ink);border:2px solid var(--edge);box-shadow:var(--lift);
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:var(--lift);
   opacity:0;visibility:hidden;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text;
   transition:opacity .16s,transform .16s,visibility .16s}
 .share-toast.on{opacity:1;visibility:visible;transform:none}
@@ -545,7 +519,7 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
 .artbody{font-family:var(--read);
   font-size:18px;line-height:1.9;max-width:42rem;margin-inline:auto;overflow-wrap:break-word;
   font-kerning:normal}
-.artbody h2,.artbody h3,.artbody h4{font-family:var(--pix);line-height:1.6}
+.artbody h2,.artbody h3,.artbody h4{font-family:var(--read);line-height:1.6}
 .artbody p{margin:0 0 1.25em}
 .artbody h2{font-size:24px;margin:32px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--cream-3)}
 .artbody h3{font-size:24px;font-weight:700;margin:20px 0 8px}
@@ -570,7 +544,7 @@ a.wcard-link:hover .wcard-topic{background:var(--surface)}
 .artbody pre code{background:none;border:0;padding:0;color:inherit}
 /* TOC styles adapted from PaperMod post-single.css (MIT; assets/vendor/papermod-LICENSE.txt). */
 details.toc{max-width:42rem;margin:0 auto 24px;background:var(--cream-2);border:1px solid var(--wood-c)}
-details.toc summary{padding:8px 16px;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cg shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='1' width='2' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='2' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='2' width='1' height='1' fill='%23F5D259'/%3E%3Crect x='2' y='2' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='3' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='3' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='3' y='3' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='4' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='4' width='3' height='1' fill='%23F5D259'/%3E%3Crect x='4' y='4' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='5' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='5' width='4' height='1' fill='%23F5D259'/%3E%3Crect x='5' y='5' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='6' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='6' width='5' height='1' fill='%23F5D259'/%3E%3Crect x='6' y='6' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='7' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='7' width='6' height='1' fill='%23F5D259'/%3E%3Crect x='7' y='7' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='8' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='8' width='7' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='8' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='9' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='1' y='9' width='8' height='1' fill='%23F5D259'/%3E%3Crect x='9' y='9' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='0' y='10' width='6' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='10' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='10' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='11' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='11' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='11' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='12' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='12' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='12' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='13' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='13' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='13' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='5' y='14' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='14' width='2' height='1' fill='%23F5D259'/%3E%3Crect x='8' y='14' width='1' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3Crect x='6' y='15' width='2' height='1' fill='%232B1D0E' stroke='%232B1D0E' stroke-width='.7' stroke-linejoin='miter'/%3E%3C/g%3E%3C/svg%3E") 0 0, pointer;font-size:12px}
+details.toc summary{padding:8px 16px;cursor:pointer;font-size:12px}
 /* 目录条目是会折行的一列标题，用阅读字（V20 第 4 节，v5）；summary「文章目录」仍是像素 12。 */
 .toc .inner{padding:0 16px 12px;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink)}
 .toc ul{list-style:none;margin:0;padding:0}
@@ -597,7 +571,7 @@ details.toc summary{padding:8px 16px;cursor:url("data:image/svg+xml,%3Csvg xmlns
 }
 .artbody h2,.artbody h3,.artbody h4{scroll-margin-top:24px}
 .artbody pre{position:relative;padding-top:44px}
-.copy-code{position:absolute;top:6px;right:8px;padding:4px 8px;background:var(--cream-2);color:var(--ink);border:1px solid var(--wood-c);font:12px var(--pix)}
+.copy-code{position:absolute;top:6px;right:8px;padding:4px 8px;background:var(--cream-2);color:var(--ink);border:1px solid var(--wood-c);font:12px var(--read)}
 .copy-code:hover{background:var(--gold)}
 .artbody img{max-width:100%;height:auto;image-rendering:auto;border:3px solid var(--ink);display:block;margin:0 auto}
 .artbody hr{border:0;height:6px;margin:20px 0;
@@ -621,7 +595,7 @@ details.toc summary{padding:8px 16px;cursor:url("data:image/svg+xml,%3Csvg xmlns
    截断裁的是 b 自己，不碰 <a> 的焦点框。与文章面板同宽 860。 */
 .apager{display:flex;gap:var(--s4);max-width:860px;margin:0 auto var(--s8)}
 .apg{flex:1;display:flex;flex-direction:column;gap:var(--s1);min-height:40px;padding:var(--s2) var(--s3);
-  background:var(--surface);border:2px solid var(--edge);text-decoration:none;color:var(--ink)}
+  background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .apg:hover{background:var(--raised)}
 .apg.empty{visibility:hidden}
 .apg i{font-style:normal;font-size:12px;line-height:24px;color:var(--ink-2)}
@@ -639,8 +613,8 @@ details.toc summary{padding:8px 16px;cursor:url("data:image/svg+xml,%3Csvg xmlns
 
 /* 外观设置（页头右侧）的样式在 skins.js 的 controlsCss（第 6 层），这里不再写。 */
 .toolbar{margin:20px 0 8px;gap:12px}
-.tool{flex-direction:row;min-height:44px;padding:8px 12px;gap:8px;border:2px solid var(--frame);box-shadow:0 3px 0 var(--frame)}
-.tool:hover,.tool:focus-visible{box-shadow:0 3px 0 var(--frame);transform:translateY(-1px)}
+.tool{flex-direction:row;min-height:44px;padding:8px 12px;gap:8px;border:2px solid var(--frame);box-shadow:var(--lift)}
+.tool:hover,.tool:focus-visible{box-shadow:var(--lift);transform:translateY(-1px)}
 .museum-more{margin-top:16px;line-height:24px}
 .artbody{max-width:64ch;margin-inline:auto;line-height:2}
 .artbody h2{font-size:24px;line-height:36px}
@@ -736,70 +710,24 @@ html[data-farm-pet="off"] .farm-pet,html[data-farm-scenery="off"] .season-scener
 @media(prefers-reduced-motion:reduce){.pet button,.farm-harvest .farm-plot{transition:none;animation:none}}
 
 
-/* Pixel art system: square steps and solid materials, no smooth bevels.
-   ⚠️ 颜色只在 build/palette.js 定义（V20）：这里不再写 :root／夜间色板，组件只引用角色变量。 */
-/* 容器（V20 第 5.2 节）：1440 屏内容宽 1272，1920 屏封顶 1560 —— 舞台要放大，9／3 分栏也要约 1232 的内容宽。
-   ⚠️ 写成 min/max 表达式而不是加 @media —— 断点档位有棘轮预算，能不新增就不新增。 */
-.wrap{max-width:min(1560px,max(1200px,100% - 120px));padding:0 24px 40px}
-/* ===== 舞台与招牌（V20 第 6.2、6.3 节；V21 改海报排法）=====
-   .hero 网格里同一格叠两层：舞台在下、招牌在上。用网格叠层而不用绝对定位，
-   舞台变矮（WebGL 出错、矮视口）时容器按招牌撑高，招牌不会探出舞台顶部。
-   V21：招牌不再是一张白纸卡 —— 白卡压在三维画面上像贴上去的 UI。
-   名字与简介直接落在画面左下，底部一层深色渐变（--code-bg 是本站唯一稳定的深底角色，
-   --on-code 是它上面稳定的浅字）保证 11 套色板、昼夜两态都读得清；
-   ≤1080 退回「场景 + 说明条」上下排列，说明条用一条墨线起头，不再套卡。 */
-.hero{position:relative;display:block}
-.stage{position:relative;width:100%;aspect-ratio:21/9;max-height:max(300px,calc(100vh - 220px));overflow:hidden;
-  background:var(--raised);border:1px solid var(--line);box-shadow:var(--lift)}
-/* 地名牌与控件组：半透明深底 + 细亮边，压在画面上不抢主体（旧版是实心纸卡，像两块贴纸）。 */
-.stage-plate{position:absolute;top:var(--s4);left:var(--s4);z-index:2;margin:0;padding:0 8px;letter-spacing:1px;
-  background:color-mix(in srgb,var(--code-bg) 55%,transparent);color:var(--on-code);
-  border:1px solid color-mix(in srgb,var(--on-code) 30%,transparent);font-size:12px;line-height:24px}
 .stage-plate span{display:none}
 html[data-skin="sakura"] .plate-sakura,html[data-skin="coast"] .plate-coast,
 html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-farm{display:inline}
-.stage-ctrl{position:absolute;top:var(--s4);right:var(--s4);z-index:2;display:flex;gap:var(--s1);padding:var(--s1);
-  background:color-mix(in srgb,var(--code-bg) 38%,transparent);
-  border:1px solid color-mix(in srgb,var(--on-code) 26%,transparent);backdrop-filter:blur(6px)}
-.stage-btn{min-height:32px;padding:0 8px;border:1px solid color-mix(in srgb,var(--on-code) 42%,transparent);
-  background:transparent;color:var(--on-code);box-shadow:none;font:inherit;font-size:12px;line-height:24px}
-.stage-btn:hover{background:color-mix(in srgb,var(--on-code) 16%,transparent)}
-.stage-btn[aria-pressed="true"]{background:var(--on-code);color:var(--code-bg);border-color:var(--on-code)}
-/* 招牌：像美术馆墙签一样接在画面下方，一条墨线起头。
-   左栏姓名与签名，右栏一句说明与四枚联系徽章；不叠在画面上，就没有对比度和遮挡问题。 */
-.sign{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--s6);align-items:start;
-  margin:var(--s6) 0 0;padding:var(--s6) 0 0;border-top:2px solid var(--ink);
-  background:none;box-shadow:none;color:var(--ink)}
-.sign h1{grid-column:1/span 6;grid-row:1;margin:0;font:normal 48px/60px var(--pix);color:var(--ink)}
-.sign .motto{grid-column:1/span 6;grid-row:2;margin:var(--s1) 0 0;font-size:12px;line-height:24px;color:var(--ink-2)}
-.sign .intro{grid-column:8/span 5;grid-row:1;max-width:44ch;margin:0 0 var(--s3);font-family:var(--read);font-size:16px;line-height:26px;color:var(--ink);text-wrap:balance}
-.sign .social{grid-column:8/span 5;grid-row:2;justify-content:flex-start;margin:0}
-.sign .soc:hover{background:var(--raised)}
-/* ===== 12 栏网格（V20 第 5.2 节）=====
-   线路图跨满 12 栏；主栏 8／站台 4（≥1400 为 9／3）。主栏 .dash-body 是首页唯一一层卡，拉满这一行；
-   站台 sticky，比视口高时 dash.js 写负的 --side-top，侧栏任何部分都滚得到（第 6.6 节）。 */
-.dash{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--s6);margin-top:var(--s8)}
-.dash-head{grid-column:1/-1;position:relative;min-width:0;margin-bottom:var(--s6);scroll-margin-top:var(--s4)}
-.dash-body{grid-column:span 8;align-self:stretch;min-width:0;padding:var(--s6);border:1px solid var(--line);background:var(--surface);box-shadow:var(--lift)}
-.dash-side{grid-column:span 4;min-width:0;position:sticky;top:var(--side-top,16px);align-self:start}
-/* ===== 线路图（V20 第 6.4 节）=====
-   每个标签是一个车站：线段 ::before、站点 ::after 都是伪元素，不加标记。快车站大方块 + 实线，普通站小方块 + 虚线。
-   每格高 92：0–40 女孩行走带，线段中心 52，快车站点 42–62、普通站点 46–58，站名 68–92。
-   当前站同时靠「站点填满 + 站名变站牌」两种形状变化区分，不只靠颜色。 */
-.dash-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
-.dash-tab{position:relative;display:block;height:92px;color:var(--ink);font-size:12px;line-height:24px;text-decoration:none}
-.dash-tab::before{content:'';position:absolute;left:0;right:0;top:51px;height:2px;background:var(--rail)}
-.dash-tab.is-local::before{background:repeating-linear-gradient(90deg,var(--rail) 0 6px,transparent 6px 12px)}
+.dash{display:grid;grid-template-columns:minmax(0,1fr) 306px;gap:var(--s8) var(--s9)}
+.dash-head{grid-column:1/-1;position:relative;min-width:0;scroll-margin-top:16px}
+.dash-side{min-width:0;position:sticky;top:var(--side-top,16px);align-self:start}
+.dash-body{min-width:0}
+.dash-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.dash-tab{position:relative;height:80px;color:var(--ink);font-size:17px;text-decoration:none;letter-spacing:.1em}
+.dash-tab::before{content:'';position:absolute;left:0;right:0;top:43px;height:3px;background:var(--rail)}
 .dash-tab:first-child::before{left:50%}.dash-tab:last-child::before{right:50%}
-.dash-tab::after{content:'';position:absolute;z-index:1;left:calc(50% - 9px);top:43px;width:18px;height:18px;background:var(--surface);border:3px solid var(--rail)}
-.dash-tab.is-local::after{left:calc(50% - 5px);top:47px;width:10px;height:10px;border-width:2px}
-.dash-tab .stn{position:absolute;left:50%;top:68px;transform:translateX(-50%);padding:0 8px;white-space:nowrap;letter-spacing:.5px}
-.dash-tab.is-local .stn{color:var(--ink-2)}
-.dash-tab[aria-selected="true"]::after{background:var(--plate);border-color:var(--plate)}
-.dash-tab[aria-selected="true"] .stn{background:var(--plate);color:var(--on-plate)}
-.dash-tab:not([aria-selected="true"]):hover::after{background:var(--raised)}
-.dash-tab:hover .stn{text-decoration:underline 2px;text-underline-offset:4px}
-/* 女孩画在整条线路图上的叠层里（不再另占一条 48px 的带），点击穿透到站格。 */
+.dash-tab::after{content:'';position:absolute;left:50%;transform:translateX(-50%);top:37px;width:11px;height:11px;background:var(--surface);border:2px solid var(--rail);border-radius:50%}
+.dash-tab .stn{position:absolute;left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap}
+.dash-tab[aria-selected="true"]::after{background:var(--mark);border-color:var(--paper);outline:2px solid var(--mark)}
+.dash-tab[aria-selected="true"] .stn,.dash-tab:hover{color:var(--mark);font-weight:600}
+.branch{display:flex;justify-content:center;gap:var(--s5);margin-top:var(--s4)}
+.branch a{color:var(--ink-2);text-decoration:none;padding:4px 0}
+.branch a[aria-current]{color:var(--rail);border-bottom:2px solid}
 .dash-track{position:absolute;inset:0;pointer-events:none}
 .dash-walk{position:absolute;left:0;top:0;width:40px;height:40px;pointer-events:none;transform:translate(var(--x,0),var(--y,0));image-rendering:pixelated}
 .dash-walk .art{display:block;width:40px;height:40px;transform-origin:center bottom;animation:hop 280ms steps(2) infinite;animation-play-state:paused}
@@ -807,50 +735,27 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
 .tabpane:not(.on){display:none}
 .tabpane.on{animation:px-pane-in .22s cubic-bezier(.22,1,.36,1) backwards}
 .tabpane>.panel{border:0;box-shadow:none;margin-bottom:0;padding:0;background:none}
-/* ===== 站台侧栏（V20 第 6.6 节）=====
-   状态与唱片机各是一张纸卡（内边距 24，≤760 为 16）。时钟像素 36、问候阅读 14、日期·季节·昼夜像素 12；
-   写作台是整宽 40px 的站牌主按钮（check-dashboard.js 认 .side-acts a[href="write/index.html"]）。 */
-.clock{font-size:36px;line-height:48px;color:var(--ink);font-variant-numeric:tabular-nums}
-.clock b{font-weight:normal;color:var(--ink-2)}
-.greet{min-height:22px;margin:var(--s1) 0 0;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink)}
-#dash-meta{min-height:24px;margin:0;font-family:var(--pix);font-size:12px;line-height:24px;color:var(--ink-2)}
-.side-acts{display:flex;margin-top:var(--s4)}
-.side-acts .abtn{flex:1;justify-content:center;gap:8px;min-height:40px;margin:0;padding:0 12px;
-  background:var(--plate);color:var(--on-plate);border-color:var(--plate)}
-.side-acts .abtn:hover span{text-decoration:underline;text-underline-offset:4px}
 .dash-side .panel{margin-bottom:var(--s6)}.dash-side .panel:last-child{margin-bottom:0}
 @keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
 @keyframes px-pane-in{from{opacity:.35;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media(min-width:1400px){.dash-body{grid-column:span 9}.dash-side{grid-column:span 3}}
-/* ≤1080：招牌接在舞台下沿、宽度跟舞台一致；舞台 2:1；站台落到主栏下方、两块面板并排，不再 sticky。
-   V21：这一段没有画面可以压字，招牌改回「说明条」——纸墨色、两像素墨线起头、不加卡边。 */
 @media(max-width:1080px){
-  .sign{display:block;margin:0;padding:var(--s6) 0 0;border-top:2px solid var(--ink)}
-  .sign h1{font-size:36px;line-height:48px}
-  .sign .motto{margin:var(--s1) 0 var(--s3)}
-  .sign .intro{max-width:none;margin:0 0 var(--s4)}
-  .sign .social{margin:0}
-  .stage{aspect-ratio:2/1}
-  .dash-body,.dash-side{grid-column:1/-1}  .dash-side{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6);margin-top:var(--s6)}
-  .dash-side .panel{margin-bottom:0}
+  .dash{grid-template-columns:minmax(0,1fr)}
+  .dash-side{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6)}
   .wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-/* 首屏的双栏容器（.layout）已换成仪表盘 **.dash**（规则见上方 "首屏仪表盘" 一节）：
-   主栏 1fr + 状态栏 288px。下滑区（留言板、页脚站台）仍是整行，不走两栏。 */
-/* 面板材质（纸卡）与面板头只写在 gen.js 的 .panel、.pt 一处（V20 第 3.5、6.11 节）；四角饰件与作物架随 V20 删了。 */
 .museum-more{line-height:24px}.museum-more a,.more a{color:var(--ink);text-underline-offset:5px}
 /* 「查看全部仓库」与仓库汇总行同一行、靠右 */
 #projects .museum-more{justify-content:flex-end;margin-top:-24px}
 /* ---------- 精选项目与开源贡献（工坊顶部，柯西 2026-10-03；V20 第 6.9 节）----------
-   精选是**显式两列**、第三张跨满两列左图右文（auto-fit 在宽主栏会变 3 列，第三张的跨列放不进第一行剩下的 1 列）；
+   精选是**显式两列**、第一张跨满两列左图右文（auto-fit 在宽主栏会变 3 列，第三张的跨列放不进第一行剩下的 1 列）；
    ≤760 回到单列上图下文。不给卡片加类名：check-workshop.js 按 class="pjcard" 精确计数。
    封面统一 16:10（assets/projects/*.jpg，由 build/_make-covers.py 生成），object-fit:cover 只是兜底。
    卡片是海报材质（纸卡）；文字只用 projects.js 里 10-03 确认过的内容（B03）。 */
 .pjblock{margin:0 0 var(--s6)}
-.pjhead{display:flex;align-items:center;gap:8px;margin:0 0 var(--s3);color:var(--rail);font-size:12px;line-height:24px}
-.pjgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
-.pjgrid>.pjcard:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
-.pjgrid>.pjcard:nth-child(3) .pjshot{align-self:start;border-bottom:0;border-right:1px solid var(--line)}
+.pjhead{display:flex;align-items:center;gap:8px;margin:0 0 var(--s3)}
+.pjgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pjgrid>.pjcard:first-child{grid-column:1/-1;display:grid}
+
 .pjcard{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);box-shadow:var(--lift);
   color:var(--ink);text-decoration:none;transition:background .12s}
 .pjcard:hover{background:var(--raised)}
@@ -858,21 +763,21 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
 .pjshot img{display:block;width:100%;height:100%;object-fit:cover}
 .pjbody{display:flex;flex:1;flex-direction:column;gap:var(--s2);padding:var(--s4)}
 .pjh{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);flex-wrap:wrap}
-.pjname{font-size:24px;line-height:32px;font-weight:normal;overflow-wrap:anywhere}
-.pjrole{font-size:12px;line-height:24px;font-style:normal;padding:0 8px;background:var(--plate);color:var(--on-plate);white-space:nowrap}
+.pjname{line-height:32px;overflow-wrap:anywhere}
+.pjrole{line-height:24px;font-style:normal;white-space:nowrap}
 .pjevent{margin:0;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink-2)}
 .pjtag{margin:0;font-family:var(--read);font-size:16px;line-height:26px;color:var(--ink)}
 .pjstack{display:flex;flex-wrap:wrap;gap:4px}
 .pjstack i{font-size:12px;line-height:24px;font-style:normal;padding:0 8px;background:var(--raised);color:var(--tx-tag)}
-/* 事实列表：每条一行、条间 1px 细线，不加项目符号 */
+/* 事实列表 */
 .pjfacts{display:flex;flex-direction:column;margin:0}
-.pjfacts i{display:block;padding:var(--s2) 0;font-family:var(--read);font-style:normal;font-size:14px;line-height:22px;color:var(--ink-2)}
-.pjfacts i+i{border-top:1px solid var(--line)}
+.pjfacts i{display:block;font-family:var(--read);font-style:normal;font-size:14px;line-height:22px;color:var(--ink-2)}
+
 .pjgo{display:flex;align-items:center;gap:var(--s2);width:fit-content;margin-top:auto;padding-top:var(--s3);font-size:12px;line-height:24px;
   color:var(--ink);text-decoration:underline;text-underline-offset:5px}
 /* 开源贡献：无封面、1px 虚线控件边（虚线表示「参与别人的项目」），视觉上比精选弱一档 —— 作者和贡献者不能长得一样 */
 .pjcontrib{margin-top:var(--s6)}
-.pjcbox{padding:var(--s4);border:1px dashed var(--edge);background:var(--surface)}
+
 .pjcname{display:flex;align-items:baseline;gap:var(--s2);flex-wrap:wrap;margin:0 0 var(--s2)}
 .pjcname b{font-size:24px;line-height:32px;font-weight:normal;color:var(--ink)}
 .pjcname i{font-style:normal;font-family:var(--read);font-size:14px;line-height:22px;color:var(--ink-2)}
@@ -889,24 +794,16 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
    .is-article .artpage 高一级（多个 .has-toc），否则同特异性下还是 860 赢。 */
 .is-article .artpage.has-toc{max-width:1000px}
 .is-article .artcover img{border:0;box-shadow:none}
-@media(max-width:760px){.wrap{padding:0 16px 32px}.stage{aspect-ratio:4/3}
-/* 线路图两行、不滚动：60 列网格，快车站 5 × 12 排满第一行，普通站 4 × 15 排满第二行；相馆或友链缺席时按 data-* 改跨度。
-   每格 84：0–32 女孩带，站点 34–54，站名 60–84 —— 与桌面同一套留白（女孩脚下 2px、站点到站名 6px），第一行站名不贴站点。 */
-.dash-tabs{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(60,minmax(0,1fr))}
-.dash-tab{height:84px;grid-column:span 12}.dash-tab.is-local{grid-column:span 15}
-.dash-tabs[data-express="4"] .is-express{grid-column:span 15}.dash-tabs[data-local="3"] .is-local{grid-column:span 20}
-.dash-tab::before{top:42px}.dash-tab::after{top:34px}.dash-tab.is-local::after{top:38px}.dash-tab .stn{top:60px}
-.dash-tab.is-turn-end::before{right:50%}.dash-tab.is-turn-start::before{left:50%}
+@media(max-width:760px){
+.dash{gap:var(--s5)}
 .dash-walk,.dash-walk .art{width:32px;height:32px}
+.dash-tab{height:70px;font-size:15px}
+.dash-tab::before{top:35px}.dash-tab::after{top:29px}
 .dash-side{grid-template-columns:minmax(0,1fr)}
-/* 窄屏联系徽章排成 2×2：自然宽度会在 390 屏上留下「微信」单独一行。 */
-.sign .social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2)}
-/* 面板内边距 16（站台纸卡、子页面板）；主栏工坊仓库与精选海报单列，第三张海报回到上图下文。
-   时刻表的窄屏规则与基础规则同在 gen.js（第 1 层），不在这里写。 */
-.dash-body{padding:var(--s4)}.panel{padding:var(--s4);margin-bottom:var(--s7)}
+.panel{padding:var(--s4);margin-bottom:var(--s7)}
 .rgrid,.wgrid{grid-template-columns:minmax(0,1fr)}.rfoot{display:none}#projects .museum-more{margin-top:20px;justify-content:center}
-.pjgrid{grid-template-columns:minmax(0,1fr)}.pjgrid>.pjcard:nth-child(3){display:flex;flex-direction:column}
-.pjgrid>.pjcard:nth-child(3) .pjshot{border-right:0;border-bottom:1px solid var(--line)}
+.pjgrid{grid-template-columns:minmax(0,1fr)}.pjgrid>.pjcard:first-child{display:flex;flex-direction:column}
+
 .gstrip img{height:96px}.museum-zone-title{flex-wrap:wrap}.douban-mark-link{margin-left:0}}
 /* ===== 窄屏横向溢出的源头（2026-09-20 量出来的，别再当"环境问题"） =====
    ⚠️ 这条**必须留在本文件**：本文件是样式表里最后一份，写进 gen.js 会被上面的
@@ -925,14 +822,6 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
   .shelf-tab i{padding:0 2px}
   /* 书架固定 3 列（第 6.8 节）；海报名「szuDesktop · 荔枝庭院」像素 24 要 264px，320 屏卡内只有约 220（第 6.9 节） */
   .shelf{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .pjname{font-size:12px;line-height:24px}
-  /* 概览的精选取自长项目名（szuDesktop · 荔枝庭院）在 320 屏占掉一半，说明列收窄。 */
-  .ovpj b{width:120px}
-}
-@media(max-width:360px){
-  /* 320 屏地名牌与右上控件组放不进同一行；≤1080 招牌已接在舞台下沿，舞台左下是空的（第 6.2 节，v5） */
-  .stage-plate{top:auto;bottom:var(--s4)}
-  .sign .soc{flex:1 1 calc(50% - 4px)}
 }
 /* ===== 按压反馈（2026-09-22，对标 jonbrown66/pixel-portfolio 的 .pixel-button）=====
    像素按钮的三态手感：hover 上浮 ▸ active 下沉 + 落影收缩，"按得下去"。
@@ -974,21 +863,27 @@ html[data-skin="observatory"] .plate-observatory,html[data-skin="farm"] .plate-f
 .music-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:8px;margin:8px 0}
 /* V20 第 6.6 节：功能与标记不变，只换材质。按钮是搪瓷徽章（选中站牌色，悬停浮起色只给未选中的那枚，
    免得选中键悬停时站牌色字压在浮起色上）；唱片盘、唱臂、指示灯仍是像素画。 */
-#music button:not([data-music-play]){font:inherit;line-height:20px;color:var(--ink);background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:4px 8px}
-#music button:not([data-music-play]):not([aria-pressed="true"]):hover:not(:disabled){background:var(--raised)}
+#music button:where(:not([data-music-play],[data-music-toggle])){font:inherit;line-height:20px;color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:4px 8px}
+#music button:where(:not([data-music-play],[data-music-toggle])):not([aria-pressed="true"]):hover:not(:disabled){background:var(--raised)}
 #music button[aria-pressed="true"]{background:var(--plate);color:var(--on-plate);border-color:var(--plate)}
 #music button:disabled{opacity:.4;cursor:default}#music button:active:not(:disabled){transform:translateY(2px);box-shadow:none}
 #music a:focus-visible,#music button:focus-visible{outline:2px solid var(--rail);outline-offset:3px}
-.record-player{padding:4px;background:var(--raised);border:2px solid var(--edge);box-shadow:var(--lift)}
-.record-deck{height:104px;position:relative;background:var(--surface);border:2px solid var(--edge)}
-.record-disc{position:absolute;left:calc(50% - 54px);top:2px;width:96px;height:96px;background:#252d2b;clip-path:polygon(25% 0,75% 0,75% 6%,87% 6%,87% 13%,94% 13%,94% 25%,100% 25%,100% 75%,94% 75%,94% 87%,87% 87%,87% 94%,75% 94%,75% 100%,25% 100%,25% 94%,13% 94%,13% 87%,6% 87%,6% 75%,0 75%,0 25%,6% 25%,6% 13%,13% 13%,13% 6%,25% 6%)}
-.record-disc::before{content:'';position:absolute;inset:10px;border:3px solid #46504a;box-shadow:inset 0 0 0 4px #252d2b,inset 0 0 0 6px #46504a;clip-path:polygon(20% 0,80% 0,80% 8%,92% 8%,92% 20%,100% 20%,100% 80%,92% 80%,92% 92%,80% 92%,80% 100%,20% 100%,20% 92%,8% 92%,8% 80%,0 80%,0 20%,8% 20%,8% 8%,20% 8%)}
-.record-label{position:absolute;left:30px;top:30px;width:36px;height:36px;object-fit:contain;border:3px solid #d8b16c;image-rendering:auto}
-.record-arm{position:absolute;right:16px;top:10px;width:8px;height:56px;background:#ddd3aa;border:2px solid #695d48;transform:rotate(8deg);transform-origin:top center;box-shadow:2px 2px #333c31;transition:transform .6s steps(5,end)}
-.record-arm::after{content:'';position:absolute;bottom:-6px;left:-3px;width:12px;height:14px;background:#9a6344;border:2px solid #45372b}
-.record-light{position:absolute;right:12px;bottom:10px;width:8px;height:8px;background:#64824c;box-shadow:2px 2px #3e5032}
-html[data-time="night"] .record-light{background:#efca6a;box-shadow:0 0 8px #efca6a}
-.record-speaker{height:12px;margin-top:4px;background:repeating-linear-gradient(90deg,var(--edge) 0 3px,transparent 3px 7px);border-top:2px solid var(--edge);border-bottom:2px solid var(--edge)}
+.record-player{padding:8px;background:var(--raised);border-radius:10px;box-shadow:inset 0 0 0 1px var(--line),var(--lift)}
+.record-deck{height:164px;position:relative;background:var(--surface);border-radius:6px}
+.record-disc{position:absolute;left:42%;top:10px;margin-left:-72px;width:144px;height:144px;border-radius:50%;display:grid;place-items:center;
+ background:repeating-radial-gradient(circle,transparent 0 2px,#ffffff12 2px 3px),conic-gradient(#141620,#45454b,#11141e,#24232a,#10121a,#494950,#13141e);
+ box-shadow:0 3px 6px #1114;animation:vinyl 8s linear infinite paused}
+@keyframes vinyl{to{transform:rotate(360deg)}}
+.record-deck.playing .record-disc{animation-play-state:running}
+.record-disc::before{content:"♪";position:absolute;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--mark);color:var(--surface);font:28px Georgia}
+.record-label.loaded{opacity:1;position:relative}
+.record-disc::after{content:'';position:absolute;width:6px;height:6px;border-radius:50%;background:var(--surface)}
+.record-label{opacity:0;width:56px;height:56px;border-radius:50%;background:var(--mark);object-fit:cover}
+.record-arm{position:absolute;right:12%;top:24px;width:5px;height:89px;background:linear-gradient(90deg,#797779,#eee,#898587);transform:rotate(8deg);transform-origin:50% 0;transition:transform .8s}
+.record-arm::before,.record-arm::after{content:'';position:absolute;background:var(--ink);border-radius:50%;width:20px;height:20px;left:-7px;top:-8px}
+.record-arm::after{top:82px;width:10px;height:18px;left:-3px;border-radius:2px;background:var(--wood)}
+.record-light{position:absolute;bottom:12px;right:12px;border-radius:50%;width:6px;height:6px;background:var(--leaf)}
+.record-speaker{height:8px;margin:8px auto 0;width:70%;background:radial-gradient(var(--edge) 1px,transparent 1px) 0 0/4px 4px}
 .music-ranking{margin-top:8px;border-top:1px solid var(--line)}
 .music-ranking>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;list-style:none;color:var(--ink)}
 .music-ranking>summary::-webkit-details-marker{display:none}
@@ -1014,11 +909,10 @@ html[data-time="night"] .record-light{background:#efca6a;box-shadow:0 0 8px #efc
    实测量出来的（第一版只排不管，柯西：「放歌 UI 不好看」的元凶之一）。
    所以这里 reset 必须自己写全，一个都不能省。 */
 #music button[data-music-play]{position:relative;width:24px;height:24px;display:grid;place-items:center;padding:0;border:0;background:none;font:inherit;line-height:12px;color:var(--rail)}
-/* 两个手绘像素图标（icons.js 的 play/pause），默认藏着，按状态亮。
-   行里那枚 16px（跟序号一格），播控条上那枚 24px —— 主控制要够大才点得爽。 */
+/* 排行保留像素图标，主控使用矢量图标。 */
 #music .music-ic{display:none}
 #music .music-play .music-ic{width:16px;height:16px}
-#music .music-transport .music-ic{width:24px;height:24px}
+#music .music-transport .music-ic{width:16px;height:16px}
 /* 播控条：大按钮 + 进度条 + 时间。⚠️ 唱片机那层是 aria-hidden 的装饰，
    这行必须放在它**外面**，否则键盘和无障碍用户摸不到播放键。 */
 .music-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;margin-top:8px}
@@ -1027,7 +921,7 @@ html[data-time="night"] .record-light{background:#efca6a;box-shadow:0 0 8px #efc
 #music[data-playing="1"] .music-transport .music-ic-play{display:none}
 #music[data-playing="1"] .music-transport .music-ic-pause{display:inline-block}
 /* 进度条：8px 高的木框槽 + 实心填充，点/拖都能跳（cursor 见 gen.js 的可点光标名单） */
-.music-seek{display:block;height:8px;background:var(--raised);border:2px solid var(--edge)}
+.music-seek{display:block;height:8px;background:var(--raised);border:0}
 .music-seek-fill{display:block;height:100%;width:0;background:var(--rail)}
 .music-time{font-size:12px;line-height:24px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
 #music .music-row:not([data-state="playing"]):not([data-state="paused"]) .music-play:hover .music-ic-play{display:inline-block}
@@ -1075,7 +969,7 @@ html[data-skin="sakura"] .stage:has(.toon-scene[data-state="error"]){aspect-rati
 /* 换皮肤时压住过渡；昼夜切换不压（第 3.6 节：配色即时切换）。 */
 .skin-changing *,.skin-changing *::before,.skin-changing *::after{transition:none!important}
 /* 页头 .sitebar（V20 第 6.1 节，subpage.js 的 sitebar() 生成）：左站牌，右组分享在前、外观设置固定在最右；不吸顶。 */
-.sitebar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-height:40px;margin:var(--s4) 0 var(--s3)}
+.sitebar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:var(--s2)}
 .sitebar-l,.sitebar-r{display:flex;align-items:center;gap:var(--s2)}
 .sitebar-r{margin-left:auto}
 /* 子页站牌式返回链接（第 6.1 节）：站牌材质，像素 24「柯西」+ 像素 12「◀ 回到主页」，整块一个链接；悬停给后半句加下划线。
@@ -1089,16 +983,15 @@ html[data-skin="sakura"] .stage:has(.toon-scene[data-state="error"]){aspect-rati
 /* 外观设置：summary 是搪瓷徽章，展开算按下态（站牌色）。展开面板锚定整条页头而不是 <details>，
    右沿与页头右沿对齐，任何宽度都不伸出视口（面板向左溢出不增加 scrollWidth，检查抓不到）。 */
 .sitebar .appearance-settings{position:static}
-.appearance-settings>summary{display:flex;align-items:center;min-height:40px;padding:0 12px;list-style:none;font-size:12px;line-height:24px;color:var(--ink);background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge)}
+.appearance-settings>summary{display:flex;align-items:center;min-height:40px;padding:0 12px;list-style:none;font-size:12px;line-height:24px;color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:none}
 .appearance-settings>summary::-webkit-details-marker{display:none}
 .appearance-settings[open]>summary{background:var(--plate);color:var(--on-plate);border-color:var(--plate)}
 .appearance-settings>.controls{position:absolute;right:0;top:calc(100% + var(--s2));z-index:60;display:flex;flex-direction:column;gap:var(--s3);width:320px;max-width:calc(100vw - 32px);padding:var(--s4);background:var(--surface);border:1px solid var(--line);box-shadow:var(--lift)}
 .skin-picker{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0;font-size:12px;line-height:24px}
 .controls .skin-label{width:100%;margin:0;color:var(--ink-2)}
-/* ⚠️ .skin-choice 是 <button>，别给它写 cursor:pointer —— (0,1,0) 会盖掉
-   像素光标的裸 button 规则。守门：check-cursor.js 第 3 条（不许有裸 cursor:pointer）。 */
+
 /* 搪瓷徽章（V20 第 3.5 节）：当前皮肤（aria-pressed）用站牌色；第 6 层的 hover 只改背景。 */
-.skin-choice{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:6px 12px;border:2px solid var(--edge);background:var(--surface);color:var(--ink);font:inherit;box-shadow:0 2px 0 var(--edge);transition:background .16s,border-color .16s,transform .16s}
+.skin-choice{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:6px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;box-shadow:none;transition:background .16s,border-color .16s,transform .16s}
 .skin-choice[aria-pressed="true"]{background:var(--plate);color:var(--on-plate);border-color:var(--plate)}
 .skin-choice:focus-visible{outline:3px solid var(--rail);outline-offset:4px}
 .skin-choice:active{transform:translateY(2px);box-shadow:none}
@@ -1147,4 +1040,150 @@ html[data-time="night"] .skin-art .coast-beam{opacity:.12}
 @keyframes farm-spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 @keyframes farm-smoke{0%{transform:translate(0,0) scale(.8);opacity:.5}100%{transform:translate(12px,-28px) scale(1.7);opacity:0}}
 @media(prefers-reduced-motion:reduce){.skin-diorama *{animation:none!important}}
+
+/* V23 · 樱花线 */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='164' height='164'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.9' d='M0 0h164v164H0z'/%3E%3C/svg%3E")}
+.wrap{max-width:1344px;padding:0 32px 40px}
+.sitebar{margin:0 0 32px;min-height:56px;border-bottom:1px solid var(--line)}
+.sitebar :is(.brand,.share-btn,.abtn,.quick-time,summary),.stage-btn,.sign .soc{background:none;border:0;box-shadow:none;color:var(--ink);font:14px var(--read);padding:0 8px;min-height:36px;display:inline-flex;align-items:center}
+.sitebar .brand{padding-left:0;gap:10px}
+.brand i{font:20px/26px var(--serif);text-align:center;width:26px;height:26px;color:var(--surface);background:var(--mark);border-radius:6px 3px;transform:rotate(-6deg)}
+.brand b{font:650 20px var(--serif);letter-spacing:.08em}
+.brand span{letter-spacing:.14em;font:600 12px var(--read);color:var(--ink-2)}
+.sitebar-r{gap:12px}
+.sitebar :is(button,summary):hover,.sign .soc:hover,.stage-btn:hover{color:var(--mark);background:var(--raised)}
+html[data-time=day] .quick-time .sun,html[data-time=night] .quick-time .moon,.stage-btn[aria-pressed=false] .play,.stage-btn[aria-pressed=true] .pause,.branch[hidden]{display:none}
+.quick-time:active,.actions a:active,.credit:active,.branch a:active{transform:translateY(2px)}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;margin-bottom:8px}
+.sign{grid-row:1;padding:0 12% 16px 4%}
+.sign p,.caption p{margin:0}
+.sign .folio{color:var(--ink-2);font-size:14px;letter-spacing:.06em}
+.sign h1{display:flex;align-items:center;flex-wrap:wrap;margin:20px 0 12px;font:650 clamp(46px,5.1vw,76px)/1.25 var(--serif);letter-spacing:.06em}
+.sign h1 i{font:600 13px var(--serif);color:var(--mark);border:1.5px solid;border-radius:3px;writing-mode:vertical-rl;letter-spacing:.12em;padding:4px 1px;transform:rotate(5deg)}
+.sign h1 span{align-self:flex-end;padding:0 0 10px 16px;color:var(--ink-2);font:italic 26px Georgia,serif;letter-spacing:0}
+.sign .discipline,.pt small,.credit small{color:var(--rail);font:600 12px/22px var(--read);letter-spacing:.16em}
+.sign .intro{max-width:24em;margin:20px 0;font:17px/1.95 var(--read);text-wrap:pretty}
+.open-now{color:var(--ink-2);font-size:14px;font-variant-numeric:tabular-nums}
+.open-now::before{content:'';display:inline-block;margin:0 10px 2px 4px;width:8px;height:8px;border-radius:50%;background:var(--rail);animation:beacon 3s infinite}
+[data-time=night] .open-now::before{background:var(--lamp)}
+@keyframes beacon{50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--leaf) 24%,transparent)}}
+.actions{display:flex;gap:28px;align-items:center;margin:28px 0 16px}
+.actions a{color:var(--rail);font-weight:600;text-underline-offset:6px;text-decoration-thickness:1px}
+.actions a:first-child{background:var(--plate);color:var(--on-plate);padding:12px 24px;border-radius:4px;text-decoration:none;letter-spacing:.06em}
+.actions a:hover{filter:brightness(1.15)}
+.sign .social{gap:clamp(10px,1.5vw,24px)}
+.sign .soc{padding:0;gap:6px;color:var(--ink-2)}
+.sign .soc em{font-size:14px}
+.soc .bico{width:17px;height:17px;flex-basis:17px}
+.stage{background:var(--surface);padding:8px 8px 0;border:1px solid var(--line);box-shadow:var(--lift)}
+.frame{position:relative;aspect-ratio:16/10;overflow:hidden}
+.caption,.stage-ctrl{display:flex;align-items:center;justify-content:space-between}
+.caption{height:42px;padding-left:12px;font:600 14px var(--serif);letter-spacing:.1em}
+.stage-btn{border-radius:50%}
+.stage-btn[data-stage-light][aria-pressed=true]{background:var(--raised);color:var(--mark)}
+.stage-btn[data-stage-pause]{margin-left:8px}
+.dash-head{padding-bottom:20px;border-bottom:1px solid var(--line)}
+.dash-head::before,.dash-head::after{position:absolute;top:30px;color:var(--rail);font-size:13px;font-weight:600;letter-spacing:.08em}
+.dash-head::before{content:'樱花线';left:1%}
+.dash-head::after{content:'S K　→';right:1%}
+.dash-tabs{margin:0 6%}
+.pt,.arttitle,.gal-title,.pjname,.pjcname b,.museum-zone-title{font-family:var(--serif);font-weight:650;letter-spacing:.04em}
+.pt{font-size:26px;line-height:36px}
+.pt>.ic,.pjhead>.ic,#board .pjhead{display:none}
+.pt small{align-self:end}
+#board .pt{margin-bottom:20px}
+.dash-side .pt{font-size:21px;margin-bottom:16px}
+.dash-side .panel{border-radius:6px}
+#notes p{line-height:1.9;color:var(--ink-2)}
+#notes a,.pjgo{color:var(--rail);font-size:14px;text-underline-offset:4px}
+.pjgrid{gap:24px}
+.pjcard,.pjcbox{border:0;overflow:hidden;border-radius:5px}
+.pjcard:hover .pjname,.credit:hover b{color:var(--mark)}
+.pjbody,.pjcbox{padding:20px}
+.pjgrid>.pjcard:first-child{grid-template-columns:1.2fr 1fr;align-items:center}
+.pjgrid>.pjcard:first-child .pjshot{align-self:center;width:100%;border:0}
+.pjshot{border:0}
+.pjname{font-size:23px}
+.pjrole{padding:0;color:var(--mark);background:none;font-size:13px}
+.pjhead{font:600 22px/32px var(--serif);color:var(--ink)}
+.pjfacts i{padding:4px 0}
+.pjstack i{border-radius:3px}
+.pjcbox{background:var(--raised)}
+.credit{display:grid;grid-template-columns:auto 1fr;gap:4px 20px;align-items:center;margin:24px 0 40px;padding:20px 24px;border-left:3px solid var(--rail);background:var(--surface);color:var(--ink);text-decoration:none}
+.credit small{grid-row:span 2}
+.credit b{font-size:18px}
+.credit span{color:var(--ink-2)}
+html[data-time=night] .record-disc{outline:1px solid rgb(255 226 184 / 22%);outline-offset:-1px}
+#music .music-transport{border:0;box-shadow:none;background:var(--plate);color:var(--on-plate);border-radius:50%;width:40px;height:40px}
+#music .music-seek{height:4px;border:0;position:relative}
+.music-seek::after{content:'';position:absolute;inset:-9px 0}
+#music .music-now{color:var(--ink);font-size:16px;line-height:1.6}
+#music .music-ranking summary{font-size:14px}
+.sitebottom,.sitebottom .cmtpanel{max-width:800px;margin-inline:auto}
+.platform .counts{max-width:800px;display:grid;grid-template-columns:1.4fr repeat(3,1fr);align-items:center;gap:8px;margin:32px auto;padding:16px;border:1px solid var(--line);box-shadow:var(--lift);font-size:14px}
+.platform .counts b{font:italic 24px Georgia,serif}
+.stub{color:var(--rail);text-align:center;font:600 16px var(--serif)}
+.stub small{display:block;font:12px/24px var(--pix);letter-spacing:.12em}
+.wrap>.artpage,.wrap>.museum-page{padding:32px clamp(16px,4vw,64px)}
+.arttitle,.gal-title{margin-top:0}
+.artpage>.pt,.museum-page>.pt{background:none;border:0;color:var(--rail);padding:0;font-size:15px}
+.catbar .abtn,.museum-filter,.shelf-tab{border:0;box-shadow:none;font:14px var(--read);color:var(--ink);background:transparent;border-radius:3px}
+.catbar .abtn[aria-pressed=true],.catbar .abtn:hover{color:var(--rail);box-shadow:inset 0 -2px var(--rail)}
+.tl-dot{border-radius:50%;border-width:1px}
+.tl-when b{font:italic 21px/32px Georgia,serif}
+.tl-when.repeat{visibility:hidden}
+.series{grid-column:3;margin-top:8px;position:relative;z-index:3;background:var(--raised);padding:12px 20px;margin-bottom:16px;border-left:3px solid var(--rail)}
+.series summary{color:var(--rail);font-weight:600}
+.series a{display:block;color:var(--ink);padding:8px 0;text-decoration:none}
+.series a:hover{text-decoration:underline}
+@media(max-width:1080px){
+ .sign{padding:0 16px 0 0}
+ .sign h1{margin:8px 0;font-size:42px}
+ .sign h1 span{font-size:20px;padding:0 0 6px 8px}
+ .sign .intro{margin:12px 0;font-size:15px}
+ .sign .folio,.open-now{font-size:12px;letter-spacing:0}
+ .actions{margin:16px 0 8px}
+ .sign .social{gap:12px}
+ .sign .soc em{font-size:13px}
+}
+@media(max-width:760px){
+ .wrap{padding:0 16px 24px}
+ .sitebar{min-height:48px;margin-bottom:12px}
+ .sitebar-r,.sitebar .brand{gap:6px}
+ .sitebar :is(.share-btn,summary,.quick-time,.abtn){font-size:13px;padding:0 4px}
+ .brand b{font-size:17px}.brand span{font-size:12px;letter-spacing:.03em}
+ .hero{display:block;margin:0}
+ .stage{padding:4px 4px 0}
+ .caption{height:36px;padding-left:8px;font-size:12px}
+ .sign{padding:12px 0 0}
+ .sign h1{font-size:38px;margin:4px 0}
+ .sign h1 i{font-size:12px}
+ .sign h1 span{font-size:20px}
+ .sign .discipline{display:none}
+ .sign .intro{margin:8px 0;max-width:none;line-height:1.7;font-size:14px}
+ .actions{margin:12px 0 4px;font-size:14px}
+ .actions a:first-child{padding:8px 16px}
+ .sign .social{justify-content:space-between}
+ .dash-tabs{margin:0}
+ .dash-head{padding-bottom:12px}
+ .dash-head::before,.dash-head::after{display:none}
+ .pt{font-size:21px;gap:8px;line-height:28px}
+ #board .pt{margin-bottom:12px}
+ .pt small{font-size:12px}
+ .pjgrid{gap:16px}
+ .pjbody,.pjcbox,.credit{padding:16px}
+ .credit{display:block}.credit b,.credit span{display:block}
+ .platform .counts{grid-template-columns:repeat(3,1fr);padding:12px 4px}
+ .stub{grid-column:1/-1}.stub small{display:inline;margin-left:8px}
+ .counts>a+a{border-top:0;border-left:1px dashed var(--line)}
+ .platform .counts a{flex-direction:column;align-items:center;gap:4px;padding:4px}
+ .wrap>.artpage,.wrap>.museum-page{padding:20px 12px}
+ .series{padding:8px;font-size:14px}
+ .tl-when b{font-size:15px}
+}
+@media(max-width:360px){.brand span{display:none}.sign .social{gap:4px}.soc .bico{width:14px;height:14px;flex-basis:14px}}
+
+.sign .soc:active{transform:translateY(2px);box-shadow:none}
+#music .music-transport:hover{filter:brightness(1.12)}
+.series a[hidden]{display:none}
 

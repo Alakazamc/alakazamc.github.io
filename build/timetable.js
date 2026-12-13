@@ -6,7 +6,7 @@
 const { esc } = require('./md.js');
 const { TAG_ICON } = require('./content.js');
 
-function row(a, i, { href, lead, ic }) {
+function row(a, i, { href, lead, ic, repeat }) {
   const [y, m, d] = String(a.date).split('-');
   // 来源标签在前（本站／豆瓣影评），再跟至多两个文章标签。
   const tags = [a.source === 'douban' ? '豆瓣影评' : '本站']
@@ -14,7 +14,7 @@ function row(a, i, { href, lead, ic }) {
     .slice(0, 3);
   return `
       <li class="tl-item${lead ? ' lead' : ''}">
-        <div class="tl-when"><b>${m}.${d}</b><i>${y}</i></div>
+        <div class="tl-when${repeat ? ' repeat' : ''}"><b>${m}.${d}</b><i>${y}</i></div>
         <div class="tl-axis"><span class="tl-dot">${ic(a.icon, 'sm')}</span></div>
         <a class="tl-card" style="--i:${i}" href="${esc(href)}">
           <div class="tl-body">

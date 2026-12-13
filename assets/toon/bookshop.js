@@ -309,13 +309,16 @@ export function makeBookshop() {
   // 4. A lantern under the right eave, with a separate glow material.
   box(materials.dark, 0.045, 0.50, 0.045, 2.94, 3.13, 2.91);
   box(materials.dark, 0.36, 0.045, 0.045, 2.79, 3.36, 2.91);
-  const lanternMaterial = cel({ color: 0xf1c77f, bands: 'soft', emissive: 0xe99d48, emissiveIntensity: 0.17, cache: false });
+  const lanternMaterial = cel({ color: 0xe69b55, bands: 'soft', emissive: 0xff9238, emissiveIntensity: 0.17, cache: false });
   const lantern = new THREE.Mesh(new THREE.SphereGeometry(0.235, 12, 10), lanternMaterial);
   lantern.position.set(2.94, 2.68, 3.03);
   lantern.scale.set(0.88, 1.24, 0.88);
   lantern.castShadow = true;
   group.add(lantern);
   lanterns.push(lanternMaterial);
+  const glow=new THREE.PointLight(0xffaa58,0,2.4,2);
+  glow.position.set(2.84,2.52,3.27);
+  group.add(glow);
   for (const y of [2.41, 2.95]) cylinder(materials.dark, 0.11, 0.11, 0.065, 10, 2.94, y, 3.03);
   for (const y of [2.51, 2.62, 2.74, 2.85]) {
     const radius = 0.203 * Math.sqrt(1 - ((y - 2.68) / 0.30) ** 2);
@@ -350,5 +353,5 @@ export function makeBookshop() {
     for (const { geometry } of parts) geometry.dispose();
   }
   group.userData.kind = 'bookshop';
-  return { group, lanterns };
+  return { group, lanterns, glass, glow };
 }

@@ -343,6 +343,10 @@ export function makeHouse(o) {
     const mesh = new THREE.Mesh(bake(parts[key]), matFor[key]);
     mesh.castShadow = true;
     mesh.receiveShadow = true;
+    if (key === 'glass') {
+      mesh.name = 'home-window';
+      mesh.material = mesh.material.clone();
+    }
     if (key === 'wall' || key === 'roof') hullOutline(mesh, { thickness: 0.0032 });
     g.add(mesh);
   }

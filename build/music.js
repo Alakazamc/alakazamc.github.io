@@ -17,7 +17,7 @@ function render() {
   const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/netease.json'), 'utf8'));
   const first = data.week[0];
   return `<div class="record-player" aria-hidden="true"><div class="record-deck"><div class="record-disc"><img class="record-label" ${first ? 'src="' + esc(first.cover + '?param=96y96') + '"' : ''} width="36" height="36" alt="" referrerpolicy="no-referrer" ${first ? '' : 'hidden'}></div><i class="record-arm"></i><i class="record-light"></i></div><div class="record-speaker"></div></div>
-  <div class="music-bar" role="group" aria-label="试听控制"><button type="button" class="music-transport" data-music-toggle aria-label="播放${first ? ' ' + esc(first.title) : ''}"><svg class="ic music-ic music-ic-play" viewBox="0 0 16 16" aria-hidden="true"><use href="#px-play"></use></svg><svg class="ic music-ic music-ic-pause" viewBox="0 0 16 16" aria-hidden="true"><use href="#px-pause"></use></svg></button><span class="music-seek" data-music-seek aria-hidden="true"><span class="music-seek-fill" data-music-fill></span></span><span class="music-time" data-music-time>0:00 / 0:00</span></div>
+  <div class="music-bar" role="group" aria-label="试听控制"><button type="button" class="music-transport" data-music-toggle aria-label="播放${first ? ' ' + esc(first.title) : ''}"><svg class="music-ic music-ic-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path transform="translate(1 0)" d="M2 1 15 8 2 15Z"/></svg><svg class="music-ic music-ic-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1h3.5v14H3zM9.5 1H13v14H9.5z"/></svg></button><span class="music-seek" data-music-seek aria-hidden="true"><span class="music-seek-fill" data-music-fill></span></span><span class="music-time" data-music-time>试听</span></div>
   <p class="music-now" role="status" aria-live="polite">${first ? esc(first.title + ' · ' + first.artist) : '还没有听歌记录'}</p>
   <details class="music-ranking"><summary>听歌排行<span aria-hidden="true">＋</span></summary>
   <div class="music-tabs" role="group" aria-label="音乐收藏与排行">${Object.entries(labels).map(([key, label]) => `<button type="button" data-music-period="${key}" aria-pressed="${key === 'week'}">${label}</button>`).join('')}</div>
@@ -33,21 +33,27 @@ const css = `
 .music-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:8px;margin:8px 0}
 /* V20 第 6.6 节：功能与标记不变，只换材质。按钮是搪瓷徽章（选中站牌色，悬停浮起色只给未选中的那枚，
    免得选中键悬停时站牌色字压在浮起色上）；唱片盘、唱臂、指示灯仍是像素画。 */
-#music button:not([data-music-play]){font:inherit;line-height:20px;color:var(--ink);background:var(--surface);border:2px solid var(--edge);box-shadow:0 2px 0 var(--edge);padding:4px 8px}
-#music button:not([data-music-play]):not([aria-pressed="true"]):hover:not(:disabled){background:var(--raised)}
+#music button:where(:not([data-music-play],[data-music-toggle])){font:inherit;line-height:20px;color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:4px 8px}
+#music button:where(:not([data-music-play],[data-music-toggle])):not([aria-pressed="true"]):hover:not(:disabled){background:var(--raised)}
 #music button[aria-pressed="true"]{background:var(--plate);color:var(--on-plate);border-color:var(--plate)}
 #music button:disabled{opacity:.4;cursor:default}#music button:active:not(:disabled){transform:translateY(2px);box-shadow:none}
 #music a:focus-visible,#music button:focus-visible{outline:2px solid var(--rail);outline-offset:3px}
-.record-player{padding:4px;background:var(--raised);border:2px solid var(--edge);box-shadow:var(--lift)}
-.record-deck{height:104px;position:relative;background:var(--surface);border:2px solid var(--edge)}
-.record-disc{position:absolute;left:calc(50% - 54px);top:2px;width:96px;height:96px;background:#252d2b;clip-path:polygon(25% 0,75% 0,75% 6%,87% 6%,87% 13%,94% 13%,94% 25%,100% 25%,100% 75%,94% 75%,94% 87%,87% 87%,87% 94%,75% 94%,75% 100%,25% 100%,25% 94%,13% 94%,13% 87%,6% 87%,6% 75%,0 75%,0 25%,6% 25%,6% 13%,13% 13%,13% 6%,25% 6%)}
-.record-disc::before{content:'';position:absolute;inset:10px;border:3px solid #46504a;box-shadow:inset 0 0 0 4px #252d2b,inset 0 0 0 6px #46504a;clip-path:polygon(20% 0,80% 0,80% 8%,92% 8%,92% 20%,100% 20%,100% 80%,92% 80%,92% 92%,80% 92%,80% 100%,20% 100%,20% 92%,8% 92%,8% 80%,0 80%,0 20%,8% 20%,8% 8%,20% 8%)}
-.record-label{position:absolute;left:30px;top:30px;width:36px;height:36px;object-fit:contain;border:3px solid #d8b16c;image-rendering:auto}
-.record-arm{position:absolute;right:16px;top:10px;width:8px;height:56px;background:#ddd3aa;border:2px solid #695d48;transform:rotate(8deg);transform-origin:top center;box-shadow:2px 2px #333c31;transition:transform .6s steps(5,end)}
-.record-arm::after{content:'';position:absolute;bottom:-6px;left:-3px;width:12px;height:14px;background:#9a6344;border:2px solid #45372b}
-.record-light{position:absolute;right:12px;bottom:10px;width:8px;height:8px;background:#64824c;box-shadow:2px 2px #3e5032}
-html[data-time="night"] .record-light{background:#efca6a;box-shadow:0 0 8px #efca6a}
-.record-speaker{height:12px;margin-top:4px;background:repeating-linear-gradient(90deg,var(--edge) 0 3px,transparent 3px 7px);border-top:2px solid var(--edge);border-bottom:2px solid var(--edge)}
+.record-player{padding:8px;background:var(--raised);border-radius:10px;box-shadow:inset 0 0 0 1px var(--line),var(--lift)}
+.record-deck{height:164px;position:relative;background:var(--surface);border-radius:6px}
+.record-disc{position:absolute;left:42%;top:10px;margin-left:-72px;width:144px;height:144px;border-radius:50%;display:grid;place-items:center;
+ background:repeating-radial-gradient(circle,transparent 0 2px,#ffffff12 2px 3px),conic-gradient(#141620,#45454b,#11141e,#24232a,#10121a,#494950,#13141e);
+ box-shadow:0 3px 6px #1114;animation:vinyl 8s linear infinite paused}
+@keyframes vinyl{to{transform:rotate(360deg)}}
+.record-deck.playing .record-disc{animation-play-state:running}
+.record-disc::before{content:"♪";position:absolute;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--mark);color:var(--surface);font:28px Georgia}
+.record-label.loaded{opacity:1;position:relative}
+.record-disc::after{content:'';position:absolute;width:6px;height:6px;border-radius:50%;background:var(--surface)}
+.record-label{opacity:0;width:56px;height:56px;border-radius:50%;background:var(--mark);object-fit:cover}
+.record-arm{position:absolute;right:12%;top:24px;width:5px;height:89px;background:linear-gradient(90deg,#797779,#eee,#898587);transform:rotate(8deg);transform-origin:50% 0;transition:transform .8s}
+.record-arm::before,.record-arm::after{content:'';position:absolute;background:var(--ink);border-radius:50%;width:20px;height:20px;left:-7px;top:-8px}
+.record-arm::after{top:82px;width:10px;height:18px;left:-3px;border-radius:2px;background:var(--wood)}
+.record-light{position:absolute;bottom:12px;right:12px;border-radius:50%;width:6px;height:6px;background:var(--leaf)}
+.record-speaker{height:8px;margin:8px auto 0;width:70%;background:radial-gradient(var(--edge) 1px,transparent 1px) 0 0/4px 4px}
 .music-ranking{margin-top:8px;border-top:1px solid var(--line)}
 .music-ranking>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;list-style:none;color:var(--ink)}
 .music-ranking>summary::-webkit-details-marker{display:none}
@@ -73,11 +79,10 @@ html[data-time="night"] .record-light{background:#efca6a;box-shadow:0 0 8px #efc
    实测量出来的（第一版只排不管，柯西：「放歌 UI 不好看」的元凶之一）。
    所以这里 reset 必须自己写全，一个都不能省。 */
 #music button[data-music-play]{position:relative;width:24px;height:24px;display:grid;place-items:center;padding:0;border:0;background:none;font:inherit;line-height:12px;color:var(--rail)}
-/* 两个手绘像素图标（icons.js 的 play/pause），默认藏着，按状态亮。
-   行里那枚 16px（跟序号一格），播控条上那枚 24px —— 主控制要够大才点得爽。 */
+/* 排行保留像素图标，主控使用矢量图标。 */
 #music .music-ic{display:none}
 #music .music-play .music-ic{width:16px;height:16px}
-#music .music-transport .music-ic{width:24px;height:24px}
+#music .music-transport .music-ic{width:16px;height:16px}
 /* 播控条：大按钮 + 进度条 + 时间。⚠️ 唱片机那层是 aria-hidden 的装饰，
    这行必须放在它**外面**，否则键盘和无障碍用户摸不到播放键。 */
 .music-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;margin-top:8px}
@@ -86,7 +91,7 @@ html[data-time="night"] .record-light{background:#efca6a;box-shadow:0 0 8px #efc
 #music[data-playing="1"] .music-transport .music-ic-play{display:none}
 #music[data-playing="1"] .music-transport .music-ic-pause{display:inline-block}
 /* 进度条：8px 高的木框槽 + 实心填充，点/拖都能跳（cursor 见 gen.js 的可点光标名单） */
-.music-seek{display:block;height:8px;background:var(--raised);border:2px solid var(--edge)}
+.music-seek{display:block;height:8px;background:var(--raised);border:0}
 .music-seek-fill{display:block;height:100%;width:0;background:var(--rail)}
 .music-time{font-size:12px;line-height:24px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
 #music .music-row:not([data-state="playing"]):not([data-state="paused"]) .music-play:hover .music-ic-play{display:inline-block}
@@ -113,6 +118,10 @@ const script = `(function(){
 const root=document.getElementById('music'), data=JSON.parse(document.getElementById('music-data').textContent);
 const list=root.querySelector('.music-list'), previous=root.querySelector('[data-music-prev]'), next=root.querySelector('[data-music-next]');
 const now=root.querySelector('.music-now'), deck=root.querySelector('.record-deck'), cover=root.querySelector('.record-label');
+function renderCover(){ cover.classList.toggle('loaded',cover.naturalWidth>0); }
+cover.addEventListener('load',renderCover);
+cover.addEventListener('error',renderCover);
+renderCover();
 const toggle=root.querySelector('[data-music-toggle]'), seek=root.querySelector('[data-music-seek]'), fill=root.querySelector('[data-music-fill]'), timeEl=root.querySelector('[data-music-time]');
 if(new URLSearchParams(location.search).get('music')==='albums'){location.replace('museum/index.html?kind=music');return;}
 let period='week',page=0;
@@ -131,7 +140,7 @@ function mmss(s){
 }
 function paintTime(){
  var d=audio.duration, t=audio.currentTime;
- if(!isFinite(d)||!d){ fill.style.width='0%'; timeEl.textContent='0:00 / 0:00'; return; }
+ if(!isFinite(d)||!d){ fill.style.width='0%'; timeEl.textContent=mode==='loading'?'加载中':mode==='failed'?'重试':'试听'; return; }
  fill.style.width=Math.round((t||0)/d*100)+'%';
  timeEl.textContent=mmss(t)+' / '+mmss(d);
 }
