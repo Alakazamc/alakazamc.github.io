@@ -1,13 +1,13 @@
 {
  "user": "Alakazamc",
- "updatedAt": "2026-12-12T11:53:24.153Z",
+ "updatedAt": "2026-12-13T09:42:17.332Z",
  "repos": [
   {
    "name": "szudesktop",
    "description": "深大学生的校园工具箱：查学院通知和馆藏、记课程笔记、管理待办与专注，和像素桌宠一起建设庭院。Windows / macOS，免费开源。",
    "url": "https://github.com/SzuDesktopTeam/szudesktop",
    "stars": 8,
-   "pushedAt": "2026-12-06",
+   "pushedAt": "2026-12-13",
    "language": "JavaScript",
    "color": "#f1e05a",
    "topics": [
@@ -20,7 +20,7 @@
     {
      "name": "JavaScript",
      "color": "#f1e05a",
-     "size": 1913970
+     "size": 1966951
     },
     {
      "name": "Go",
@@ -30,17 +30,17 @@
     {
      "name": "Python",
      "color": "#3572A5",
-     "size": 331348
+     "size": 331869
     },
     {
      "name": "CSS",
      "color": "#663399",
-     "size": 148066
+     "size": 184879
     },
     {
      "name": "HTML",
      "color": "#e34c26",
-     "size": 25461
+     "size": 25204
     },
     {
      "name": "PowerShell",
@@ -498,116 +498,116 @@
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "size": 7165139,
-   "percent": 0.38605320545099786
+   "size": 7218120,
+   "percent": 0.3870298159209988
   },
   {
    "name": "Python",
    "color": "#3572A5",
-   "size": 3317562,
-   "percent": 0.17874816446441907
+   "size": 3318083,
+   "percent": 0.1779129541626622
   },
   {
    "name": "HTML",
    "color": "#e34c26",
-   "size": 3226844,
-   "percent": 0.17386033539479412
+   "size": 3226587,
+   "percent": 0.17300701188995024
   },
   {
    "name": "CSS",
    "color": "#663399",
-   "size": 1508817,
-   "percent": 0.08129411575811135
+   "size": 1545630,
+   "percent": 0.08287544324311223
   },
   {
    "name": "Go",
    "color": "#00ADD8",
    "size": 1359594,
-   "percent": 0.07325407390030311
+   "percent": 0.07290034185456801
   },
   {
    "name": "Vue",
    "color": "#41b883",
    "size": 980151,
-   "percent": 0.0528099225117616
+   "percent": 0.05255491195834689
   },
   {
    "name": "Java",
    "color": "#b07219",
    "size": 737013,
-   "percent": 0.03970979922497753
+   "percent": 0.039518047042911876
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
    "size": 189021,
-   "percent": 0.010184333192636327
+   "percent": 0.010135154698897095
   },
   {
    "name": "Shell",
    "color": "#89e051",
    "size": 25991,
-   "percent": 0.0014003788151041988
+   "percent": 0.0013936166128580127
   },
   {
    "name": "SCSS",
    "color": "#c6538c",
    "size": 20888,
-   "percent": 0.0011254323685081955
+   "percent": 0.0011199978380738783
   },
   {
    "name": "Dockerfile",
    "color": "#384d54",
    "size": 12790,
-   "percent": 0.0006891171961518489
+   "percent": 0.0006857895609424025
   },
   {
    "name": "PowerShell",
    "color": "#012456",
    "size": 5372,
-   "percent": 0.0002894399982586186
+   "percent": 0.0002880423394356987
   },
   {
    "name": "Makefile",
    "color": "#427819",
    "size": 2846,
-   "percent": 0.00015334069900298374
+   "percent": 0.0001526002416295604
   },
   {
    "name": "Swift",
    "color": "#F05138",
    "size": 1968,
-   "percent": 0.00010603460844619536
+   "percent": 0.00010552258451404598
   },
   {
    "name": "Lua",
    "color": "#000080",
    "size": 1678,
-   "percent": 0.00009040958992516047
+   "percent": 0.00008997301667406969
   },
   {
    "name": "Kotlin",
    "color": "#A97BFF",
    "size": 1667,
-   "percent": 0.00008981691680884535
+   "percent": 0.00008938320548013956
   },
   {
    "name": "Mako",
    "color": "#7e858d",
    "size": 1173,
-   "percent": 0.00006320050594887559
+   "percent": 0.00006289532095273168
   },
   {
    "name": "NSIS",
    "color": null,
    "size": 934,
-   "percent": 0.00005032333551257442
+   "percent": 0.000050080332284613285
   },
   {
    "name": "Batchfile",
    "color": "#C1F12E",
    "size": 530,
-   "percent": 0.000028556068331546512
+   "percent": 0.00002841817570754287
   }
  ],
  "totals": {
@@ -616,20 +616,11 @@
   "languages": 19
  },
  "contributions": {
-  "total": 956,
-  "streak": 0,
-  "lastActiveAt": "2026-11-12",
-  "start": "2025-12-07",
+  "total": 963,
+  "streak": 1,
+  "lastActiveAt": "2026-12-13",
+  "start": "2025-12-14",
   "weeks": [
-   [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
    [
     0,
     0,
@@ -1097,6 +1088,15 @@
     0,
     0,
     0
+   ],
+   [
+    7,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
    ]
   ]
  }
