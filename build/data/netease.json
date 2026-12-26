@@ -1,6 +1,6 @@
 {
   "uid": 98752754,
-  "updatedAt": "2026-12-25T02:39:29.933Z",
+  "updatedAt": "2026-12-26T02:26:40.337Z",
   "week": [
     {
       "rank": 1,
@@ -8,110 +8,137 @@
       "title": "高档饮品",
       "artist": "陷阱歌手克劳德 / 卡力老虎",
       "album": "高档饮品",
-      "cover": "https://p1.music.126.net/sl4oVt-hOelq-_SFg9cpIw==/109951170003219811.jpg",
+      "cover": "https://p2.music.126.net/sl4oVt-hOelq-_SFg9cpIw==/109951170003219811.jpg",
       "url": "https://music.163.com/#/song?id=2632241481"
     },
     {
       "rank": 2,
-      "id": 3472148206,
-      "title": "差点忘记",
-      "artist": "卡力老虎 / Vansdaddy",
-      "album": "差点忘记",
-      "cover": "https://p1.music.126.net/qOZAacglMNMZKEYccMKU4A==/109951174441580925.jpg",
-      "url": "https://music.163.com/#/song?id=3472148206"
-    },
-    {
-      "rank": 3,
-      "id": 3440172852,
-      "title": "乐色音乐",
-      "artist": "周乘羽 / 卡力老虎",
-      "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
-      "url": "https://music.163.com/#/song?id=3440172852"
-    },
-    {
-      "rank": 4,
-      "id": 3468674152,
-      "title": "为什么成了敌人[Prod.Flower]",
-      "artist": "柯西Alakazam",
-      "album": "为什么成了敌人",
-      "cover": "https://p1.music.126.net/7McxoDG6puCCP3ePqXhCOg==/109951174391371101.jpg",
-      "url": "https://music.163.com/#/song?id=3468674152"
-    },
-    {
-      "rank": 5,
       "id": 3440172856,
       "title": "机会到了我们出",
       "artist": "卡力老虎 / 周乘羽",
       "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "cover": "https://p2.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
       "url": "https://music.163.com/#/song?id=3440172856"
     },
     {
-      "rank": 6,
+      "rank": 3,
       "id": 3440172853,
       "title": "当你环绕我",
       "artist": "周乘羽 / 卡力老虎 / Matt吕彦良",
       "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "cover": "https://p2.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
       "url": "https://music.163.com/#/song?id=3440172853"
     },
     {
-      "rank": 7,
+      "rank": 4,
       "id": 3440172851,
       "title": "高雅且隐晦",
       "artist": "卡力老虎 / 周乘羽",
       "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "cover": "https://p2.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
       "url": "https://music.163.com/#/song?id=3440172851"
     },
     {
-      "rank": 8,
-      "id": 3440172364,
-      "title": "球总会进的",
-      "artist": "周乘羽 / 卡力老虎",
-      "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
-      "url": "https://music.163.com/#/song?id=3440172364"
-    },
-    {
-      "rank": 9,
+      "rank": 5,
       "id": 3334255093,
       "title": "Why Not ft.卡力老虎&JesseMargiela",
       "artist": "SABER徐天知 / 卡力老虎 / 周乘羽",
       "album": "HUSH",
-      "cover": "https://p1.music.126.net/KVxOjgWnI4HxMKiPNo94KA==/109951172516211467.jpg",
+      "cover": "https://p2.music.126.net/KVxOjgWnI4HxMKiPNo94KA==/109951172516211467.jpg",
       "url": "https://music.163.com/#/song?id=3334255093"
     },
     {
-      "rank": 10,
+      "rank": 6,
+      "id": 3472148206,
+      "title": "差点忘记",
+      "artist": "卡力老虎 / Vansdaddy",
+      "album": "差点忘记",
+      "cover": "https://p2.music.126.net/qOZAacglMNMZKEYccMKU4A==/109951174441580925.jpg",
+      "url": "https://music.163.com/#/song?id=3472148206"
+    },
+    {
+      "rank": 7,
+      "id": 3440172852,
+      "title": "乐色音乐",
+      "artist": "周乘羽 / 卡力老虎",
+      "album": "商业与玩法",
+      "cover": "https://p2.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "url": "https://music.163.com/#/song?id=3440172852"
+    },
+    {
+      "rank": 8,
       "id": 2755061931,
       "title": "古飞爱",
       "artist": "卡力老虎 / 周乘羽 / SABER徐天知",
       "album": "古飞爱",
-      "cover": "https://p1.music.126.net/lEJkaq4PcknwOcxecuy0xQ==/109951172145182642.jpg",
+      "cover": "https://p2.music.126.net/lEJkaq4PcknwOcxecuy0xQ==/109951172145182642.jpg",
       "url": "https://music.163.com/#/song?id=2755061931"
     },
     {
+      "rank": 9,
+      "id": 3440172855,
+      "title": "堆太高",
+      "artist": "周乘羽 / 卡力老虎 / 张方钊 / 河北吴孟达",
+      "album": "商业与玩法",
+      "cover": "https://p2.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "url": "https://music.163.com/#/song?id=3440172855"
+    },
+    {
+      "rank": 10,
+      "id": 3440172364,
+      "title": "球总会进的",
+      "artist": "周乘羽 / 卡力老虎",
+      "album": "商业与玩法",
+      "cover": "https://p2.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "url": "https://music.163.com/#/song?id=3440172364"
+    },
+    {
       "rank": 11,
-      "id": 3473437908,
-      "title": "Stranger Than Heaven",
-      "artist": "Snoop Dogg / Tori Kelly / 藤原聡 / Ado",
-      "album": "Stranger Than Heaven",
-      "cover": "https://p1.music.126.net/mtW5arQi8cRgcd3H-8oRCw==/109951174462521022.jpg",
-      "url": "https://music.163.com/#/song?id=3473437908"
+      "id": 3333973299,
+      "title": "跳跳男",
+      "artist": "周乘羽 / 卡力老虎",
+      "album": "跳跳男",
+      "cover": "https://p2.music.126.net/BnN_rsa80z0pdWuxe8gLgA==/109951172517442452.jpg",
+      "url": "https://music.163.com/#/song?id=3333973299"
     },
     {
       "rank": 12,
-      "id": 3456075578,
-      "title": "Pluggnb: 我的爱人(Ft.Sin4luv)",
-      "artist": "林冰崖LBY / Sin酱",
-      "album": "流行说唱小子的地下风格评鉴指南",
-      "cover": "https://p1.music.126.net/2qKu9lMn6Qr9DszXAQ5zUg==/109951174204545832.jpg",
-      "url": "https://music.163.com/#/song?id=3456075578"
+      "id": 3322097320,
+      "title": "九眼桥之龙",
+      "artist": "亚当魔星 / 周乘羽",
+      "album": "M.C.S.A.",
+      "cover": "https://p2.music.126.net/d7xyxo0Sm8-60SBJBXLSnQ==/109951172346326577.jpg",
+      "url": "https://music.163.com/#/song?id=3322097320"
     },
     {
       "rank": 13,
+      "id": 2690538585,
+      "title": "哥哥的哥哥",
+      "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
+      "album": "幽默与笑话",
+      "cover": "https://p2.music.126.net/A_Wr1zYxHAU9bFt5wL6u6Q==/109951173753553418.jpg",
+      "url": "https://music.163.com/#/song?id=2690538585"
+    },
+    {
+      "rank": 14,
+      "id": 3468674152,
+      "title": "为什么成了敌人[Prod.Flower]",
+      "artist": "柯西Alakazam",
+      "album": "为什么成了敌人",
+      "cover": "https://p2.music.126.net/7McxoDG6puCCP3ePqXhCOg==/109951174391371101.jpg",
+      "url": "https://music.163.com/#/song?id=3468674152"
+    },
+    {
+      "rank": 15,
+      "id": 3445096689,
+      "title": "在干嘛呢宝宝们",
+      "artist": "UDG Records / 周乘羽",
+      "album": "UDG FRESHMAN 2026 SHOW",
+      "cover": "https://p2.music.126.net/yIco-8o-eq6P5CQ7ybIv-Q==/109951174087306724.jpg",
+      "url": "https://music.163.com/#/song?id=3445096689"
+    },
+    {
+      "rank": 16,
       "id": 3440172857,
       "title": "活在阳光下",
       "artist": "周乘羽 / 卡力老虎",
@@ -120,25 +147,7 @@
       "url": "https://music.163.com/#/song?id=3440172857"
     },
     {
-      "rank": 14,
-      "id": 3440172855,
-      "title": "堆太高",
-      "artist": "周乘羽 / 卡力老虎 / 张方钊 / 河北吴孟达",
-      "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
-      "url": "https://music.163.com/#/song?id=3440172855"
-    },
-    {
-      "rank": 15,
-      "id": 3440172366,
-      "title": "我不是爷叔",
-      "artist": "卡力老虎 / 周乘羽 / Vansdaddy",
-      "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
-      "url": "https://music.163.com/#/song?id=3440172366"
-    },
-    {
-      "rank": 16,
+      "rank": 17,
       "id": 3440172361,
       "title": "我真的还想再活500年",
       "artist": "周乘羽 / 卡力老虎",
@@ -147,142 +156,7 @@
       "url": "https://music.163.com/#/song?id=3440172361"
     },
     {
-      "rank": 17,
-      "id": 3333973299,
-      "title": "跳跳男",
-      "artist": "周乘羽 / 卡力老虎",
-      "album": "跳跳男",
-      "cover": "https://p1.music.126.net/BnN_rsa80z0pdWuxe8gLgA==/109951172517442452.jpg",
-      "url": "https://music.163.com/#/song?id=3333973299"
-    },
-    {
       "rank": 18,
-      "id": 2701003207,
-      "title": "爆风星云裂",
-      "artist": "迪诺哥",
-      "album": "事闹大了",
-      "cover": "https://p1.music.126.net/mPz94aplVAwjNqqSn13rXA==/109951170938602322.jpg",
-      "url": "https://music.163.com/#/song?id=2701003207"
-    },
-    {
-      "rank": 19,
-      "id": 2690538585,
-      "title": "哥哥的哥哥",
-      "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
-      "album": "幽默与笑话",
-      "cover": "https://p1.music.126.net/A_Wr1zYxHAU9bFt5wL6u6Q==/109951173753553418.jpg",
-      "url": "https://music.163.com/#/song?id=2690538585"
-    },
-    {
-      "rank": 20,
-      "id": 76904,
-      "title": "烟雾弥漫 (Bonus Track)",
-      "artist": "蛋堡",
-      "album": "收敛水",
-      "cover": "https://p1.music.126.net/YuS3GrLcE7PIi_3s-62ZQA==/109951168001997012.jpg",
-      "url": "https://music.163.com/#/song?id=76904"
-    },
-    {
-      "rank": 21,
-      "id": 469104548,
-      "title": "HUMBLE.",
-      "artist": "Kendrick Lamar",
-      "album": "HUMBLE.",
-      "cover": "https://p1.music.126.net/9bIIwES14NfP9yoFVypxVw==/18560855790342963.jpg",
-      "url": "https://music.163.com/#/song?id=469104548"
-    },
-    {
-      "rank": 22,
-      "id": 401985,
-      "title": "Reach Out To The Truth",
-      "artist": "平田志穂子 / アトラスサウンドチーム",
-      "album": "ネバー・モア-『ペルソナ4』輪廻転生-",
-      "cover": "https://p1.music.126.net/TRpeOT3_Msf0KxPfPKRUrA==/109951170737827107.jpg",
-      "url": "https://music.163.com/#/song?id=401985"
-    },
-    {
-      "rank": 23,
-      "id": 3675919281,
-      "title": "独白",
-      "artist": "单依纯",
-      "album": "独白",
-      "cover": "https://p1.music.126.net/jTLjykNmGO4NqVUaC-i-Eg==/109951174498623279.jpg",
-      "url": "https://music.163.com/#/song?id=3675919281"
-    },
-    {
-      "rank": 24,
-      "id": 3457059994,
-      "title": "Enjoy the trip",
-      "artist": "谢帝 / 艾志恒Asen",
-      "album": "蔡镇鸿",
-      "cover": "https://p1.music.126.net/mp2dipDN2BIQ9_MQ-HUfXg==/109951174220484984.jpg",
-      "url": "https://music.163.com/#/song?id=3457059994"
-    },
-    {
-      "rank": 25,
-      "id": 3456825146,
-      "title": "静水",
-      "artist": "CigarHan",
-      "album": "流水平静之前",
-      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
-      "url": "https://music.163.com/#/song?id=3456825146"
-    },
-    {
-      "rank": 26,
-      "id": 3456818735,
-      "title": "这片土地",
-      "artist": "CigarHan / 至岁",
-      "album": "流水平静之前",
-      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
-      "url": "https://music.163.com/#/song?id=3456818735"
-    },
-    {
-      "rank": 27,
-      "id": 3456816317,
-      "title": "花城",
-      "artist": "CigarHan",
-      "album": "流水平静之前",
-      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
-      "url": "https://music.163.com/#/song?id=3456816317"
-    },
-    {
-      "rank": 28,
-      "id": 3454919966,
-      "title": "在流水平静之前",
-      "artist": "CigarHan",
-      "album": "流水平静之前",
-      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
-      "url": "https://music.163.com/#/song?id=3454919966"
-    },
-    {
-      "rank": 29,
-      "id": 3440172854,
-      "title": "太古飞",
-      "artist": "卡力老虎 / 周乘羽",
-      "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
-      "url": "https://music.163.com/#/song?id=3440172854"
-    },
-    {
-      "rank": 30,
-      "id": 3440172365,
-      "title": "如鲠在喉",
-      "artist": "卡力老虎 / 周乘羽",
-      "album": "商业与玩法",
-      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
-      "url": "https://music.163.com/#/song?id=3440172365"
-    },
-    {
-      "rank": 31,
-      "id": 3319813403,
-      "title": "丢掉工作的丈夫",
-      "artist": "Vansdaddy / 卡力老虎",
-      "album": "都市醉漢",
-      "cover": "https://p1.music.126.net/5an8DUwXGbDb0lWUdTl3ug==/109951172314748758.jpg",
-      "url": "https://music.163.com/#/song?id=3319813403"
-    },
-    {
-      "rank": 32,
       "id": 2728101210,
       "title": "韦东奕",
       "artist": "李文 / 卡力老虎",
@@ -291,16 +165,7 @@
       "url": "https://music.163.com/#/song?id=2728101210"
     },
     {
-      "rank": 33,
-      "id": 2710529895,
-      "title": "[Free] City Pop x Funky Disco Type Beat \"Futurism\"",
-      "artist": "SuperWangBeat",
-      "album": "[Free] City Pop x Funky Disco Type Beat \"Futurism\"",
-      "cover": "https://p1.music.126.net/FrQt2R0YvIvZaOdg8RVjWw==/109951171184057761.jpg",
-      "url": "https://music.163.com/#/song?id=2710529895"
-    },
-    {
-      "rank": 34,
+      "rank": 19,
       "id": 2690540453,
       "title": "你说",
       "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
@@ -309,16 +174,7 @@
       "url": "https://music.163.com/#/song?id=2690540453"
     },
     {
-      "rank": 35,
-      "id": 2690540449,
-      "title": "什么鬼",
-      "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
-      "album": "幽默与笑话",
-      "cover": "https://p1.music.126.net/A_Wr1zYxHAU9bFt5wL6u6Q==/109951173753553418.jpg",
-      "url": "https://music.163.com/#/song?id=2690540449"
-    },
-    {
-      "rank": 36,
+      "rank": 20,
       "id": 2690538587,
       "title": "我有几分像从前",
       "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
@@ -327,7 +183,88 @@
       "url": "https://music.163.com/#/song?id=2690538587"
     },
     {
-      "rank": 37,
+      "rank": 21,
+      "id": 3473437908,
+      "title": "Stranger Than Heaven",
+      "artist": "Snoop Dogg / Tori Kelly / 藤原聡 / Ado",
+      "album": "Stranger Than Heaven",
+      "cover": "https://p1.music.126.net/mtW5arQi8cRgcd3H-8oRCw==/109951174462521022.jpg",
+      "url": "https://music.163.com/#/song?id=3473437908"
+    },
+    {
+      "rank": 22,
+      "id": 3456075578,
+      "title": "Pluggnb: 我的爱人(Ft.Sin4luv)",
+      "artist": "林冰崖LBY / Sin酱",
+      "album": "流行说唱小子的地下风格评鉴指南",
+      "cover": "https://p1.music.126.net/2qKu9lMn6Qr9DszXAQ5zUg==/109951174204545832.jpg",
+      "url": "https://music.163.com/#/song?id=3456075578"
+    },
+    {
+      "rank": 23,
+      "id": 3440172854,
+      "title": "太古飞",
+      "artist": "卡力老虎 / 周乘羽",
+      "album": "商业与玩法",
+      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "url": "https://music.163.com/#/song?id=3440172854"
+    },
+    {
+      "rank": 24,
+      "id": 3440172366,
+      "title": "我不是爷叔",
+      "artist": "卡力老虎 / 周乘羽 / Vansdaddy",
+      "album": "商业与玩法",
+      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "url": "https://music.163.com/#/song?id=3440172366"
+    },
+    {
+      "rank": 25,
+      "id": 3440172362,
+      "title": "高朋满座",
+      "artist": "卡力老虎 / 周乘羽",
+      "album": "商业与玩法",
+      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "url": "https://music.163.com/#/song?id=3440172362"
+    },
+    {
+      "rank": 26,
+      "id": 3319813403,
+      "title": "丢掉工作的丈夫",
+      "artist": "Vansdaddy / 卡力老虎",
+      "album": "都市醉漢",
+      "cover": "https://p1.music.126.net/5an8DUwXGbDb0lWUdTl3ug==/109951172314748758.jpg",
+      "url": "https://music.163.com/#/song?id=3319813403"
+    },
+    {
+      "rank": 27,
+      "id": 2745695273,
+      "title": "冰冷手段",
+      "artist": "UDG Records / 卡力老虎",
+      "album": "UDG FRESHMAN 2025 CYPHER",
+      "cover": "https://p1.music.126.net/1hZhMCW3My0D3aY_co0xmA==/109951172006702433.jpg",
+      "url": "https://music.163.com/#/song?id=2745695273"
+    },
+    {
+      "rank": 28,
+      "id": 2701004457,
+      "title": "扇耳光比赛",
+      "artist": "迪诺哥 / 卡力老虎",
+      "album": "事闹大了",
+      "cover": "https://p1.music.126.net/mPz94aplVAwjNqqSn13rXA==/109951170938602322.jpg",
+      "url": "https://music.163.com/#/song?id=2701004457"
+    },
+    {
+      "rank": 29,
+      "id": 2701003207,
+      "title": "爆风星云裂",
+      "artist": "迪诺哥",
+      "album": "事闹大了",
+      "cover": "https://p1.music.126.net/mPz94aplVAwjNqqSn13rXA==/109951170938602322.jpg",
+      "url": "https://music.163.com/#/song?id=2701003207"
+    },
+    {
+      "rank": 30,
       "id": 2690538586,
       "title": "马斯克",
       "artist": "卡力老虎 / 周乘羽 / 大D(DLyn) / Taisheng Music",
@@ -336,16 +273,16 @@
       "url": "https://music.163.com/#/song?id=2690538586"
     },
     {
-      "rank": 38,
-      "id": 2686896004,
-      "title": "保利中心",
-      "artist": "CashTrippy",
-      "album": "万古",
-      "cover": "https://p1.music.126.net/bnlU1kCImWOvUkRH-ijDHA==/109951170644659962.jpg",
-      "url": "https://music.163.com/#/song?id=2686896004"
+      "rank": 31,
+      "id": 2690538584,
+      "title": "邪恶的难以置信的",
+      "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
+      "album": "幽默与笑话",
+      "cover": "https://p1.music.126.net/A_Wr1zYxHAU9bFt5wL6u6Q==/109951173753553418.jpg",
+      "url": "https://music.163.com/#/song?id=2690538584"
     },
     {
-      "rank": 39,
+      "rank": 32,
       "id": 2642283709,
       "title": "地下的小众的",
       "artist": "卡力老虎 / 周乘羽",
@@ -354,16 +291,151 @@
       "url": "https://music.163.com/#/song?id=2642283709"
     },
     {
+      "rank": 33,
+      "id": 2140381730,
+      "title": "钱多多",
+      "artist": "ksovii / 卡力老虎 / 樊音悦动",
+      "album": "钱多多",
+      "cover": "https://p1.music.126.net/xpGZln6Vr02Xm7GoKLXLuA==/109951169451071153.jpg",
+      "url": "https://music.163.com/#/song?id=2140381730"
+    },
+    {
+      "rank": 34,
+      "id": 2072640087,
+      "title": "purr",
+      "artist": "卡力鲨鱼 / 张方钊 / 卡力老虎 / WASTED CLUB / 卡力蛇",
+      "album": "大牌走在东里路",
+      "cover": "https://p1.music.126.net/LFPTExq-CBoIKpNcn6dlGw==/109951174017872696.jpg",
+      "url": "https://music.163.com/#/song?id=2072640087"
+    },
+    {
+      "rank": 35,
+      "id": 401985,
+      "title": "Reach Out To The Truth",
+      "artist": "平田志穂子 / アトラスサウンドチーム",
+      "album": "ネバー・モア-『ペルソナ4』輪廻転生-",
+      "cover": "https://p1.music.126.net/TRpeOT3_Msf0KxPfPKRUrA==/109951170737827107.jpg",
+      "url": "https://music.163.com/#/song?id=401985"
+    },
+    {
+      "rank": 36,
+      "id": 3675919281,
+      "title": "独白",
+      "artist": "单依纯",
+      "album": "独白",
+      "cover": "https://p1.music.126.net/jTLjykNmGO4NqVUaC-i-Eg==/109951174498623279.jpg",
+      "url": "https://music.163.com/#/song?id=3675919281"
+    },
+    {
+      "rank": 37,
+      "id": 3456825146,
+      "title": "静水",
+      "artist": "CigarHan",
+      "album": "流水平静之前",
+      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
+      "url": "https://music.163.com/#/song?id=3456825146"
+    },
+    {
+      "rank": 38,
+      "id": 3456816317,
+      "title": "花城",
+      "artist": "CigarHan",
+      "album": "流水平静之前",
+      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
+      "url": "https://music.163.com/#/song?id=3456816317"
+    },
+    {
+      "rank": 39,
+      "id": 3454919966,
+      "title": "在流水平静之前",
+      "artist": "CigarHan",
+      "album": "流水平静之前",
+      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
+      "url": "https://music.163.com/#/song?id=3454919966"
+    },
+    {
       "rank": 40,
-      "id": 2164338293,
-      "title": "WHO KNOWS ?",
-      "artist": "toe",
-      "album": "NOW I SEE THE LIGHT",
-      "cover": "https://p1.music.126.net/2fCLtJeu__eF7M8UO3KYcg==/109951169664827426.jpg",
-      "url": "https://music.163.com/#/song?id=2164338293"
+      "id": 3440172365,
+      "title": "如鲠在喉",
+      "artist": "卡力老虎 / 周乘羽",
+      "album": "商业与玩法",
+      "cover": "https://p1.music.126.net/rt6_mInoqx0iqImk9qng2w==/109951173986994634.jpg",
+      "url": "https://music.163.com/#/song?id=3440172365"
     },
     {
       "rank": 41,
+      "id": 3416374394,
+      "title": "Trap Boi",
+      "artist": "陷阱歌手克劳德 / 卡力老虎",
+      "album": "Trap Boi Mixtape",
+      "cover": "https://p1.music.126.net/iF_uT292afmM7hMeaiZF1Q==/109951174225403506.jpg",
+      "url": "https://music.163.com/#/song?id=3416374394"
+    },
+    {
+      "rank": 42,
+      "id": 3360881927,
+      "title": "说和唱",
+      "artist": "azazel / 卡力老虎 / heechoo",
+      "album": "22&Winin",
+      "cover": "https://p1.music.126.net/Y4mNNUpSUP9dCXgVw4nXfQ==/109951172908860300.jpg",
+      "url": "https://music.163.com/#/song?id=3360881927"
+    },
+    {
+      "rank": 43,
+      "id": 2710529895,
+      "title": "[Free] City Pop x Funky Disco Type Beat \"Futurism\"",
+      "artist": "SuperWangBeat",
+      "album": "[Free] City Pop x Funky Disco Type Beat \"Futurism\"",
+      "cover": "https://p1.music.126.net/FrQt2R0YvIvZaOdg8RVjWw==/109951171184057761.jpg",
+      "url": "https://music.163.com/#/song?id=2710529895"
+    },
+    {
+      "rank": 44,
+      "id": 2690540451,
+      "title": "露露柠檬",
+      "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
+      "album": "幽默与笑话",
+      "cover": "https://p1.music.126.net/A_Wr1zYxHAU9bFt5wL6u6Q==/109951173753553418.jpg",
+      "url": "https://music.163.com/#/song?id=2690540451"
+    },
+    {
+      "rank": 45,
+      "id": 2690540450,
+      "title": "高天佐",
+      "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
+      "album": "幽默与笑话",
+      "cover": "https://p1.music.126.net/A_Wr1zYxHAU9bFt5wL6u6Q==/109951173753553418.jpg",
+      "url": "https://music.163.com/#/song?id=2690540450"
+    },
+    {
+      "rank": 46,
+      "id": 2690540449,
+      "title": "什么鬼",
+      "artist": "卡力老虎 / 周乘羽 / Taisheng Music",
+      "album": "幽默与笑话",
+      "cover": "https://p1.music.126.net/A_Wr1zYxHAU9bFt5wL6u6Q==/109951173753553418.jpg",
+      "url": "https://music.163.com/#/song?id=2690540449"
+    },
+    {
+      "rank": 47,
+      "id": 2686896004,
+      "title": "保利中心",
+      "artist": "CashTrippy",
+      "album": "万古",
+      "cover": "https://p1.music.126.net/bnlU1kCImWOvUkRH-ijDHA==/109951170644659962.jpg",
+      "url": "https://music.163.com/#/song?id=2686896004"
+    },
+    {
+      "rank": 48,
+      "id": 2637424753,
+      "title": "中央大街",
+      "artist": "周乘羽",
+      "album": "蓝图4",
+      "cover": "https://p1.music.126.net/8HY5HY_bVsiWWMFxZqLG7Q==/109951170050817922.jpg",
+      "url": "https://music.163.com/#/song?id=2637424753"
+    },
+    {
+      "rank": 49,
       "id": 2163619026,
       "title": "Celebrate",
       "artist": "艾志恒Asen",
@@ -372,7 +444,34 @@
       "url": "https://music.163.com/#/song?id=2163619026"
     },
     {
-      "rank": 42,
+      "rank": 50,
+      "id": 2072643646,
+      "title": "团员介绍",
+      "artist": "张方钊 / 卡力鲨鱼 / Louis 1520 / 卡力老虎 / 河北吴孟达 / 卡力蛇 / WASTED CLUB",
+      "album": "大牌走在东里路",
+      "cover": "https://p1.music.126.net/LFPTExq-CBoIKpNcn6dlGw==/109951174017872696.jpg",
+      "url": "https://music.163.com/#/song?id=2072643646"
+    },
+    {
+      "rank": 51,
+      "id": 2072639648,
+      "title": "看门狗",
+      "artist": "卡力老虎 / WASTED CLUB / 卡力蛇 / 卡力鲨鱼",
+      "album": "大牌走在东里路",
+      "cover": "https://p1.music.126.net/LFPTExq-CBoIKpNcn6dlGw==/109951174017872696.jpg",
+      "url": "https://music.163.com/#/song?id=2072639648"
+    },
+    {
+      "rank": 52,
+      "id": 2072637507,
+      "title": "花瓣儿",
+      "artist": "张方钊 / 河北吴孟达 / 卡力老虎 / WASTED CLUB",
+      "album": "大牌走在东里路",
+      "cover": "https://p1.music.126.net/LFPTExq-CBoIKpNcn6dlGw==/109951174017872696.jpg",
+      "url": "https://music.163.com/#/song?id=2072637507"
+    },
+    {
+      "rank": 53,
       "id": 18969203,
       "title": "Gorgeous",
       "artist": "Kanye West / Kid Cudi / Raekwon",
@@ -381,7 +480,7 @@
       "url": "https://music.163.com/#/song?id=18969203"
     },
     {
-      "rank": 43,
+      "rank": 54,
       "id": 1372184,
       "title": "There Will Be Tears",
       "artist": "Frank Ocean",
@@ -390,16 +489,25 @@
       "url": "https://music.163.com/#/song?id=1372184"
     },
     {
-      "rank": 44,
-      "id": 76894,
-      "title": "烟雾弥漫: 软嘴唇 (Remix)",
+      "rank": 55,
+      "id": 89240,
+      "title": "开不了口",
+      "artist": "甘仕良",
+      "album": "钢琴恋曲101",
+      "cover": "https://p1.music.126.net/STcotoZ4HMJFepMTpXf7-Q==/86861418599924.jpg",
+      "url": "https://music.163.com/#/song?id=89240"
+    },
+    {
+      "rank": 56,
+      "id": 76904,
+      "title": "烟雾弥漫 (Bonus Track)",
       "artist": "蛋堡",
       "album": "收敛水",
       "cover": "https://p1.music.126.net/YuS3GrLcE7PIi_3s-62ZQA==/109951168001997012.jpg",
-      "url": "https://music.163.com/#/song?id=76894"
+      "url": "https://music.163.com/#/song?id=76904"
     },
     {
-      "rank": 45,
+      "rank": 57,
       "id": 65533,
       "title": "红玫瑰",
       "artist": "陈奕迅",
@@ -408,7 +516,7 @@
       "url": "https://music.163.com/#/song?id=65533"
     },
     {
-      "rank": 46,
+      "rank": 58,
       "id": 582003,
       "title": "sky's the limit",
       "artist": "平田志穂子",
@@ -417,7 +525,16 @@
       "url": "https://music.163.com/#/song?id=582003"
     },
     {
-      "rank": 47,
+      "rank": 59,
+      "id": 566254173,
+      "title": "Lucid Dreams",
+      "artist": "Juice WRLD",
+      "album": "Goodbye & Good Riddance",
+      "cover": "https://p1.music.126.net/2a2b7rhNWUclsA2XkIZazw==/109951165476402254.jpg",
+      "url": "https://music.163.com/#/song?id=566254173"
+    },
+    {
+      "rank": 60,
       "id": 551816010,
       "title": "我们",
       "artist": "陈奕迅",
@@ -426,16 +543,7 @@
       "url": "https://music.163.com/#/song?id=551816010"
     },
     {
-      "rank": 48,
-      "id": 5056807,
-      "title": "Blue Danube [Excerpt]",
-      "artist": "Berliner Philharmoniker",
-      "album": "2001: A Space Odyssey - Original Motion Picture Soundtrack",
-      "cover": "https://p1.music.126.net/astLLlhCbU8lXXO1bfceVQ==/1685551325393080.jpg",
-      "url": "https://music.163.com/#/song?id=5056807"
-    },
-    {
-      "rank": 49,
+      "rank": 61,
       "id": 500684082,
       "title": "One of Those Days",
       "artist": "Xeuphoria",
@@ -444,25 +552,7 @@
       "url": "https://music.163.com/#/song?id=500684082"
     },
     {
-      "rank": 50,
-      "id": 492053,
-      "title": "ありがとう",
-      "artist": "大橋卓弥",
-      "album": "Arigatou",
-      "cover": "https://p1.music.126.net/PnIaar9hiCWAWlovq-LRNg==/18166131114948478.jpg",
-      "url": "https://music.163.com/#/song?id=492053"
-    },
-    {
-      "rank": 51,
-      "id": 4909213,
-      "title": "battlecry",
-      "artist": "Nujabes / Shing02",
-      "album": "samurai champloo music record departure",
-      "cover": "https://p1.music.126.net/_BSGBUrL6fHJTa8HmYbo3g==/109951170423365264.jpg",
-      "url": "https://music.163.com/#/song?id=4909213"
-    },
-    {
-      "rank": 52,
+      "rank": 62,
       "id": 480097850,
       "title": "Mask Off (Remix)",
       "artist": "Future / Kendrick Lamar",
@@ -471,16 +561,7 @@
       "url": "https://music.163.com/#/song?id=480097850"
     },
     {
-      "rank": 53,
-      "id": 477992488,
-      "title": "庆",
-      "artist": "大象体操",
-      "album": "工作",
-      "cover": "https://p1.music.126.net/SNhLq6AlD1QcmmuDyosJQw==/109951166868458722.jpg",
-      "url": "https://music.163.com/#/song?id=477992488"
-    },
-    {
-      "rank": 54,
+      "rank": 63,
       "id": 447926068,
       "title": "窑上路",
       "artist": "赵雷",
@@ -489,16 +570,7 @@
       "url": "https://music.163.com/#/song?id=447926068"
     },
     {
-      "rank": 55,
-      "id": 442493804,
-      "title": "走",
-      "artist": "Atta Girl",
-      "album": "Everyone Loves You When You Were Still A Kid",
-      "cover": "https://p1.music.126.net/gwEvSbh3vQLrgG6_nfqx-A==/109951168097363688.jpg",
-      "url": "https://music.163.com/#/song?id=442493804"
-    },
-    {
-      "rank": 56,
+      "rank": 64,
       "id": 436487385,
       "title": "Everyone Is Dressed Up",
       "artist": "American Football",
@@ -507,7 +579,7 @@
       "url": "https://music.163.com/#/song?id=436487385"
     },
     {
-      "rank": 57,
+      "rank": 65,
       "id": 434550139,
       "title": "白",
       "artist": "卧轨的火车（Railway Suicide Train)",
@@ -516,7 +588,7 @@
       "url": "https://music.163.com/#/song?id=434550139"
     },
     {
-      "rank": 58,
+      "rank": 66,
       "id": 4337309,
       "title": "In My Life (Remastered)",
       "artist": "The Beatles",
@@ -525,7 +597,7 @@
       "url": "https://music.163.com/#/song?id=4337309"
     },
     {
-      "rank": 59,
+      "rank": 67,
       "id": 4331327,
       "title": "Revolution",
       "artist": "The Beatles",
@@ -534,16 +606,7 @@
       "url": "https://music.163.com/#/song?id=4331327"
     },
     {
-      "rank": 60,
-      "id": 421563050,
-      "title": "crybaby",
-      "artist": "Lil Peep",
-      "album": "crybaby",
-      "cover": "https://p1.music.126.net/_cpzLoLDpyLLqBEvgg79mg==/109951173352019085.jpg",
-      "url": "https://music.163.com/#/song?id=421563050"
-    },
-    {
-      "rank": 61,
+      "rank": 68,
       "id": 421423205,
       "title": "big city blues",
       "artist": "Lil Peep / Cold Hart",
@@ -552,7 +615,7 @@
       "url": "https://music.163.com/#/song?id=421423205"
     },
     {
-      "rank": 62,
+      "rank": 69,
       "id": 419596181,
       "title": "波兰首都是上海",
       "artist": "yourboyfriendsucks!",
@@ -561,7 +624,7 @@
       "url": "https://music.163.com/#/song?id=419596181"
     },
     {
-      "rank": 63,
+      "rank": 70,
       "id": 3955689,
       "title": "If",
       "artist": "Bread",
@@ -570,337 +633,274 @@
       "url": "https://music.163.com/#/song?id=3955689"
     },
     {
-      "rank": 64,
+      "rank": 71,
       "id": 384686,
       "title": "我们的灵魂乐",
       "artist": "透明杂志",
       "album": "我們的靈魂樂",
-      "cover": "https://p2.music.126.net/oeYqoSy4jqRx5xAAT3sC2A==/50577534892965.jpg",
+      "cover": "https://p1.music.126.net/oeYqoSy4jqRx5xAAT3sC2A==/50577534892965.jpg",
       "url": "https://music.163.com/#/song?id=384686"
     },
     {
-      "rank": 65,
+      "rank": 72,
       "id": 35678541,
       "title": "不是人人都能穿十号球衣",
       "artist": "Chinese Football",
       "album": "Chinese Football",
-      "cover": "https://p2.music.126.net/hli6pZxDxF8kqZNFo6PD8g==/109951162816816861.jpg",
+      "cover": "https://p1.music.126.net/hli6pZxDxF8kqZNFo6PD8g==/109951162816816861.jpg",
       "url": "https://music.163.com/#/song?id=35678541"
     },
     {
-      "rank": 66,
+      "rank": 73,
       "id": 348121,
       "title": "Idle",
       "artist": "刺猬",
       "album": "Happy Idle Kid",
-      "cover": "https://p2.music.126.net/W4PXyLCMQwHnD6H3TvMSUw==/109951172946010749.jpg",
+      "cover": "https://p1.music.126.net/W4PXyLCMQwHnD6H3TvMSUw==/109951172946010749.jpg",
       "url": "https://music.163.com/#/song?id=348121"
     },
     {
-      "rank": 67,
+      "rank": 74,
+      "id": 3474527660,
+      "title": "石头城",
+      "artist": "迪诺哥",
+      "album": "我是凡凡呀",
+      "cover": "https://p1.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
+      "url": "https://music.163.com/#/song?id=3474527660"
+    },
+    {
+      "rank": 75,
       "id": 3474527659,
       "title": "卓威 600",
       "artist": "迪诺哥",
       "album": "我是凡凡呀",
-      "cover": "https://p2.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
+      "cover": "https://p1.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
       "url": "https://music.163.com/#/song?id=3474527659"
     },
     {
-      "rank": 68,
-      "id": 3474527658,
-      "title": "梭梭子",
+      "rank": 76,
+      "id": 3474527657,
+      "title": "空中巴士",
       "artist": "迪诺哥",
       "album": "我是凡凡呀",
-      "cover": "https://p2.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
-      "url": "https://music.163.com/#/song?id=3474527658"
+      "cover": "https://p1.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
+      "url": "https://music.163.com/#/song?id=3474527657"
     },
     {
-      "rank": 69,
+      "rank": 77,
       "id": 3474526744,
       "title": "天才少年",
       "artist": "迪诺哥",
       "album": "我是凡凡呀",
-      "cover": "https://p2.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
+      "cover": "https://p1.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
       "url": "https://music.163.com/#/song?id=3474526744"
     },
     {
-      "rank": 70,
+      "rank": 78,
       "id": 3474526743,
       "title": "朴宰凡",
       "artist": "迪诺哥",
       "album": "我是凡凡呀",
-      "cover": "https://p2.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
+      "cover": "https://p1.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
       "url": "https://music.163.com/#/song?id=3474526743"
     },
     {
-      "rank": 71,
+      "rank": 79,
       "id": 3474526738,
       "title": "回家",
       "artist": "迪诺哥",
       "album": "我是凡凡呀",
-      "cover": "https://p2.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
+      "cover": "https://p1.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
       "url": "https://music.163.com/#/song?id=3474526738"
     },
     {
-      "rank": 72,
+      "rank": 80,
       "id": 347230,
       "title": "海阔天空",
       "artist": "Beyond",
       "album": "海阔天空",
-      "cover": "https://p2.music.126.net/iAwVf8ag_45csIUuh1wSZg==/109951168912558470.jpg",
+      "cover": "https://p1.music.126.net/iAwVf8ag_45csIUuh1wSZg==/109951168912558470.jpg",
       "url": "https://music.163.com/#/song?id=347230"
     },
     {
-      "rank": 73,
+      "rank": 81,
       "id": 3469886082,
       "title": "12000KM",
       "artist": "功夫胖KUNGFU-PEN",
       "album": "12000KM",
-      "cover": "https://p2.music.126.net/Ujnodrd8cUhe8xf8ghjpKQ==/109951174409986211.jpg",
+      "cover": "https://p1.music.126.net/Ujnodrd8cUhe8xf8ghjpKQ==/109951174409986211.jpg",
       "url": "https://music.163.com/#/song?id=3469886082"
     },
     {
-      "rank": 74,
+      "rank": 82,
+      "id": 3466543711,
+      "title": "There Is Only Us",
+      "artist": "Favored Nations",
+      "album": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "cover": "https://p1.music.126.net/B7jPvIlkJtLtAR0OWr4AeA==/109951174359721312.jpg",
+      "url": "https://music.163.com/#/song?id=3466543711"
+    },
+    {
+      "rank": 83,
+      "id": 3464238894,
+      "title": "来去匆匆 (feat. Mengzi)",
+      "artist": "刀脚 / Mengzi",
+      "album": "赤脚物语",
+      "cover": "https://p1.music.126.net/0-l0Chjpt0D_mFppJEc5MQ==/109951174326612215.jpg",
+      "url": "https://music.163.com/#/song?id=3464238894"
+    },
+    {
+      "rank": 84,
+      "id": 3463681384,
+      "title": "奶蛙大笑",
+      "artist": "柯西Alakazam / Kyture",
+      "album": "奶蛙大笑",
+      "cover": "https://p1.music.126.net/-053uxrzV6NiGLXyvvcCFg==/109951174317443315.jpg",
+      "url": "https://music.163.com/#/song?id=3463681384"
+    },
+    {
+      "rank": 85,
       "id": 3456822135,
       "title": "普照",
       "artist": "CigarHan / 二流",
       "album": "流水平静之前",
-      "cover": "https://p2.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
+      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
       "url": "https://music.163.com/#/song?id=3456822135"
     },
     {
-      "rank": 75,
+      "rank": 86,
+      "id": 3456818735,
+      "title": "这片土地",
+      "artist": "CigarHan / 至岁",
+      "album": "流水平静之前",
+      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
+      "url": "https://music.163.com/#/song?id=3456818735"
+    },
+    {
+      "rank": 87,
       "id": 3456818034,
       "title": "酒",
       "artist": "CigarHan",
       "album": "流水平静之前",
-      "cover": "https://p2.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
+      "cover": "https://p1.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
       "url": "https://music.163.com/#/song?id=3456818034"
     },
     {
-      "rank": 76,
-      "id": 3456676436,
-      "title": "罗马议事会(THE FORUM OF ROME)",
-      "artist": "皇昶枢（MULA SAKEE）",
-      "album": "罗马仪事院（The Forum Of ROME）",
-      "cover": "https://p2.music.126.net/_58kOd-o06DtQmO2TSpMmQ==/109951174215305236.jpg",
-      "url": "https://music.163.com/#/song?id=3456676436"
-    },
-    {
-      "rank": 77,
+      "rank": 88,
       "id": 3451530455,
       "title": "双",
       "artist": "连麻Swimming",
       "album": "斩鸭线",
-      "cover": "https://p2.music.126.net/Eafh2qRUgw2IXXOVD4B9LQ==/109951174139932904.jpg",
+      "cover": "https://p1.music.126.net/Eafh2qRUgw2IXXOVD4B9LQ==/109951174139932904.jpg",
       "url": "https://music.163.com/#/song?id=3451530455"
     },
     {
-      "rank": 78,
+      "rank": 89,
       "id": 3448039922,
       "title": "茉茉",
       "artist": "Nzwin 黄跃成",
       "album": "茉茉",
-      "cover": "https://p2.music.126.net/x9H0NVxO5ha9wWCOvW1-eQ==/109951174106566868.jpg",
+      "cover": "https://p1.music.126.net/x9H0NVxO5ha9wWCOvW1-eQ==/109951174106566868.jpg",
       "url": "https://music.163.com/#/song?id=3448039922"
     },
     {
-      "rank": 79,
-      "id": 3445886603,
-      "title": "动漫星城",
-      "artist": "想想XiangXiang",
-      "album": "有得吃就不错了",
-      "cover": "https://p2.music.126.net/GnlHuku7llaf_T12Ka8c7g==/109951174082013271.jpg",
-      "url": "https://music.163.com/#/song?id=3445886603"
+      "rank": 90,
+      "id": 3445488171,
+      "title": "MEANT TO BE",
+      "artist": "Tiffany Day / Glaive",
+      "album": "MEANT TO BE",
+      "cover": "https://p1.music.126.net/sdUgWwql-qv9ed5RbiUTNg==/109951174076103947.jpg",
+      "url": "https://music.163.com/#/song?id=3445488171"
     },
     {
-      "rank": 80,
+      "rank": 91,
       "id": 3445099132,
       "title": "新手在学, 老手在笑",
       "artist": "UDG Records / 春",
       "album": "UDG FRESHMAN 2026 SHOW",
-      "cover": "https://p2.music.126.net/yIco-8o-eq6P5CQ7ybIv-Q==/109951174087306724.jpg",
+      "cover": "https://p1.music.126.net/yIco-8o-eq6P5CQ7ybIv-Q==/109951174087306724.jpg",
       "url": "https://music.163.com/#/song?id=3445099132"
     },
     {
-      "rank": 81,
+      "rank": 92,
       "id": 3436814032,
       "title": "若即若离",
       "artist": "张方钊",
       "album": "蛋专",
-      "cover": "https://p2.music.126.net/zHRzldNmi5I8_2O9m1wBPw==/109951173951926165.jpg",
+      "cover": "https://p1.music.126.net/zHRzldNmi5I8_2O9m1wBPw==/109951173951926165.jpg",
       "url": "https://music.163.com/#/song?id=3436814032"
     },
     {
-      "rank": 82,
+      "rank": 93,
       "id": 3432847039,
       "title": "这对我是种折磨 ，我们不在一起",
       "artist": "柯西Alakazam / Kyture",
       "album": "这对我是种折磨，我们不在一起",
-      "cover": "https://p2.music.126.net/qQjJ9nUakEh8bC8KZHLkTA==/109951173899875437.jpg",
+      "cover": "https://p1.music.126.net/qQjJ9nUakEh8bC8KZHLkTA==/109951173899875437.jpg",
       "url": "https://music.163.com/#/song?id=3432847039"
     },
     {
-      "rank": 83,
-      "id": 3417855760,
-      "title": "SWEET SOUR",
-      "artist": "KiiiKiii",
-      "album": "WhyKiiiKiii",
-      "cover": "https://p2.music.126.net/WkoRkzt-5-E6g4W1gqN7ZQ==/109951173711211073.jpg",
-      "url": "https://music.163.com/#/song?id=3417855760"
+      "rank": 94,
+      "id": 3416789384,
+      "title": "对不起有用还要法律做什么",
+      "artist": "Chalky Wong / 卡力老虎",
+      "album": "BALDNESS",
+      "cover": "https://p1.music.126.net/Ta8-Unle3sQKOj0YyOn62g==/109951173699155483.jpg",
+      "url": "https://music.163.com/#/song?id=3416789384"
     },
     {
-      "rank": 84,
+      "rank": 95,
       "id": 3416788739,
       "title": "中国第一 (Extended)",
       "artist": "Chalky Wong",
       "album": "BALDNESS",
-      "cover": "https://p2.music.126.net/Ta8-Unle3sQKOj0YyOn62g==/109951173699155483.jpg",
+      "cover": "https://p1.music.126.net/Ta8-Unle3sQKOj0YyOn62g==/109951173699155483.jpg",
       "url": "https://music.163.com/#/song?id=3416788739"
     },
     {
-      "rank": 85,
+      "rank": 96,
       "id": 3416375255,
       "title": "Trap Boi",
       "artist": "陷阱歌手克劳德 / 周乘羽",
       "album": "Trap Boi Mixtape",
-      "cover": "https://p2.music.126.net/iF_uT292afmM7hMeaiZF1Q==/109951174225403506.jpg",
+      "cover": "https://p1.music.126.net/iF_uT292afmM7hMeaiZF1Q==/109951174225403506.jpg",
       "url": "https://music.163.com/#/song?id=3416375255"
     },
     {
-      "rank": 86,
-      "id": 3409913779,
-      "title": "I Wanna Go To China",
-      "artist": "Joost / Chalky Wong",
-      "album": "Dutch Hardcore",
-      "cover": "https://p2.music.126.net/mnsAhFl4HoTQYYFrjeVRnw==/109951173618597949.jpg",
-      "url": "https://music.163.com/#/song?id=3409913779"
-    },
-    {
-      "rank": 87,
+      "rank": 97,
       "id": 3406957520,
       "title": "The Final Trial (feat. Dan Marsala from Story Of The Year)",
       "artist": "闪星TwinkleStar / Dan Marsala",
       "album": "情绪中国 III",
-      "cover": "https://p2.music.126.net/ZeTb7iQZtQVlZJe90TMabw==/109951173564370206.jpg",
+      "cover": "https://p1.music.126.net/ZeTb7iQZtQVlZJe90TMabw==/109951173564370206.jpg",
       "url": "https://music.163.com/#/song?id=3406957520"
     },
     {
-      "rank": 88,
+      "rank": 98,
       "id": 3394402406,
       "title": "不解释",
       "artist": "ksovii / 卡力老虎 / 邢翰维",
       "album": "去哪儿？",
-      "cover": "https://p2.music.126.net/o3cqt34NFfy6yWFl3Y0Q_g==/109951173397788090.jpg",
+      "cover": "https://p1.music.126.net/o3cqt34NFfy6yWFl3Y0Q_g==/109951173397788090.jpg",
       "url": "https://music.163.com/#/song?id=3394402406"
     },
     {
-      "rank": 89,
+      "rank": 99,
       "id": 3387090608,
       "title": "龙凤呈祥",
       "artist": "春 / kill bad feelings",
       "album": "娘子",
-      "cover": "https://p2.music.126.net/o9dT5xC6a-TmMALv5hZ_Fw==/109951173291012506.jpg",
+      "cover": "https://p1.music.126.net/o9dT5xC6a-TmMALv5hZ_Fw==/109951173291012506.jpg",
       "url": "https://music.163.com/#/song?id=3387090608"
     },
     {
-      "rank": 90,
+      "rank": 100,
       "id": 3386453712,
       "title": "百达斐丽 Hello Kitty",
       "artist": "mac ova seas",
       "album": "Rebuild",
-      "cover": "https://p2.music.126.net/7OPRoqlntrxzaTw2oXeloA==/109951173283851286.jpg",
+      "cover": "https://p1.music.126.net/7OPRoqlntrxzaTw2oXeloA==/109951173283851286.jpg",
       "url": "https://music.163.com/#/song?id=3386453712"
-    },
-    {
-      "rank": 91,
-      "id": 3383995402,
-      "title": "别迷失在情绪里",
-      "artist": "扬布拉德",
-      "album": "迷失在情绪里",
-      "cover": "https://p2.music.126.net/GYrDflEI3TggE8jmgvGiig==/109951173248951522.jpg",
-      "url": "https://music.163.com/#/song?id=3383995402"
-    },
-    {
-      "rank": 92,
-      "id": 3383144746,
-      "title": "让我飞吧",
-      "artist": "劣",
-      "album": "垃圾场",
-      "cover": "https://p2.music.126.net/wdUpqFxXO1Dl2g3ej0Q5pg==/109951173238659255.jpg",
-      "url": "https://music.163.com/#/song?id=3383144746"
-    },
-    {
-      "rank": 93,
-      "id": 3381783033,
-      "title": "撞大运Freestyle",
-      "artist": "九莲",
-      "album": "面子",
-      "cover": "https://p2.music.126.net/QnwEHiJEk_Rbhd2hQN6jXw==/109951173217649799.jpg",
-      "url": "https://music.163.com/#/song?id=3381783033"
-    },
-    {
-      "rank": 94,
-      "id": 3373690678,
-      "title": "反光",
-      "artist": "CigarHan / 备乾",
-      "album": "流水平静之前",
-      "cover": "https://p2.music.126.net/a7KUXU7kZLf9V3Y4IyEQtw==/109951174214797077.jpg",
-      "url": "https://music.163.com/#/song?id=3373690678"
-    },
-    {
-      "rank": 95,
-      "id": 3367656077,
-      "title": "I Made It",
-      "artist": "布瑞吉Bridge",
-      "album": "77%",
-      "cover": "https://p2.music.126.net/pTvvZU0m6YeUyMyiR1nkYA==/109951173013221241.jpg",
-      "url": "https://music.163.com/#/song?id=3367656077"
-    },
-    {
-      "rank": 96,
-      "id": 3365859927,
-      "title": "STORM II",
-      "artist": "GENER8ION / Yung Lean",
-      "album": "STORM",
-      "cover": "https://p2.music.126.net/Lt6JURA1iS_3GTJ03ZKRWg==/109951172982068932.jpg",
-      "url": "https://music.163.com/#/song?id=3365859927"
-    },
-    {
-      "rank": 97,
-      "id": 3365300266,
-      "title": "企鹅的暑假 （Spy in the Huddle）",
-      "artist": "WaytheDinoScream",
-      "album": "校园里有长颈龙的日子",
-      "cover": "https://p2.music.126.net/C1oCgW0gkAcjcjH58Ht8lg==/109951172974182337.jpg",
-      "url": "https://music.163.com/#/song?id=3365300266"
-    },
-    {
-      "rank": 98,
-      "id": 3360881927,
-      "title": "说和唱",
-      "artist": "azazel / 卡力老虎 / heechoo",
-      "album": "22&Winin",
-      "cover": "https://p2.music.126.net/Y4mNNUpSUP9dCXgVw4nXfQ==/109951172908860300.jpg",
-      "url": "https://music.163.com/#/song?id=3360881927"
-    },
-    {
-      "rank": 99,
-      "id": 3360104895,
-      "title": "未成年坏学得快",
-      "artist": "河北吴孟达",
-      "album": "气质流氓",
-      "cover": "https://p2.music.126.net/7Zz98Jhd4pISE-gzJmetgA==/109951172899880970.jpg",
-      "url": "https://music.163.com/#/song?id=3360104895"
-    },
-    {
-      "rank": 100,
-      "id": 3334254207,
-      "title": "总有一天",
-      "artist": "SABER徐天知",
-      "album": "HUSH",
-      "cover": "https://p2.music.126.net/KVxOjgWnI4HxMKiPNo94KA==/109951172516211467.jpg",
-      "url": "https://music.163.com/#/song?id=3334254207"
     }
   ],
   "all": [
@@ -910,7 +910,7 @@
       "title": "工厂",
       "artist": "张方钊",
       "album": "钱专",
-      "cover": "https://p2.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
+      "cover": "https://p1.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
       "url": "https://music.163.com/#/song?id=2153825358"
     },
     {
@@ -919,7 +919,7 @@
       "title": "Viva La Vida",
       "artist": "Coldplay",
       "album": "Viva La Vida or Death and All His Friends",
-      "cover": "https://p2.music.126.net/Wr13D68yaaknFmxTD5xnoQ==/18569651881855121.jpg",
+      "cover": "https://p1.music.126.net/Wr13D68yaaknFmxTD5xnoQ==/18569651881855121.jpg",
       "url": "https://music.163.com/#/song?id=3986017"
     },
     {
@@ -928,7 +928,7 @@
       "title": "Hey KONG",
       "artist": "KEY.L刘聪 / c0de731",
       "album": "街区故事",
-      "cover": "https://p2.music.126.net/4pb6Z041lTpUjTs3tE8bOA==/109951167893582411.jpg",
+      "cover": "https://p1.music.126.net/4pb6Z041lTpUjTs3tE8bOA==/109951167893582411.jpg",
       "url": "https://music.163.com/#/song?id=1383954630"
     },
     {
@@ -937,7 +937,7 @@
       "title": "CAN'T STOP THE FEELING! (Original Song from DreamWorks Animation's \"TROLLS\")",
       "artist": "Justin Timberlake",
       "album": "CAN'T STOP THE FEELING! (Original Song from DreamWorks Animation's \"TROLLS\")",
-      "cover": "https://p2.music.126.net/nz44PCN92kHen79NfpD4Qw==/109951166429005442.jpg",
+      "cover": "https://p1.music.126.net/nz44PCN92kHen79NfpD4Qw==/109951166429005442.jpg",
       "url": "https://music.163.com/#/song?id=411921855"
     },
     {
@@ -946,7 +946,7 @@
       "title": "枝江",
       "artist": "九重临 / 小心台階",
       "album": "枝江",
-      "cover": "https://p2.music.126.net/J2B077AzrBLDlgqEfzUtsw==/109951165941396112.jpg",
+      "cover": "https://p1.music.126.net/J2B077AzrBLDlgqEfzUtsw==/109951165941396112.jpg",
       "url": "https://music.163.com/#/song?id=1841788961"
     },
     {
@@ -955,7 +955,7 @@
       "title": "江湖流",
       "artist": "C-BLOCK / GAI周延",
       "album": "以下范上",
-      "cover": "https://p2.music.126.net/JmeLbT0Z3dkRGoP-G3Xh1w==/18604836255326600.jpg",
+      "cover": "https://p1.music.126.net/JmeLbT0Z3dkRGoP-G3Xh1w==/18604836255326600.jpg",
       "url": "https://music.163.com/#/song?id=454966913"
     },
     {
@@ -964,7 +964,7 @@
       "title": "Lighters",
       "artist": "Eminem / Royce Da 5'9\" / Bruno Mars",
       "album": "Marshall Carter",
-      "cover": "https://p2.music.126.net/-sQSXSdVBY8hzdMZIYy_GA==/923589767375089.jpg",
+      "cover": "https://p1.music.126.net/-sQSXSdVBY8hzdMZIYy_GA==/923589767375089.jpg",
       "url": "https://music.163.com/#/song?id=1297483"
     },
     {
@@ -973,7 +973,7 @@
       "title": "DAY1",
       "artist": "艾志恒Asen",
       "album": "DAY1",
-      "cover": "https://p2.music.126.net/3aBXGrdY0P4dJMbzpCbICg==/109951165439123871.jpg",
+      "cover": "https://p1.music.126.net/3aBXGrdY0P4dJMbzpCbICg==/109951165439123871.jpg",
       "url": "https://music.163.com/#/song?id=1492864083"
     },
     {
@@ -982,26 +982,26 @@
       "title": "Godzilla",
       "artist": "Eminem / Juice WRLD",
       "album": "Music To Be Murdered By",
-      "cover": "https://p2.music.126.net/zLaWWQli3d2QHPZv_WmXXQ==/109951164631011649.jpg",
+      "cover": "https://p1.music.126.net/zLaWWQli3d2QHPZv_WmXXQ==/109951164631011649.jpg",
       "url": "https://music.163.com/#/song?id=1417093533"
     },
     {
       "rank": 10,
-      "id": 518725853,
-      "title": "篝火旁",
-      "artist": "吕大叶 / 马子林 / 陈觅Lynne",
-      "album": "313",
-      "cover": "https://p2.music.126.net/sN5dTpmeJO1DhxIj1ogMLg==/109951163416453597.jpg",
-      "url": "https://music.163.com/#/song?id=518725853"
-    },
-    {
-      "rank": 11,
       "id": 3334255093,
       "title": "Why Not ft.卡力老虎&JesseMargiela",
       "artist": "SABER徐天知 / 卡力老虎 / 周乘羽",
       "album": "HUSH",
-      "cover": "https://p2.music.126.net/KVxOjgWnI4HxMKiPNo94KA==/109951172516211467.jpg",
+      "cover": "https://p1.music.126.net/KVxOjgWnI4HxMKiPNo94KA==/109951172516211467.jpg",
       "url": "https://music.163.com/#/song?id=3334255093"
+    },
+    {
+      "rank": 11,
+      "id": 518725853,
+      "title": "篝火旁",
+      "artist": "吕大叶 / 马子林 / 陈觅Lynne",
+      "album": "313",
+      "cover": "https://p1.music.126.net/sN5dTpmeJO1DhxIj1ogMLg==/109951163416453597.jpg",
+      "url": "https://music.163.com/#/song?id=518725853"
     },
     {
       "rank": 12,
@@ -1009,7 +1009,7 @@
       "title": "阿司匹林",
       "artist": "王以太",
       "album": "演.说.家",
-      "cover": "https://p2.music.126.net/oiKUza9l47MBECzyrOYbBg==/109951169775167207.jpg",
+      "cover": "https://p1.music.126.net/oiKUza9l47MBECzyrOYbBg==/109951169775167207.jpg",
       "url": "https://music.163.com/#/song?id=1396141677"
     },
     {
@@ -1018,7 +1018,7 @@
       "title": "I saw you smile today. I almost forgot you faded away",
       "artist": "Xeuphoria",
       "album": "Xeuphoria",
-      "cover": "https://p2.music.126.net/3_nlHxkDZ3274_XXtTYtsw==/109951170547828247.jpg",
+      "cover": "https://p1.music.126.net/3_nlHxkDZ3274_XXtTYtsw==/109951170547828247.jpg",
       "url": "https://music.163.com/#/song?id=405377983"
     },
     {
@@ -1027,7 +1027,7 @@
       "title": "Butterflies",
       "artist": "艾志恒Asen / Maikon Flocka Flame",
       "album": "Small Town Kid",
-      "cover": "https://p2.music.126.net/Vm34iFy0wr9ZCdTLc83pag==/109951164865285593.jpg",
+      "cover": "https://p1.music.126.net/Vm34iFy0wr9ZCdTLc83pag==/109951164865285593.jpg",
       "url": "https://music.163.com/#/song?id=1437030961"
     },
     {
@@ -1036,7 +1036,7 @@
       "title": "我想part2",
       "artist": "法老 / 杨秋儒",
       "album": "生于未来",
-      "cover": "https://p2.music.126.net/wTO7xsKa9YbeZGtgMzDZGw==/109951163807651102.jpg",
+      "cover": "https://p1.music.126.net/wTO7xsKa9YbeZGtgMzDZGw==/109951163807651102.jpg",
       "url": "https://music.163.com/#/song?id=1336856498"
     },
     {
@@ -1045,7 +1045,7 @@
       "title": "长河",
       "artist": "盛宇D-SHINE / GAI周延 / 布瑞吉Bridge",
       "album": "长河",
-      "cover": "https://p2.music.126.net/7OCSKa9v31WR2BUdnl6SFA==/109951163171551262.jpg",
+      "cover": "https://p1.music.126.net/7OCSKa9v31WR2BUdnl6SFA==/109951163171551262.jpg",
       "url": "https://music.163.com/#/song?id=542906780"
     },
     {
@@ -1054,7 +1054,7 @@
       "title": "Five Hundred Miles",
       "artist": "Justin Timberlake / Carey Mulligan / Stark Sands",
       "album": "Inside Llewyn Davis: Original Soundtrack Recording",
-      "cover": "https://p2.music.126.net/4BTe96FPQ_kW1pmNnlNvHg==/2536573326765583.jpg",
+      "cover": "https://p1.music.126.net/4BTe96FPQ_kW1pmNnlNvHg==/2536573326765583.jpg",
       "url": "https://music.163.com/#/song?id=27759600"
     },
     {
@@ -1063,7 +1063,7 @@
       "title": "阿姆斯特丹",
       "artist": "马思唯 / KnowKnow / Higher Brothers",
       "album": "黑马王子",
-      "cover": "https://p2.music.126.net/G3CaguyN68IKKDrFuNeCQA==/109951170289918247.jpg",
+      "cover": "https://p1.music.126.net/G3CaguyN68IKKDrFuNeCQA==/109951170289918247.jpg",
       "url": "https://music.163.com/#/song?id=1426022019"
     },
     {
@@ -1072,7 +1072,7 @@
       "title": "威远故事",
       "artist": "GAI周延",
       "album": "杜康",
-      "cover": "https://p2.music.126.net/hHP5K6ZpjT4xqUE696QVzQ==/109951167516129418.jpg",
+      "cover": "https://p1.music.126.net/hHP5K6ZpjT4xqUE696QVzQ==/109951167516129418.jpg",
       "url": "https://music.163.com/#/song?id=1928162447"
     },
     {
@@ -1081,7 +1081,7 @@
       "title": "在雨后醒来",
       "artist": "艾志恒Asen",
       "album": "在雨后醒来",
-      "cover": "https://p2.music.126.net/niUkuo5bIZ3AbJ-BAYF3CQ==/109951172135987504.jpg",
+      "cover": "https://p1.music.126.net/niUkuo5bIZ3AbJ-BAYF3CQ==/109951172135987504.jpg",
       "url": "https://music.163.com/#/song?id=2754175477"
     },
     {
@@ -1090,7 +1090,7 @@
       "title": "空城计",
       "artist": "GAI周延 / Gosh Music",
       "album": "空城计",
-      "cover": "https://p2.music.126.net/FsYpwni1WWfDHOv-PRDW1w==/109951162910489580.jpg",
+      "cover": "https://p1.music.126.net/FsYpwni1WWfDHOv-PRDW1w==/109951162910489580.jpg",
       "url": "https://music.163.com/#/song?id=474099732"
     },
     {
@@ -1099,7 +1099,7 @@
       "title": "Love The Way You Lie",
       "artist": "Eminem / Rihanna",
       "album": "Life After Recovery",
-      "cover": "https://p2.music.126.net/SZ9qKspzceo1XrvxUi5mSw==/831230790642200.jpg",
+      "cover": "https://p1.music.126.net/SZ9qKspzceo1XrvxUi5mSw==/831230790642200.jpg",
       "url": "https://music.163.com/#/song?id=1297841"
     },
     {
@@ -1108,7 +1108,7 @@
       "title": "Lose Yourself",
       "artist": "Eminem",
       "album": "8 Mile",
-      "cover": "https://p2.music.126.net/e97RIgPdyoJdQQS6Waw0VQ==/109951173366641451.jpg",
+      "cover": "https://p1.music.126.net/e97RIgPdyoJdQQS6Waw0VQ==/109951173366641451.jpg",
       "url": "https://music.163.com/#/song?id=5052317"
     },
     {
@@ -1117,7 +1117,7 @@
       "title": "Beneath the Mask",
       "artist": "Lyn / アトラスサウンドチーム",
       "album": "『ペルソナ5』オリジナル・サウンドトラック",
-      "cover": "https://p2.music.126.net/8wU04SbAiWWT1pnHqY1P6g==/109951172761320416.jpg",
+      "cover": "https://p1.music.126.net/8wU04SbAiWWT1pnHqY1P6g==/109951172761320416.jpg",
       "url": "https://music.163.com/#/song?id=454224842"
     },
     {
@@ -1126,7 +1126,7 @@
       "title": "投名状 The Oath",
       "artist": "GAI周延 / 盛宇D-SHINE / RANZER叶润泽",
       "album": "投名状 The Oath",
-      "cover": "https://p2.music.126.net/CNIzQmPn8Bt51Y6yINnxtw==/109951164239221668.jpg",
+      "cover": "https://p1.music.126.net/CNIzQmPn8Bt51Y6yINnxtw==/109951164239221668.jpg",
       "url": "https://music.163.com/#/song?id=1380123262"
     },
     {
@@ -1135,7 +1135,7 @@
       "title": "贝贝",
       "artist": "白金",
       "album": "战•歌",
-      "cover": "https://p2.music.126.net/CD8WzNw_aWcYvOvBfK2hkg==/6005532511230717.jpg",
+      "cover": "https://p1.music.126.net/CD8WzNw_aWcYvOvBfK2hkg==/6005532511230717.jpg",
       "url": "https://music.163.com/#/song?id=28469048"
     },
     {
@@ -1144,7 +1144,7 @@
       "title": "Where Is the Love",
       "artist": "Josh Vietti",
       "album": "Best of Both Worlds",
-      "cover": "https://p2.music.126.net/bb7eS7joI4OkapXgN1_tfw==/109951171401582571.jpg",
+      "cover": "https://p1.music.126.net/bb7eS7joI4OkapXgN1_tfw==/109951171401582571.jpg",
       "url": "https://music.163.com/#/song?id=28828076"
     },
     {
@@ -1153,7 +1153,7 @@
       "title": "时间列车",
       "artist": "张方钊 / 功夫胖KUNGFU-PEN / Newyounggo",
       "album": "钱专",
-      "cover": "https://p2.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
+      "cover": "https://p1.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
       "url": "https://music.163.com/#/song?id=2738036501"
     },
     {
@@ -1162,7 +1162,7 @@
       "title": "豆瓣酱",
       "artist": "马思唯",
       "album": "豆瓣酱",
-      "cover": "https://p2.music.126.net/4YD5Un6HNEnjmikFY_UOnw==/109951170289905837.jpg",
+      "cover": "https://p1.music.126.net/4YD5Un6HNEnjmikFY_UOnw==/109951170289905837.jpg",
       "url": "https://music.163.com/#/song?id=1814769698"
     },
     {
@@ -1171,7 +1171,7 @@
       "title": "孤独症",
       "artist": "C-BLOCK",
       "album": "孤独症",
-      "cover": "https://p2.music.126.net/7NlpbGhJUs17b6KDV6yYZg==/18350849068112247.jpg",
+      "cover": "https://p1.music.126.net/7NlpbGhJUs17b6KDV6yYZg==/18350849068112247.jpg",
       "url": "https://music.163.com/#/song?id=410161452"
     },
     {
@@ -1180,7 +1180,7 @@
       "title": "杀死那个石家庄人",
       "artist": "万能青年旅店",
       "album": "万能青年旅店 同名专辑",
-      "cover": "https://p2.music.126.net/W1kczDCB4-r-uNAznD1ljg==/108851651165850.jpg",
+      "cover": "https://p1.music.126.net/W1kczDCB4-r-uNAznD1ljg==/108851651165850.jpg",
       "url": "https://music.163.com/#/song?id=386844"
     },
     {
@@ -1189,7 +1189,7 @@
       "title": "台北一夜",
       "artist": "Vansdaddy / 华云龙KLE",
       "album": "都市醉漢春日随笔2026",
-      "cover": "https://p2.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
+      "cover": "https://p1.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
       "url": "https://music.163.com/#/song?id=3390198712"
     },
     {
@@ -1198,7 +1198,7 @@
       "title": "Yellow",
       "artist": "Coldplay",
       "album": "Yellow",
-      "cover": "https://p2.music.126.net/n6BatGZdnRaEnIC0h7kVOg==/109951167815599264.jpg",
+      "cover": "https://p1.music.126.net/n6BatGZdnRaEnIC0h7kVOg==/109951167815599264.jpg",
       "url": "https://music.163.com/#/song?id=17177324"
     },
     {
@@ -1207,7 +1207,7 @@
       "title": "我不是管人痴",
       "artist": "普信主义 / 屠山椒",
       "album": "爱，死亡和皮套人",
-      "cover": "https://p2.music.126.net/5l3ksT-HgAGiF4cGKLi88A==/109951170697483189.jpg",
+      "cover": "https://p1.music.126.net/5l3ksT-HgAGiF4cGKLi88A==/109951170697483189.jpg",
       "url": "https://music.163.com/#/song?id=1934706913"
     },
     {
@@ -1216,7 +1216,7 @@
       "title": "我爱你就像拖拉机下山叮铃哐当叮铃 (Remix)",
       "artist": "普信主义",
       "album": "A-SOUL & AU FOREVER !",
-      "cover": "https://p2.music.126.net/ceDUPg6zgTZy-HqU2ZoFCQ==/109951170277321304.jpg",
+      "cover": "https://p1.music.126.net/ceDUPg6zgTZy-HqU2ZoFCQ==/109951170277321304.jpg",
       "url": "https://music.163.com/#/song?id=1879183417"
     },
     {
@@ -1225,7 +1225,7 @@
       "title": "散半个三台",
       "artist": "Vansdaddy",
       "album": "都市醉漢春日随笔2026",
-      "cover": "https://p2.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
+      "cover": "https://p1.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
       "url": "https://music.163.com/#/song?id=3390199028"
     },
     {
@@ -1234,7 +1234,7 @@
       "title": "成都集团2020cypher (Prod. by HARIKIRI)",
       "artist": "成都集团 / 马思唯 / KnowKnow / Melo / PSY.P / Ty. / 李尔新 / AnsrJ / Mengzi / 邓典果DDG / 王以太 / Sleepy Cat / HARIKIRI",
       "album": "成都集团2020cypher",
-      "cover": "https://p2.music.126.net/5lSX3EsgHBJblb5WEDcewQ==/109951164948465284.jpg",
+      "cover": "https://p1.music.126.net/5lSX3EsgHBJblb5WEDcewQ==/109951164948465284.jpg",
       "url": "https://music.163.com/#/song?id=1444140174"
     },
     {
@@ -1243,7 +1243,7 @@
       "title": "很高兴认识你",
       "artist": "C-BLOCK",
       "album": "很高兴认识你",
-      "cover": "https://p2.music.126.net/UU09arK_fRlyWVdh2znikA==/109951163610766464.jpg",
+      "cover": "https://p1.music.126.net/UU09arK_fRlyWVdh2znikA==/109951163610766464.jpg",
       "url": "https://music.163.com/#/song?id=1318571230"
     },
     {
@@ -1252,7 +1252,7 @@
       "title": "Stay Alive (From \"The Secret Life of Walter Mitty\" Soundtrack)",
       "artist": "José González",
       "album": "The Secret Life Of Walter Mitty (Music From And Inspired By The Motion Picture)",
-      "cover": "https://p2.music.126.net/bCiQ0OHoBiZ2qmB3GWggAw==/109951165737331544.jpg",
+      "cover": "https://p1.music.126.net/bCiQ0OHoBiZ2qmB3GWggAw==/109951165737331544.jpg",
       "url": "https://music.163.com/#/song?id=28143753"
     },
     {
@@ -1261,7 +1261,7 @@
       "title": "Life Will Change",
       "artist": "Lyn / アトラスサウンドチーム",
       "album": "『ペルソナ5』オリジナル・サウンドトラック",
-      "cover": "https://p2.music.126.net/8wU04SbAiWWT1pnHqY1P6g==/109951172761320416.jpg",
+      "cover": "https://p1.music.126.net/8wU04SbAiWWT1pnHqY1P6g==/109951172761320416.jpg",
       "url": "https://music.163.com/#/song?id=454231736"
     },
     {
@@ -1270,7 +1270,7 @@
       "title": "上学威龙",
       "artist": "法老",
       "album": "上学嗨mixtape",
-      "cover": "https://p2.music.126.net/HUY7ew7uTJvFIlT4JEJAyw==/109951163960467036.jpg",
+      "cover": "https://p1.music.126.net/HUY7ew7uTJvFIlT4JEJAyw==/109951163960467036.jpg",
       "url": "https://music.163.com/#/song?id=1355292203"
     },
     {
@@ -1279,7 +1279,7 @@
       "title": "莫名我就喜欢你",
       "artist": "C-BLOCK",
       "album": "老时光",
-      "cover": "https://p2.music.126.net/4yI-ClgZGIGaHisOWwJFXg==/5931865232257374.jpg",
+      "cover": "https://p1.music.126.net/4yI-ClgZGIGaHisOWwJFXg==/5931865232257374.jpg",
       "url": "https://music.163.com/#/song?id=28830157"
     },
     {
@@ -1288,7 +1288,7 @@
       "title": "口吐莲花",
       "artist": "西游乐队",
       "album": "变",
-      "cover": "https://p2.music.126.net/-aRePMepAO2acGQKtgR_xg==/109951163597154147.jpg",
+      "cover": "https://p1.music.126.net/-aRePMepAO2acGQKtgR_xg==/109951163597154147.jpg",
       "url": "https://music.163.com/#/song?id=389899"
     },
     {
@@ -1297,7 +1297,7 @@
       "title": "地下偶像",
       "artist": "NIAN424 / 口 / LusciousBB",
       "album": "地下偶像",
-      "cover": "https://p2.music.126.net/VQp6TEEmDMF8H5KDthXtgw==/109951173552877979.jpg",
+      "cover": "https://p1.music.126.net/VQp6TEEmDMF8H5KDthXtgw==/109951173552877979.jpg",
       "url": "https://music.163.com/#/song?id=3406161636"
     },
     {
@@ -1306,7 +1306,7 @@
       "title": "花花公子",
       "artist": "马思唯 / step.jad依加 / Higher Brothers",
       "album": "黑马王子",
-      "cover": "https://p2.music.126.net/G3CaguyN68IKKDrFuNeCQA==/109951170289918247.jpg",
+      "cover": "https://p1.music.126.net/G3CaguyN68IKKDrFuNeCQA==/109951170289918247.jpg",
       "url": "https://music.163.com/#/song?id=1426022018"
     },
     {
@@ -1315,7 +1315,7 @@
       "title": "我像一个傻瓜（Frowned blueface）",
       "artist": "河北吴孟达 / 张方钊",
       "album": "我像一个傻瓜（Frowned blueface）",
-      "cover": "https://p2.music.126.net/IrfwEZk4t7VkSBz2pjfb3w==/109951164406810741.jpg",
+      "cover": "https://p1.music.126.net/IrfwEZk4t7VkSBz2pjfb3w==/109951164406810741.jpg",
       "url": "https://music.163.com/#/song?id=1394997085"
     },
     {
@@ -1324,7 +1324,7 @@
       "title": "妙法莲华经",
       "artist": "贊詩",
       "album": "神农尝百草·卷一",
-      "cover": "https://p2.music.126.net/u6NvvBqgTQUzgZV3eyAQtw==/109951170536289030.jpg",
+      "cover": "https://p1.music.126.net/u6NvvBqgTQUzgZV3eyAQtw==/109951170536289030.jpg",
       "url": "https://music.163.com/#/song?id=1996320292"
     },
     {
@@ -1333,7 +1333,7 @@
       "title": "那些事情是真的有意思吗",
       "artist": "当代电影大师",
       "album": "状态",
-      "cover": "https://p2.music.126.net/F8J_csCfb_p9Qv10ERn-oA==/109951164429414303.jpg",
+      "cover": "https://p1.music.126.net/F8J_csCfb_p9Qv10ERn-oA==/109951164429414303.jpg",
       "url": "https://music.163.com/#/song?id=1397159290"
     },
     {
@@ -1342,7 +1342,7 @@
       "title": "山羊",
       "artist": "王以太 / 艾热 AIR",
       "album": "演.说.家",
-      "cover": "https://p2.music.126.net/oiKUza9l47MBECzyrOYbBg==/109951169775167207.jpg",
+      "cover": "https://p1.music.126.net/oiKUza9l47MBECzyrOYbBg==/109951169775167207.jpg",
       "url": "https://music.163.com/#/song?id=1396005540"
     },
     {
@@ -1351,7 +1351,7 @@
       "title": "Everglow",
       "artist": "Coldplay",
       "album": "Everglow",
-      "cover": "https://p2.music.126.net/R52zm42t8sRLfk0Sc_5l9Q==/109951172850852204.jpg",
+      "cover": "https://p1.music.126.net/R52zm42t8sRLfk0Sc_5l9Q==/109951172850852204.jpg",
       "url": "https://music.163.com/#/song?id=37239018"
     },
     {
@@ -1360,7 +1360,7 @@
       "title": "唉 (pt.7)",
       "artist": "张方钊",
       "album": "钱专",
-      "cover": "https://p2.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
+      "cover": "https://p1.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
       "url": "https://music.163.com/#/song?id=2633740189"
     },
     {
@@ -1369,7 +1369,7 @@
       "title": "假酒兑烟灰",
       "artist": "普信主义",
       "album": "假酒兌煙灰",
-      "cover": "https://p2.music.126.net/bGcfIYFVKMpOoVh9saeJBQ==/109951170277256498.jpg",
+      "cover": "https://p1.music.126.net/bGcfIYFVKMpOoVh9saeJBQ==/109951170277256498.jpg",
       "url": "https://music.163.com/#/song?id=1970987777"
     },
     {
@@ -1378,7 +1378,7 @@
       "title": "人间天堂",
       "artist": "王以太",
       "album": "演.说.家",
-      "cover": "https://p2.music.126.net/oiKUza9l47MBECzyrOYbBg==/109951169775167207.jpg",
+      "cover": "https://p1.music.126.net/oiKUza9l47MBECzyrOYbBg==/109951169775167207.jpg",
       "url": "https://music.163.com/#/song?id=1396005548"
     },
     {
@@ -1387,7 +1387,7 @@
       "title": "童言无忌 (Live)",
       "artist": "王以太",
       "album": "中国新说唱 第9期",
-      "cover": "https://p2.music.126.net/64WUXSOw2mvm5CY2xocX6g==/109951163539142997.jpg",
+      "cover": "https://p1.music.126.net/64WUXSOw2mvm5CY2xocX6g==/109951163539142997.jpg",
       "url": "https://music.163.com/#/song?id=1306498831"
     },
     {
@@ -1396,7 +1396,7 @@
       "title": "Welcome Home",
       "artist": "Radical Face",
       "album": "Ghost",
-      "cover": "https://p2.music.126.net/TRW7_0KbJXHsb5t3sqZsaw==/6659741930385748.jpg",
+      "cover": "https://p1.music.126.net/TRW7_0KbJXHsb5t3sqZsaw==/6659741930385748.jpg",
       "url": "https://music.163.com/#/song?id=18495436"
     },
     {
@@ -1405,7 +1405,7 @@
       "title": "人生浪费指南",
       "artist": "夏日入侵企画",
       "album": "砳",
-      "cover": "https://p2.music.126.net/a-4-aPqSD5SA0gL8EXQeZA==/109951164563801943.jpg",
+      "cover": "https://p1.music.126.net/a-4-aPqSD5SA0gL8EXQeZA==/109951164563801943.jpg",
       "url": "https://music.163.com/#/song?id=497572729"
     },
     {
@@ -1414,7 +1414,7 @@
       "title": "贝拉你个小队长！！！",
       "artist": "0nebigfive",
       "album": "A-SOUL",
-      "cover": "https://p2.music.126.net/ZcKEscXNZIdSbcpIy4aISQ==/109951166260717839.jpg",
+      "cover": "https://p1.music.126.net/ZcKEscXNZIdSbcpIy4aISQ==/109951166260717839.jpg",
       "url": "https://music.163.com/#/song?id=1912462074"
     },
     {
@@ -1423,7 +1423,7 @@
       "title": "三千里",
       "artist": "C-BLOCK / 西奥Sio / THE-BETA",
       "album": "三千里",
-      "cover": "https://p2.music.126.net/r-Prnfw-9NmpkA5aDERgMw==/109951162819037952.jpg",
+      "cover": "https://p1.music.126.net/r-Prnfw-9NmpkA5aDERgMw==/109951162819037952.jpg",
       "url": "https://music.163.com/#/song?id=445154882"
     },
     {
@@ -1432,7 +1432,7 @@
       "title": "如果没有",
       "artist": "盛宇D-SHINE / TemptGod",
       "album": "如果没有",
-      "cover": "https://p2.music.126.net/d5e1wFr6Xut-rVL5kopsIw==/109951163953666350.jpg",
+      "cover": "https://p1.music.126.net/d5e1wFr6Xut-rVL5kopsIw==/109951163953666350.jpg",
       "url": "https://music.163.com/#/song?id=1354514062"
     },
     {
@@ -1441,7 +1441,7 @@
       "title": "Sunny Day (Live)",
       "artist": "福来 / 阿拉梅",
       "album": "新说唱2024 第五期 (中)",
-      "cover": "https://p2.music.126.net/1f_9ABAtHfAq2XRHjW8Avg==/109951169643749182.jpg",
+      "cover": "https://p1.music.126.net/1f_9ABAtHfAq2XRHjW8Avg==/109951169643749182.jpg",
       "url": "https://music.163.com/#/song?id=2161990110"
     },
     {
@@ -1450,7 +1450,7 @@
       "title": "千里送虞姬",
       "artist": "白金",
       "album": "皇城饮恨录",
-      "cover": "https://p2.music.126.net/lkYSrs1xusXXUkvQjzKubQ==/5511851790129059.jpg",
+      "cover": "https://p1.music.126.net/lkYSrs1xusXXUkvQjzKubQ==/5511851790129059.jpg",
       "url": "https://music.163.com/#/song?id=27587383"
     },
     {
@@ -1459,7 +1459,7 @@
       "title": "二十一世纪最失败说唱歌手",
       "artist": "福来",
       "album": "二十一世纪最失败说唱歌手",
-      "cover": "https://p2.music.126.net/gvH7Mtsx6JfXzBEbdiunWQ==/109951168286208046.jpg",
+      "cover": "https://p1.music.126.net/gvH7Mtsx6JfXzBEbdiunWQ==/109951168286208046.jpg",
       "url": "https://music.163.com/#/song?id=2019947446"
     },
     {
@@ -1468,7 +1468,7 @@
       "title": "Rap God",
       "artist": "Eminem",
       "album": "Rap God",
-      "cover": "https://p2.music.126.net/V-cFQ0XWyMJnmYp6_P2iwA==/109951167497737917.jpg",
+      "cover": "https://p1.music.126.net/V-cFQ0XWyMJnmYp6_P2iwA==/109951167497737917.jpg",
       "url": "https://music.163.com/#/song?id=27853227"
     },
     {
@@ -1477,7 +1477,7 @@
       "title": "人们来了",
       "artist": "无妄合作社",
       "album": "二十一世纪的破青年",
-      "cover": "https://p2.music.126.net/4NPX1gTZ9wAKHjcZwes_CA==/109951164389715149.jpg",
+      "cover": "https://p1.music.126.net/4NPX1gTZ9wAKHjcZwes_CA==/109951164389715149.jpg",
       "url": "https://music.163.com/#/song?id=1393632575"
     },
     {
@@ -1486,7 +1486,7 @@
       "title": "经济舱 (Live)",
       "artist": "KAFE.HU胡懿",
       "album": "中国新说唱2020 第十期",
-      "cover": "https://p2.music.126.net/iXfcMxrGisgh5Dxkc3HTFQ==/109951165393530790.jpg",
+      "cover": "https://p1.music.126.net/iXfcMxrGisgh5Dxkc3HTFQ==/109951165393530790.jpg",
       "url": "https://music.163.com/#/song?id=1487528112"
     },
     {
@@ -1495,7 +1495,7 @@
       "title": "Up&Up (Radio Edit)",
       "artist": "Coldplay",
       "album": "Up&Up (Radio Edit)",
-      "cover": "https://p2.music.126.net/3t_r6lfLH_Mne3oInDbWNQ==/109951164000640743.jpg",
+      "cover": "https://p1.music.126.net/3t_r6lfLH_Mne3oInDbWNQ==/109951164000640743.jpg",
       "url": "https://music.163.com/#/song?id=409931456"
     },
     {
@@ -1504,7 +1504,7 @@
       "title": "丑陋鼠草",
       "artist": "法老 / 戴思蒙德",
       "album": "上学嗨mixtape",
-      "cover": "https://p2.music.126.net/HUY7ew7uTJvFIlT4JEJAyw==/109951163960467036.jpg",
+      "cover": "https://p1.music.126.net/HUY7ew7uTJvFIlT4JEJAyw==/109951163960467036.jpg",
       "url": "https://music.163.com/#/song?id=1355292217"
     },
     {
@@ -1513,7 +1513,7 @@
       "title": "大乐",
       "artist": "白金",
       "album": "战•歌",
-      "cover": "https://p2.music.126.net/CD8WzNw_aWcYvOvBfK2hkg==/6005532511230717.jpg",
+      "cover": "https://p1.music.126.net/CD8WzNw_aWcYvOvBfK2hkg==/6005532511230717.jpg",
       "url": "https://music.163.com/#/song?id=28885102"
     },
     {
@@ -1522,7 +1522,7 @@
       "title": "等待土妞",
       "artist": "普信主义",
       "album": "A-SOUL & AU FOREVER !",
-      "cover": "https://p2.music.126.net/ceDUPg6zgTZy-HqU2ZoFCQ==/109951170277321304.jpg",
+      "cover": "https://p1.music.126.net/ceDUPg6zgTZy-HqU2ZoFCQ==/109951170277321304.jpg",
       "url": "https://music.163.com/#/song?id=1911605181"
     },
     {
@@ -1531,7 +1531,7 @@
       "title": "Not Afraid",
       "artist": "Eminem",
       "album": "Recovery (Deluxe Edition)",
-      "cover": "https://p2.music.126.net/mDY-MNtLCE4xhZTbpuEoxw==/109951166198015914.jpg",
+      "cover": "https://p1.music.126.net/mDY-MNtLCE4xhZTbpuEoxw==/109951166198015914.jpg",
       "url": "https://music.163.com/#/song?id=1297699"
     },
     {
@@ -1540,7 +1540,7 @@
       "title": "Where to go",
       "artist": "王以太 / 艾热 AIR",
       "album": "Love Me Later",
-      "cover": "https://p2.music.126.net/IzzMwCpA4MAdKqmoOI3FYQ==/109951169712367983.jpg",
+      "cover": "https://p1.music.126.net/IzzMwCpA4MAdKqmoOI3FYQ==/109951169712367983.jpg",
       "url": "https://music.163.com/#/song?id=2601180814"
     },
     {
@@ -1549,7 +1549,7 @@
       "title": "Rivers In the Desert",
       "artist": "Lyn / アトラスサウンドチーム",
       "album": "『ペルソナ5』オリジナル・サウンドトラック",
-      "cover": "https://p2.music.126.net/8wU04SbAiWWT1pnHqY1P6g==/109951172761320416.jpg",
+      "cover": "https://p1.music.126.net/8wU04SbAiWWT1pnHqY1P6g==/109951172761320416.jpg",
       "url": "https://music.163.com/#/song?id=454231899"
     },
     {
@@ -1558,7 +1558,7 @@
       "title": "再见Hip-Hop",
       "artist": "张震岳 / MC HotDog 热狗 / 功夫胖KUNGFU-PEN / 派克特（PACT）",
       "album": "再见Hip-Hop",
-      "cover": "https://p2.music.126.net/bcRYaryCL7bysJEYswwkPQ==/109951163536049237.jpg",
+      "cover": "https://p1.music.126.net/bcRYaryCL7bysJEYswwkPQ==/109951163536049237.jpg",
       "url": "https://music.163.com/#/song?id=1306507665"
     },
     {
@@ -1567,7 +1567,7 @@
       "title": "古飞爱",
       "artist": "卡力老虎 / 周乘羽 / SABER徐天知",
       "album": "古飞爱",
-      "cover": "https://p2.music.126.net/lEJkaq4PcknwOcxecuy0xQ==/109951172145182642.jpg",
+      "cover": "https://p1.music.126.net/lEJkaq4PcknwOcxecuy0xQ==/109951172145182642.jpg",
       "url": "https://music.163.com/#/song?id=2755061931"
     },
     {
@@ -1576,7 +1576,7 @@
       "title": "有的人",
       "artist": "王齐铭WatchMe / 朴鲨VPS",
       "album": "夜郎溪",
-      "cover": "https://p2.music.126.net/4BGdOYP4mAIXK04AK5nykw==/109951169026687874.jpg",
+      "cover": "https://p1.music.126.net/4BGdOYP4mAIXK04AK5nykw==/109951169026687874.jpg",
       "url": "https://music.163.com/#/song?id=2096139509"
     },
     {
@@ -1585,7 +1585,7 @@
       "title": "现在 你才不幸福",
       "artist": "张方钊 / KenRobb",
       "album": "哥们废了",
-      "cover": "https://p2.music.126.net/NNM3fa9IYdVEUX-eCjxZHw==/109951169927701708.jpg",
+      "cover": "https://p1.music.126.net/NNM3fa9IYdVEUX-eCjxZHw==/109951169927701708.jpg",
       "url": "https://music.163.com/#/song?id=2036226011"
     },
     {
@@ -1594,7 +1594,7 @@
       "title": "Outer Wilds",
       "artist": "Andrew Prahlow",
       "album": "Outer Wilds - Original Soundtrack",
-      "cover": "https://p2.music.126.net/MmzJiU8aTJIKggreKtyiRA==/109951166726773143.jpg",
+      "cover": "https://p1.music.126.net/MmzJiU8aTJIKggreKtyiRA==/109951166726773143.jpg",
       "url": "https://music.163.com/#/song?id=1903401563"
     },
     {
@@ -1603,7 +1603,7 @@
       "title": "Eminem-lucky you（法老 Remix）",
       "artist": "法老 / Keyso寿君超",
       "album": "荆棘",
-      "cover": "https://p2.music.126.net/QQTWGBK59nAMgc4f7JDqpg==/109951163546195625.jpg",
+      "cover": "https://p1.music.126.net/QQTWGBK59nAMgc4f7JDqpg==/109951163546195625.jpg",
       "url": "https://music.163.com/#/song?id=1309351619"
     },
     {
@@ -1612,7 +1612,7 @@
       "title": "Viva La Vida",
       "artist": "David Garrett",
       "album": "Music (Deluxe Edition)",
-      "cover": "https://p2.music.126.net/-N_RvY-Qr4XyiR8SAe4m1w==/109951163027892552.jpg",
+      "cover": "https://p1.music.126.net/-N_RvY-Qr4XyiR8SAe4m1w==/109951163027892552.jpg",
       "url": "https://music.163.com/#/song?id=26989255"
     },
     {
@@ -1621,7 +1621,7 @@
       "title": "花束",
       "artist": "Vansdaddy",
       "album": "都市醉漢春日随笔2026",
-      "cover": "https://p2.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
+      "cover": "https://p1.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
       "url": "https://music.163.com/#/song?id=3390199026"
     },
     {
@@ -1630,7 +1630,7 @@
       "title": "以下范上",
       "artist": "C-BLOCK",
       "album": "以下范上",
-      "cover": "https://p2.music.126.net/JmeLbT0Z3dkRGoP-G3Xh1w==/18604836255326600.jpg",
+      "cover": "https://p1.music.126.net/JmeLbT0Z3dkRGoP-G3Xh1w==/18604836255326600.jpg",
       "url": "https://music.163.com/#/song?id=455345092"
     },
     {
@@ -1639,7 +1639,7 @@
       "title": "Counting Stars",
       "artist": "OneRepublic",
       "album": "Native (Deluxe Version)",
-      "cover": "https://p2.music.126.net/TJf6QafYPoDm9jZOR444dg==/109951170517214706.jpg",
+      "cover": "https://p1.music.126.net/TJf6QafYPoDm9jZOR444dg==/109951170517214706.jpg",
       "url": "https://music.163.com/#/song?id=26060065"
     },
     {
@@ -1648,7 +1648,7 @@
       "title": "几句是非",
       "artist": "Vansdaddy / COOZI",
       "album": "都市醉漢春日随笔2026",
-      "cover": "https://p2.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
+      "cover": "https://p1.music.126.net/zkPRRZP_q4ZtK9lBikCvXQ==/109951173331982132.jpg",
       "url": "https://music.163.com/#/song?id=3390198713"
     },
     {
@@ -1657,7 +1657,7 @@
       "title": "传说的世界",
       "artist": "A-SOUL",
       "album": "传说的世界",
-      "cover": "https://p2.music.126.net/ttTnm6V0a6hF54bz_Ma4mw==/109951166730590342.jpg",
+      "cover": "https://p1.music.126.net/ttTnm6V0a6hF54bz_Ma4mw==/109951166730590342.jpg",
       "url": "https://music.163.com/#/song?id=1903635166"
     },
     {
@@ -1666,7 +1666,7 @@
       "title": "生门",
       "artist": "狮童",
       "album": "生门",
-      "cover": "https://p2.music.126.net/Efz7tUDCRb80rAezt6xHAg==/109951165156832829.jpg",
+      "cover": "https://p1.music.126.net/Efz7tUDCRb80rAezt6xHAg==/109951165156832829.jpg",
       "url": "https://music.163.com/#/song?id=1464449782"
     },
     {
@@ -1675,7 +1675,7 @@
       "title": "再见杰克",
       "artist": "痛仰乐队",
       "album": "不要停止我的音乐",
-      "cover": "https://p2.music.126.net/la_yQfJiPmrDvVlaXbdhLA==/109951169200439396.jpg",
+      "cover": "https://p1.music.126.net/la_yQfJiPmrDvVlaXbdhLA==/109951169200439396.jpg",
       "url": "https://music.163.com/#/song?id=381821"
     },
     {
@@ -1684,7 +1684,7 @@
       "title": "Miracles",
       "artist": "Coldplay",
       "album": "Miracles",
-      "cover": "https://p2.music.126.net/JpsUkt18Cc4JFWDZCEaAQw==/6672936070254338.jpg",
+      "cover": "https://p1.music.126.net/JpsUkt18Cc4JFWDZCEaAQw==/6672936070254338.jpg",
       "url": "https://music.163.com/#/song?id=29802587"
     },
     {
@@ -1693,7 +1693,7 @@
       "title": "文城",
       "artist": "Vansdaddy / mac ova seas",
       "album": "牛窝坑之子",
-      "cover": "https://p2.music.126.net/YBZo2_Q0lfEBT3VpAFUifA==/109951169660676418.jpg",
+      "cover": "https://p1.music.126.net/YBZo2_Q0lfEBT3VpAFUifA==/109951169660676418.jpg",
       "url": "https://music.163.com/#/song?id=2160717922"
     },
     {
@@ -1702,7 +1702,7 @@
       "title": "群青",
       "artist": "YOASOBI",
       "album": "THE BOOK",
-      "cover": "https://p2.music.126.net/r3HQ2Na5Z-CvnDGHmcl9-A==/109951165515346936.jpg",
+      "cover": "https://p1.music.126.net/r3HQ2Na5Z-CvnDGHmcl9-A==/109951165515346936.jpg",
       "url": "https://music.163.com/#/song?id=1500151581"
     },
     {
@@ -1711,44 +1711,44 @@
       "title": "Where Is the Love?",
       "artist": "Black Eyed Peas / Justin Timberlake",
       "album": "Songs And Artists That Inspired Fahrenheit 9/11",
-      "cover": "https://p2.music.126.net/qVNj9id03ttxQ9gH_9NRkg==/109951165992043760.jpg",
+      "cover": "https://p1.music.126.net/qVNj9id03ttxQ9gH_9NRkg==/109951165992043760.jpg",
       "url": "https://music.163.com/#/song?id=5190225"
     },
     {
       "rank": 91,
-      "id": 28528999,
-      "title": "A Sky Full of Stars",
-      "artist": "Coldplay",
-      "album": "Ghost Stories",
-      "cover": "https://p2.music.126.net/z8bRRuF8Gx5RvHJHwpKKkQ==/109951163620484193.jpg",
-      "url": "https://music.163.com/#/song?id=28528999"
-    },
-    {
-      "rank": 92,
-      "id": 2740498678,
-      "title": "穷惯了",
-      "artist": "张方钊",
-      "album": "钱专",
-      "cover": "https://p2.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
-      "url": "https://music.163.com/#/song?id=2740498678"
-    },
-    {
-      "rank": 93,
-      "id": 29947420,
-      "title": "Fade",
-      "artist": "Alan Walker",
-      "album": "Origins",
-      "cover": "https://p2.music.126.net/C8WtOUxN4NMWFlTV3GmJcg==/109951169023366938.jpg",
-      "url": "https://music.163.com/#/song?id=29947420"
-    },
-    {
-      "rank": 94,
       "id": 3333973299,
       "title": "跳跳男",
       "artist": "周乘羽 / 卡力老虎",
       "album": "跳跳男",
-      "cover": "https://p2.music.126.net/BnN_rsa80z0pdWuxe8gLgA==/109951172517442452.jpg",
+      "cover": "https://p1.music.126.net/BnN_rsa80z0pdWuxe8gLgA==/109951172517442452.jpg",
       "url": "https://music.163.com/#/song?id=3333973299"
+    },
+    {
+      "rank": 92,
+      "id": 28528999,
+      "title": "A Sky Full of Stars",
+      "artist": "Coldplay",
+      "album": "Ghost Stories",
+      "cover": "https://p1.music.126.net/z8bRRuF8Gx5RvHJHwpKKkQ==/109951163620484193.jpg",
+      "url": "https://music.163.com/#/song?id=28528999"
+    },
+    {
+      "rank": 93,
+      "id": 2740498678,
+      "title": "穷惯了",
+      "artist": "张方钊",
+      "album": "钱专",
+      "cover": "https://p1.music.126.net/qHTjyT3VTl0tZyWnq9VaSA==/109951173955320630.jpg",
+      "url": "https://music.163.com/#/song?id=2740498678"
+    },
+    {
+      "rank": 94,
+      "id": 29947420,
+      "title": "Fade",
+      "artist": "Alan Walker",
+      "album": "Origins",
+      "cover": "https://p1.music.126.net/C8WtOUxN4NMWFlTV3GmJcg==/109951169023366938.jpg",
+      "url": "https://music.163.com/#/song?id=29947420"
     },
     {
       "rank": 95,
@@ -1756,7 +1756,7 @@
       "title": "想去海边",
       "artist": "夏日入侵企画",
       "album": "想去海边",
-      "cover": "https://p2.music.126.net/sLWN-iePq4ESOMPER0IWgQ==/109951164602081973.jpg",
+      "cover": "https://p1.music.126.net/sLWN-iePq4ESOMPER0IWgQ==/109951164602081973.jpg",
       "url": "https://music.163.com/#/song?id=1413863166"
     },
     {
@@ -1765,7 +1765,7 @@
       "title": "夜泊秦淮",
       "artist": "Ice Paper",
       "album": "寒木居士",
-      "cover": "https://p2.music.126.net/dkPXtNtGH8UZnxPomwHAcA==/109951168853136339.jpg",
+      "cover": "https://p1.music.126.net/dkPXtNtGH8UZnxPomwHAcA==/109951168853136339.jpg",
       "url": "https://music.163.com/#/song?id=1453326529"
     },
     {
@@ -1774,7 +1774,7 @@
       "title": "5",
       "artist": "Smurf9",
       "album": "IllCHILL",
-      "cover": "https://p2.music.126.net/0ONRbdMm_rCjWENLz9qZtA==/109951164021813567.jpg",
+      "cover": "https://p1.music.126.net/0ONRbdMm_rCjWENLz9qZtA==/109951164021813567.jpg",
       "url": "https://music.163.com/#/song?id=1361026495"
     },
     {
@@ -1783,7 +1783,7 @@
       "title": "孤独症DEMO",
       "artist": "功夫胖KUNGFU-PEN / KEY.L刘聪",
       "album": "随口记",
-      "cover": "https://p2.music.126.net/52rLhBNVfT1wZJW0eYcvpQ==/109951162938499438.jpg",
+      "cover": "https://p1.music.126.net/52rLhBNVfT1wZJW0eYcvpQ==/109951162938499438.jpg",
       "url": "https://music.163.com/#/song?id=485508366"
     },
     {
@@ -1792,7 +1792,7 @@
       "title": "红色-山河版",
       "artist": "ICE杨长青 / 赵辰龙(Dragon X) / 法老 / 泥鳅zinco / 何美延HAMY / G.G张思源 / Coony / Ice Paper / 于嘉萌 / AThree / Max马俊",
       "album": "红色-山河版",
-      "cover": "https://p2.music.126.net/2MxD5_YqxFznKDAUm2ApCA==/109951164404752764.jpg",
+      "cover": "https://p1.music.126.net/2MxD5_YqxFznKDAUm2ApCA==/109951164404752764.jpg",
       "url": "https://music.163.com/#/song?id=1394155242"
     },
     {
@@ -1801,7 +1801,7 @@
       "title": "没有理想的人不伤心",
       "artist": "新裤子",
       "album": "生命因你而火热",
-      "cover": "https://p2.music.126.net/UsI2lB7qV2fhvBIjY0DCjQ==/109951172945816490.jpg",
+      "cover": "https://p1.music.126.net/UsI2lB7qV2fhvBIjY0DCjQ==/109951172945816490.jpg",
       "url": "https://music.163.com/#/song?id=28009051"
     }
   ]
