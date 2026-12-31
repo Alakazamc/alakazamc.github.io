@@ -1,9 +1,10 @@
 {
   "sources": {
     "douban": {
-      "status": "success",
+      "status": "failed",
       "lastSuccess": "2026-12-30T02:49:32.978Z",
-      "count": 382
+      "count": 382,
+      "message": "本次同步失败，保留上次数据"
     },
     "games": {
       "status": "failed",
@@ -13,11 +14,11 @@
     },
     "netease": {
       "status": "success",
-      "lastSuccess": "2026-12-30T02:49:31.458Z",
+      "lastSuccess": "2026-12-31T02:51:07.732Z",
       "weekCount": 100,
       "allCount": 100
     }
   },
-  "attemptedAt": "2026-12-30T02:49:32.978Z",
+  "attemptedAt": "2026-12-31T02:51:09.961Z",
   "handledRequest": "initial-6e878a24-cbc7-431b-914f-7cb1157cb059"
 }
